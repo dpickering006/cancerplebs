@@ -1,0 +1,20 @@
+{
+  "release_version": "0.1.0-outline",
+  "generated_at_utc": "2026-12-29T05:55:00Z",
+  "fingerprint_sha256": "outline-awaiting-v1-multiomic-ingest",
+  "sources": [
+    { "name": "Sanger Cell Model Passports & Project Score", "status": "HTTP 200 verified", "license": "Open / Academic CC-BY", "url": "https://cellmodelpassports.sanger.ac.uk/" },
+    { "name": "Sanger ProCan-DepMapSanger Proteomics (949 cell lines)", "status": "HTTP 200 verified", "license": "CC-BY-4.0", "url": "https://cog.sanger.ac.uk/cmp/download/Proteomics_20221214.zip" },
+    { "name": "Sanger GDSC1 & GDSC2 Drug Sensitivity (v8.5)", "status": "HTTP 200 verified", "license": "Open", "url": "https://www.cancerrxgene.org/" },
+    { "name": "cBioPortal SU2C/PCF mCRPC (prad_su2c_2019, N=444)", "status": "HTTP 200 verified", "license": "Open", "url": "https://www.cbioportal.org/study/summary?id=prad_su2c_2019" },
+    { "name": "cBioPortal Neuroendocrine Prostate Cancer (nepc_wcm_2016, N=114)", "status": "HTTP 200 verified", "license": "Open", "url": "https://www.cbioportal.org/study/summary?id=nepc_wcm_2016" },
+    { "name": "cBioPortal TCGA-PRAD PanCancer Atlas + RPPA (N=494)", "status": "HTTP 200 verified", "license": "Open", "url": "https://www.cbioportal.org/study/summary?id=prad_tcga_pan_can_atlas_2018" },
+    { "name": "cBioPortal MSK CDK12 Prostate Cohort (N=1,465)", "status": "HTTP 200 verified", "license": "Open", "url": "https://www.cbioportal.org/study/summary?id=prad_cdk12_mskcc_2020" },
+    { "name": "Human Protein Atlas (Prostate IHC + 44 Normal Tissues)", "status": "HTTP 200 verified", "license": "CC-BY-SA 3.0", "url": "https://www.proteinatlas.org/" },
+    { "name": "NCBI ClinVar Gene-Specific Summary", "status": "HTTP 200 verified", "license": "Public Domain", "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/gene_specific_summary.txt" },
+    { "name": "Open Targets Platform GraphQL v4 (MONDO_0005159 / MONDO_0006390)", "status": "HTTP 200 verified", "license": "Open", "url": "https://platform.opentargets.org/" },
+    { "name": "EMBL-EBI ChEMBL v3 REST API", "status": "HTTP 200 verified", "license": "CC-BY-SA 3.0", "url": "https://www.ebi.ac.uk/chembl/" },
+    { "name": "ClinicalTrials.gov API v2", "status": "HTTP 200 verified", "license": "Public Domain", "url": "https://clinicaltrials.gov/" },
+    { "name": "Europe PMC REST API", "status": "HTTP 200 verified", "license": "Open", "url": "https://europepmc.org/" }
+  ]
+}

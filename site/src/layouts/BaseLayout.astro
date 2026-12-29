@@ -1,0 +1,253 @@
+---
+import "../styles/craigslist.css";
+import summary from "../data/releases/latest/summary.json";
+import targetDossiers from "../data/releases/latest/target_dossiers.json";
+import drugDossiers from "../data/releases/latest/drug_dossiers.json";
+
+interface Props {
+  title: string;
+  description?: string;
+  showRightRail?: boolean;
+}
+
+const {
+  title,
+  description = "cancerplebs.com — deterministic open-science target discovery and drug repurposing directory for lethal male prostate cancer (mCRPC & NEPC).",
+  showRightRail = false,
+} = Astro.props;
+
+const searchIndex = [
+  ...summary.subtypes.map((s) => ({
+    label: s.short_name,
+    kind: "subtype",
+    tag: s.badge,
+    url: `/subtypes/${s.slug}/`,
+  })),
+  ...targetDossiers.map((t) => ({
+    label: `${t.gene} (${t.subtype})`,
+    kind: "target",
+    tag: t.is_positive_control ? "CTRL" : "TARGET",
+    url: `/dossiers/targets/${t.subtype}/${t.gene.toLowerCase()}/`,
+  })),
+  ...drugDossiers.map((d) => ({
+    label: `${d.drug} (${d.subtype})`,
+    kind: "drug",
+    tag: d.is_positive_control ? "CTRL" : `P${d.max_phase ?? "?"}`,
+    url: `/dossiers/drugs/${d.subtype}/${d.slug}/`,
+  })),
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} — cancerplebs.com</title>
+    <meta name="description" content={description} />
+    <script is:inline>
+      (function () {
+        const saved = localStorage.getItem("cp_theme");
+        if (saved === "dark") document.documentElement.setAttribute("data-theme", "dark");
+      })();
+    </script>
+  </head>
+  <body>
+    <div class="notice-strip">
+      <span>
+        <strong>PRECLINICAL RESEARCH ONLY:</strong> deterministic computational hypotheses for wet-lab validation in prostate cancer (mCRPC &amp; NEPC) — <em>not medical advice or clinical decision support</em>.
+      </span>
+      <span class="mono">
+        release: {summary.release_version} | daily publish: {summary.next_daily_publish_aest}
+      </span>
+    </div>
+
+    <div class={showRightRail ? "cl-shell" : "cl-shell-wide"}>
+      <!-- Classic Craigslist Left Rail -->
+      <aside class="cl-rail">
+        <div class="cl-logo"><a href="/">cancerplebs</a></div>
+        <div class="cl-sublogo">prostate cancer (mCRPC / NEPC)</div>
+
+        <div class="cl-search-wrap">
+          <input
+            id="cp-search"
+            class="cl-search-input"
+            type="search"
+            placeholder="search gene, drug, subtype (/)"
+            autocomplete="off"
+          />
+          <div id="cp-search-results" class="cl-search-results"></div>
+        </div>
+
+        <div class="cl-rail-section">
+          <div class="cl-rail-title">qc &amp; release status</div>
+          <div class="mono" style="font-size: 11.5px;">
+            <div>
+              qc gates:
+              <span
+                class={`tag ${
+                  summary.qc_summary.status === "PASS"
+                    ? "tag-pass"
+                    : summary.qc_summary.status === "FAIL"
+                    ? "tag-fail"
+                    : "tag-warn"
+                }`}
+              >
+                {summary.qc_summary.status} ({summary.qc_summary.passed}/{summary.qc_summary.total})
+              </span>
+            </div>
+            <div style="margin-top:4px; color: var(--text-muted);">
+              sha: {summary.fingerprint_sha256.slice(0, 14)}
+            </div>
+          </div>
+        </div>
+
+        <div class="cl-rail-section">
+          <div class="cl-rail-title">directory &amp; tools</div>
+          <ul class="cl-rail-list">
+            <li><a href="/">directory home</a></li>
+            <li><a href="/daily/"><strong>daily 24h lab log</strong></a></li>
+            <li><a href="/benchmarks/">qc benchmarks</a></li>
+            <li><a href="/methodology/">methodology &amp; math</a></li>
+            <li><a href="/downloads/">bulk downloads (csv/parquet)</a></li>
+          </ul>
+        </div>
+
+        <div class="cl-rail-section">
+          <div class="cl-rail-title">5 lethal subtypes</div>
+          <ul class="cl-rail-list">
+            {summary.subtypes.map((s) => (
+              <li>
+                <a href={`/subtypes/${s.slug}/`}>{s.short_name}</a>
+                <span class="tag" style="margin-left:3px;">{s.badge}</span>
+              </li>
+            ))}
+          </ul>
+        </div>
+
+        <div class="cl-rail-section">
+          <div class="cl-rail-title">display</div>
+          <button id="cp-theme-toggle" class="btn" type="button">toggle dark / paper</button>
+        </div>
+      </aside>
+
+      <!-- Main Column -->
+      <main>
+        <slot />
+      </main>
+
+      <!-- Optional Classic Craigslist Right Rail -->
+      {showRightRail && (
+        <aside class="cl-rail cl-rail-right">
+          <div class="cl-rail-title">cancer types</div>
+          <ul class="cl-rail-list">
+            <li><strong>prostate (mCRPC/NEPC)</strong></li>
+            <li style="color:var(--text-muted);">pancreatic [planned]</li>
+            <li style="color:var(--text-muted);">glioblastoma [planned]</li>
+            <li style="color:var(--text-muted);">ovarian [planned]</li>
+            <li style="color:var(--text-muted);">colorectal [planned]</li>
+          </ul>
+
+          <div class="cl-rail-section">
+            <div class="cl-rail-title">evidence tags</div>
+            <ul class="cl-rail-list" style="font-size:11.5px;">
+              <li><span class="tag tag-info">CL+PT</span> cell-line + patient</li>
+              <li><span class="tag tag-warn">PT-ONLY</span> patient-cohort driven</li>
+              <li><span class="tag tag-pass">FDA-4</span> FDA-approved drug</li>
+              <li><span class="tag">UNTESTED</span> 0 active PCa trials</li>
+              <li><span class="tag">CTRL</span> positive control</li>
+            </ul>
+          </div>
+
+          <div class="cl-rail-section">
+            <div class="cl-rail-title">open licenses</div>
+            <ul class="cl-rail-list" style="font-size:12px;">
+              <li>code: <code>MIT</code></li>
+              <li>data &amp; dossiers: <code>CC-BY-4.0</code></li>
+              <li>100% no-login public datasets</li>
+            </ul>
+          </div>
+
+          <div class="cl-rail-section">
+            <div class="cl-rail-title">daily schedule</div>
+            <div class="mono" style="font-size:11px; color:var(--text-muted);">
+              05:45 AEST (UTC+10)<br />
+              19:45 UTC every 24h<br />
+              ClinicalTrials + Europe PMC
+            </div>
+          </div>
+        </aside>
+      )}
+    </div>
+
+    <footer class="cl-footer">
+      <span>&copy; 2026 cancerplebs.com (OpenProstateAtlas) — MIT code / CC-BY-4.0 data</span>
+      <span>
+        <a href="/daily/">daily log</a> ·
+        <a href="/benchmarks/">benchmarks</a> ·
+        <a href="/methodology/">methodology</a> ·
+        <a href="/downloads/">downloads</a>
+      </span>
+    </footer>
+
+    <script is:inline define:vars={{ searchIndex }}>
+      (function () {
+        const input = document.getElementById("cp-search");
+        const box = document.getElementById("cp-search-results");
+        const toggle = document.getElementById("cp-theme-toggle");
+
+        if (toggle) {
+          toggle.addEventListener("click", () => {
+            const cur = document.documentElement.getAttribute("data-theme");
+            if (cur === "dark") {
+              document.documentElement.removeAttribute("data-theme");
+              localStorage.setItem("cp_theme", "light");
+            } else {
+              document.documentElement.setAttribute("data-theme", "dark");
+              localStorage.setItem("cp_theme", "dark");
+            }
+          });
+        }
+
+        document.addEventListener("keydown", (e) => {
+          if (e.key === "/" && document.activeElement !== input && input) {
+            e.preventDefault();
+            input.focus();
+          }
+          if (e.key === "Escape" && box) {
+            box.classList.remove("open");
+          }
+        });
+
+        if (input && box) {
+          input.addEventListener("input", () => {
+            const q = input.value.trim().toLowerCase();
+            if (!q) {
+              box.classList.remove("open");
+              box.innerHTML = "";
+              return;
+            }
+            const hits = searchIndex.filter(
+              (item) =>
+                item.label.toLowerCase().includes(q) ||
+                item.kind.toLowerCase().includes(q) ||
+                item.tag.toLowerCase().includes(q)
+            ).slice(0, 12);
+
+            if (hits.length === 0) {
+              box.innerHTML = '<div class="cl-search-item" style="color:var(--text-muted)">no matches</div>';
+            } else {
+              box.innerHTML = hits
+                .map(
+                  (h) =>
+                    `<a class="cl-search-item" href="${h.url}">[${h.kind}] ${h.label} <span class="tag">${h.tag}</span></a>`
+                )
+                .join("");
+            }
+            box.classList.add("open");
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

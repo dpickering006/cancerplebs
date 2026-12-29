@@ -1,0 +1,42 @@
+{
+  "release_version": "0.1.0-outline",
+  "status": "ARMED",
+  "evaluated_at_utc": "2026-12-29T05:55:00Z",
+  "gates": [
+    {
+      "id": "ar_lineage_recovery",
+      "subtype": "ar-lineage",
+      "label": "AR & FOXA1 prostate-lineage CRISPR dependency recovery (top 10%)",
+      "status": "PENDING",
+      "detail": "Will execute automatically after Sanger Project Score & CMP ingestion."
+    },
+    {
+      "id": "pten_akt_concordance",
+      "subtype": "pten-deficient",
+      "label": "PIK3CB / AKT inhibitor sensitivity enrichment in PTEN-deficient prostate models",
+      "status": "PENDING",
+      "detail": "Will execute automatically after GDSC1/2 & Sanger CRISPR ingestion."
+    },
+    {
+      "id": "nepc_marker_upregulation",
+      "subtype": "rb1-tp53-nepc",
+      "label": "NEPC upregulation of EZH2, SYP, CHGA, AURKA in nepc_wcm_2016 (p < 0.01)",
+      "status": "PENDING",
+      "detail": "Will execute automatically after cBioPortal nepc_wcm_2016 ingestion."
+    },
+    {
+      "id": "hrd_parp_recovery",
+      "subtype": "hrd-dna-repair",
+      "label": "PARP inhibitor (olaparib/talazoparib/rucaparib) recovery in HRD drug track",
+      "status": "PENDING",
+      "detail": "Will execute automatically after SU2C/MSK + ChEMBL/Open Targets scoring."
+    },
+    {
+      "id": "spop_erg_mutual_exclusivity",
+      "subtype": "spop-mutant",
+      "label": "SPOP mutation vs TMPRSS2-ERG mutual exclusivity in TCGA-PRAD (Fisher p < 0.01)",
+      "status": "PENDING",
+      "detail": "Will execute automatically after TCGA-PRAD ingestion."
+    }
+  ]
+}

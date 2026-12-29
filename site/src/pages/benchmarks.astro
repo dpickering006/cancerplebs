@@ -1,0 +1,45 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import qc from "../data/releases/latest/qc_report.json";
+---
+
+<BaseLayout title="qc benchmarks & positive controls">
+  <div class="cl-topbar">
+    <h1>positive-control qc benchmarks</h1>
+    <span class={`tag ${qc.status === "PASS" ? "tag-pass" : qc.status === "FAIL" ? "tag-fail" : "tag-warn"}`}>
+      status: {qc.status}
+    </span>
+  </div>
+
+  <p style="margin-top:0;">
+    Every multi-omic release on <code>cancerplebs.com</code> must pass strict positive-control recovery gates before publishing. Pan-essential housekeeping genes (depleted in &gt;80% of non-prostate cell lines) are hard-excluded from Top 15 Novel Targets.
+  </p>
+
+  <table class="cl-table">
+    <thead>
+      <tr>
+        <th>gate</th>
+        <th>subtype</th>
+        <th>status</th>
+        <th>benchmark criteria &amp; measured result</th>
+      </tr>
+    </thead>
+    <tbody>
+      {qc.gates.map((g) => (
+        <tr>
+          <td class="mono">{g.id}</td>
+          <td><a href={`/subtypes/${g.subtype}/`}>{g.subtype}</a></td>
+          <td>
+            <span class={`tag ${g.status === "PASS" ? "tag-pass" : g.status === "FAIL" ? "tag-fail" : "tag-warn"}`}>
+              {g.status}
+            </span>
+          </td>
+          <td>
+            <div><strong>{g.label}</strong></div>
+            <div style="color:var(--text-muted); font-size:12px;">{g.detail}</div>
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</BaseLayout>

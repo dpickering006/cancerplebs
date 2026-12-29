@@ -1,0 +1,79 @@
+---
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import drugDossiers from "../../../../data/releases/latest/drug_dossiers.json";
+
+export function getStaticPaths() {
+  return drugDossiers.map((dossier) => ({
+    params: { subtype: dossier.subtype, drug: dossier.slug },
+    props: { dossier },
+  }));
+}
+
+const { dossier } = Astro.props;
+const componentRows = Object.entries(dossier.components);
+const protocolText = [
+  `# Drug Repurposing Dossier: ${dossier.drug} in ${dossier.subtype_name}`,
+  `Source: https://cancerplebs.com/dossiers/drugs/${dossier.subtype}/${dossier.slug}/`,
+  `Max Clinical Phase: ${dossier.max_phase ?? "unknown"} | Trial Status: ${dossier.trial_status}`,
+  `Targets: ${dossier.targets.join(", ")}`,
+  `Evidence Mode: ${dossier.evidence_mode}`,
+  "",
+  "## Checklist",
+  ...dossier.wetlab_checklist.map((step, i) => `${i + 1}. ${step}`),
+].join("\n");
+---
+
+<BaseLayout title={`[drug] ${dossier.drug} — ${dossier.subtype_name}`}>
+  <div class="cl-topbar">
+    <h1>
+      <a href={`/subtypes/${dossier.subtype}/`}>{dossier.subtype}</a> &raquo; [drug] {dossier.drug}
+    </h1>
+    <span>
+      <span class="tag tag-pass">PHASE {dossier.max_phase ?? "?"}</span>
+      {dossier.is_positive_control && <span class="tag tag-info">POSITIVE CONTROL</span>}
+      {dossier.is_outline_preview && <span class="tag tag-warn">OUTLINE PREVIEW</span>}
+    </span>
+  </div>
+
+  <article class="posting-box">
+    <h2 class="posting-title">
+      [drug] {dossier.drug} — {dossier.subtype_name}
+      {dossier.composite_score !== null ? ` (score: ${dossier.composite_score}/100)` : " (score: pending v1 ingest)"}
+    </h2>
+
+    <div class="posting-meta">
+      <span>evidence mode: <strong>{dossier.evidence_mode}</strong></span>
+      <span>trial status: <strong>{dossier.trial_status}</strong></span>
+      <span>known targets: {dossier.targets.join(", ")}</span>
+    </div>
+
+    <h3 style="font-size:14px; margin:10px 0 6px;">Composite Repurposing Decomposition</h3>
+    {componentRows.map(([key, val]) => (
+      <div class="score-bar-row">
+        <span class="mono">{key}</span>
+        <div class="score-bar-track">
+          <div class="score-bar-fill" style={`width: ${val !== null ? Math.round(Number(val) * 100) : 0}%`}></div>
+        </div>
+        <span class="mono">{val !== null ? `${Math.round(Number(val) * 100)}%` : "n/a"}</span>
+      </div>
+    ))}
+
+    <h3 style="font-size:14px; margin:16px 0 6px;">Deterministic Wet-Lab Validation Checklist</h3>
+    <pre id="protocol-text" class="protocol-pre">{protocolText}</pre>
+    <button id="copy-protocol" class="btn" type="button">copy markdown protocol</button>
+  </article>
+
+  <script is:inline>
+    (function () {
+      const btn = document.getElementById("copy-protocol");
+      const pre = document.getElementById("protocol-text");
+      if (btn && pre) {
+        btn.addEventListener("click", async () => {
+          await navigator.clipboard.writeText(pre.textContent || "");
+          btn.textContent = "copied!";
+          setTimeout(() => (btn.textContent = "copy markdown protocol"), 1500);
+        });
+      }
+    })();
+  </script>
+</BaseLayout>

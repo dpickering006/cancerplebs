@@ -1,0 +1,63 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import dailyLogs from "../../data/daily/log_index.json";
+
+export function getStaticPaths() {
+  return dailyLogs.map((entry) => ({
+    params: { date: entry.date },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+---
+
+<BaseLayout title={`daily 24h log — ${entry.date}`}>
+  <div class="cl-topbar">
+    <h1><a href="/daily/">daily 24h lab log</a> &raquo; {entry.date}</h1>
+    <span class="mono" style="font-size:11.5px;">{entry.schedule_note}</span>
+  </div>
+
+  <article class="posting-box">
+    <h2 class="posting-title">[{entry.date}] {entry.headline}</h2>
+    <div class="posting-meta">
+      <span>published_utc: {entry.published_at_utc}</span>
+      <span>trial diffs: {entry.trial_updates_24h.length}</span>
+      <span>paper matches: {entry.paper_updates_24h.length}</span>
+    </div>
+
+    <p>{entry.summary}</p>
+
+    <h3 style="font-size:14px;">What We Did in the Last 24 Hours</h3>
+    <ul>
+      {entry.activity_24h.map((item) => (
+        <li>{item}</li>
+      ))}
+    </ul>
+
+    <h3 style="font-size:14px;">ClinicalTrials.gov 24h Diff</h3>
+    {entry.trial_updates_24h.length > 0 ? (
+      <ul>
+        {entry.trial_updates_24h.map((t) => (
+          <li><code>{t.nct_id}</code> — {t.title} ({t.status})</li>
+        ))}
+      </ul>
+    ) : (
+      <p style="color:var(--text-muted);">No tracked prostate trial changes recorded in this window.</p>
+    )}
+
+    <h3 style="font-size:14px;">Europe PMC / Preprint 24h Sweep</h3>
+    {entry.paper_updates_24h.length > 0 ? (
+      <ul>
+        {entry.paper_updates_24h.map((p) => (
+          <li>{p.title} ({p.journal}, {p.year})</li>
+        ))}
+      </ul>
+    ) : (
+      <p style="color:var(--text-muted);">No new Europe PMC paper matches recorded in this window.</p>
+    )}
+
+    <h3 style="font-size:14px;">Daily Robustness Spotlight</h3>
+    <p>{entry.robustness_spotlight.note}</p>
+  </article>
+</BaseLayout>

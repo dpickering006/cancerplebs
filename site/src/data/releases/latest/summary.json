@@ -1,0 +1,127 @@
+{
+  "release_version": "0.1.0-outline",
+  "status": "outline_preview",
+  "generated_at_utc": "2026-12-29T05:55:00Z",
+  "next_daily_publish_aest": "05:45 AEST (19:45 UTC)",
+  "fingerprint_sha256": "outline-awaiting-v1-multiomic-ingest",
+  "qc_summary": {
+    "status": "ARMED",
+    "passed": 0,
+    "total": 5,
+    "note": "Site outline deployed first for UI/UX review. Positive-control QC gates will execute on the upcoming full multi-omic ingest."
+  },
+  "counts": {
+    "subtypes": 5,
+    "target_dossiers": 2,
+    "drug_dossiers": 2,
+    "datasets_verified": 14
+  },
+  "subtypes": [
+    {
+      "slug": "pten-deficient",
+      "name": "PTEN-Deficient mCRPC",
+      "short_name": "pten-deficient mCRPC",
+      "evidence_mode": "cell_line_and_patient",
+      "badge": "CL+PT",
+      "summary": "Biallelic PTEN deletion or truncating loss (~40-50% of mCRPC) driving constitutive PI3K/AKT/mTOR signaling.",
+      "cohorts": ["Sanger CMP / Project Score", "GDSC1/2", "SU2C-2019", "TCGA-PRAD + RPPA", "HPA"],
+      "n_cell_lines_altered": null,
+      "n_cell_lines_wt": null,
+      "n_patients_total": null,
+      "top_targets": [
+        {
+          "gene": "PIK3CB",
+          "score": null,
+          "status": "positive_control_preview",
+          "tags": ["CTRL", "CL+PT", "OUTLINE"],
+          "note": "Canonical PTEN-null PI3K-beta dependency (awaiting live Sanger/SU2C score)"
+        }
+      ],
+      "top_drugs": [
+        {
+          "drug": "IPATASERTIB",
+          "slug": "ipatasertib",
+          "score": null,
+          "max_phase": 3,
+          "trial_status": "Active Phase III",
+          "tags": ["CTRL", "PHASE-3", "OUTLINE"],
+          "note": "AKT inhibitor positive control in PTEN-deficient mCRPC"
+        }
+      ]
+    },
+    {
+      "slug": "rb1-tp53-nepc",
+      "name": "RB1/TP53 Co-Loss & Neuroendocrine (NEPC)",
+      "short_name": "rb1/tp53 & NEPC",
+      "evidence_mode": "cell_line_and_patient",
+      "badge": "CL+PT",
+      "summary": "AR-independent lineage plasticity driven by RB1 & TP53 loss; highest lethality and unmet clinical need.",
+      "cohorts": ["Sanger CMP / Project Score", "GDSC1/2", "NEPC-WCM-2016", "SU2C-2019", "HPA"],
+      "n_cell_lines_altered": null,
+      "n_cell_lines_wt": null,
+      "n_patients_total": null,
+      "top_targets": [
+        {
+          "gene": "EZH2",
+          "score": null,
+          "status": "positive_control_preview",
+          "tags": ["CTRL", "CL+PT", "OUTLINE"],
+          "note": "Neuroendocrine plasticity epigenetic driver benchmark (NEPC-WCM-2016)"
+        }
+      ],
+      "top_drugs": []
+    },
+    {
+      "slug": "hrd-dna-repair",
+      "name": "HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12)",
+      "short_name": "hrd / brca2 / atm / cdk12",
+      "evidence_mode": "patient_driven_no_cell_line_model",
+      "badge": "PT-ONLY",
+      "summary": "Homologous recombination & tandem-duplicator DNA-repair defects sensitized to replication stress & PARP inhibition.",
+      "cohorts": ["SU2C-2019", "MSK-CDK12-2020", "TCGA-PRAD", "Open Targets", "ChEMBL", "HPA"],
+      "n_cell_lines_altered": null,
+      "n_cell_lines_wt": null,
+      "n_patients_total": null,
+      "top_targets": [],
+      "top_drugs": [
+        {
+          "drug": "OLAPARIB",
+          "slug": "olaparib",
+          "score": null,
+          "max_phase": 4,
+          "trial_status": "Approved / SOC",
+          "tags": ["CTRL", "FDA-4", "PT-ONLY", "OUTLINE"],
+          "note": "PARP inhibitor positive control for BRCA2/HRD mCRPC"
+        }
+      ]
+    },
+    {
+      "slug": "ar-lineage",
+      "name": "AR-Driven & Prostate Lineage-Selective",
+      "short_name": "ar-driven & lineage",
+      "evidence_mode": "cell_line_and_patient",
+      "badge": "CL+PT",
+      "summary": "Androgen-receptor amplified or lineage-addicted tumors dependent on the AR/FOXA1/HOXB13 transcriptional circuit.",
+      "cohorts": ["Sanger CMP / Project Score", "GDSC1/2", "ProCan Proteomics", "SU2C-2019", "TCGA-PRAD"],
+      "n_cell_lines_altered": null,
+      "n_cell_lines_wt": null,
+      "n_patients_total": null,
+      "top_targets": [],
+      "top_drugs": []
+    },
+    {
+      "slug": "spop-mutant",
+      "name": "SPOP-Mutant Prostate Cancer",
+      "short_name": "spop-mutant",
+      "evidence_mode": "patient_driven_no_cell_line_model",
+      "badge": "PT-ONLY",
+      "summary": "Canonical SPOP MATH-domain hotspot mutations (~10% of PRAD/mCRPC); 0 endogenous DepMap cell lines -> Patient-Cohort Driven track.",
+      "cohorts": ["TCGA-PRAD + RPPA", "SU2C-2019", "MSK-CDK12-2020", "Open Targets", "ChEMBL", "HPA"],
+      "n_cell_lines_altered": 0,
+      "n_cell_lines_wt": null,
+      "n_patients_total": null,
+      "top_targets": [],
+      "top_drugs": []
+    }
+  ]
+}

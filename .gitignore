@@ -1,0 +1,28 @@
+# Python & uv
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# Local caches & temporary spill (pinned to /mnt/dumbprime/cancer)
+.cache/
+.tmp/
+
+# Heavy raw & intermediate multi-omic data (never committed to git)
+data/raw/
+data/processed/
+!data/raw/dropin/.gitkeep
+
+# Astro build & node
+site/node_modules/
+site/dist/
+site/.astro/
+.wrangler/
+
+# Never commit credentials
+.env
+.env.*
+*.pem
+*.key

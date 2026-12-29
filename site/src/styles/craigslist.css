@@ -1,0 +1,491 @@
+/* Modern Craigslist / Early-Internet Open-Science Directory Stylesheet for cancerplebs.com */
+
+:root {
+  --bg: #ffffff;
+  --bg-rail: #f4f4f4;
+  --bg-bar: #eeeeee;
+  --bg-notice: #fffbe6;
+  --bg-card: #fafafa;
+  --text: #111111;
+  --text-muted: #555555;
+  --border: #cccccc;
+  --border-light: #e4e4e4;
+  --link: #0000ee;
+  --link-visited: #551a8b;
+  --link-hover: #cc0000;
+  --accent-pass: #0a6e2e;
+  --accent-pass-bg: #e7f6ec;
+  --accent-warn: #8a5300;
+  --accent-warn-bg: #fff3cd;
+  --accent-fail: #a61b1b;
+  --accent-fail-bg: #fde8e8;
+  --tag-bg: #eef2ff;
+  --tag-text: #1d3a8a;
+  --font-serif: Georgia, "Times New Roman", Times, serif;
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, Helvetica, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1115;
+  --bg-rail: #161920;
+  --bg-bar: #1e222b;
+  --bg-notice: #241f0d;
+  --bg-card: #15181f;
+  --text: #e6e8ec;
+  --text-muted: #9aa2b1;
+  --border: #303643;
+  --border-light: #242934;
+  --link: #7ab3ff;
+  --link-visited: #c19bff;
+  --link-hover: #ff8080;
+  --accent-pass: #5de08b;
+  --accent-pass-bg: #122b1b;
+  --accent-warn: #f6c453;
+  --accent-warn-bg: #2c230c;
+  --accent-fail: #ff7b7b;
+  --accent-fail-bg: #321313;
+  --tag-bg: #1b2540;
+  --tag-text: #9ec0ff;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.45;
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: var(--link);
+  text-decoration: none;
+}
+
+a:visited {
+  color: var(--link-visited);
+}
+
+a:hover {
+  text-decoration: underline;
+  color: var(--link-hover);
+}
+
+code, pre, .mono {
+  font-family: var(--font-mono);
+}
+
+/* Top non-clinical research notice strip */
+.notice-strip {
+  background: var(--bg-notice);
+  border-bottom: 1px solid var(--border);
+  padding: 5px 14px;
+  font-size: 12px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.notice-strip strong {
+  font-weight: 700;
+}
+
+/* Main 3-rail Craigslist shell */
+.cl-shell {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 12px 14px 36px;
+  display: grid;
+  grid-template-columns: 205px minmax(0, 1fr) 180px;
+  gap: 16px;
+  align-items: start;
+}
+
+.cl-shell-wide {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 12px 14px 36px;
+  display: grid;
+  grid-template-columns: 205px minmax(0, 1fr);
+  gap: 18px;
+  align-items: start;
+}
+
+.cl-rail {
+  background: var(--bg-rail);
+  border: 1px solid var(--border-light);
+  padding: 10px 11px;
+  font-size: 13px;
+}
+
+.cl-logo {
+  font-family: var(--font-serif);
+  font-size: 27px;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  line-height: 1.1;
+  margin: 0 0 2px;
+  text-align: center;
+}
+
+.cl-logo a, .cl-logo a:visited {
+  color: var(--link);
+}
+
+.cl-sublogo {
+  text-align: center;
+  font-size: 11px;
+  color: var(--text-muted);
+  margin-bottom: 10px;
+  font-family: var(--font-mono);
+}
+
+.cl-search-wrap {
+  margin: 8px 0 10px;
+}
+
+.cl-search-input {
+  width: 100%;
+  padding: 5px 7px;
+  font-size: 13px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+}
+
+.cl-search-results {
+  margin-top: 6px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  max-height: 240px;
+  overflow-y: auto;
+  display: none;
+  font-size: 12px;
+}
+
+.cl-search-results.open {
+  display: block;
+}
+
+.cl-search-item {
+  display: block;
+  padding: 5px 7px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.cl-search-item:last-child {
+  border-bottom: none;
+}
+
+.cl-rail-section {
+  margin-top: 10px;
+  padding-top: 8px;
+  border-top: 1px solid var(--border-light);
+}
+
+.cl-rail-title {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: lowercase;
+  color: var(--text-muted);
+  margin: 0 0 5px;
+  font-family: var(--font-mono);
+}
+
+.cl-rail-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cl-rail-list li {
+  margin: 3px 0;
+}
+
+/* Center header bar (classic Craigslist region bar) */
+.cl-topbar {
+  background: var(--bg-bar);
+  border: 1px solid var(--border);
+  padding: 6px 12px;
+  margin-bottom: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.cl-topbar h1 {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  font-family: var(--font-serif);
+}
+
+.cl-pulse-bar {
+  border: 1px solid var(--border);
+  background: var(--bg-card);
+  padding: 7px 11px;
+  margin-bottom: 12px;
+  font-size: 12.5px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+/* 3-column directory grid */
+.cl-dir-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.cl-cat {
+  margin-bottom: 14px;
+}
+
+.cl-cat-head {
+  background: var(--bg-bar);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 4px 7px;
+  font-weight: 700;
+  font-size: 13.5px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 6px;
+}
+
+.cl-cat-desc {
+  font-size: 11.5px;
+  color: var(--text-muted);
+  padding: 4px 2px 5px;
+}
+
+.cl-cat-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.cl-cat-list li {
+  padding: 3px 2px;
+  border-bottom: 1px dotted var(--border-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.cl-cat-list li:last-child {
+  border-bottom: none;
+}
+
+/* Inline badges / pills */
+.tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  padding: 1px 4px;
+  border: 1px solid var(--border);
+  background: var(--bg-rail);
+  color: var(--text-muted);
+  white-space: nowrap;
+}
+
+.tag-pass {
+  background: var(--accent-pass-bg);
+  color: var(--accent-pass);
+  border-color: var(--accent-pass);
+}
+
+.tag-warn {
+  background: var(--accent-warn-bg);
+  color: var(--accent-warn);
+  border-color: var(--accent-warn);
+}
+
+.tag-fail {
+  background: var(--accent-fail-bg);
+  color: var(--accent-fail);
+  border-color: var(--accent-fail);
+}
+
+.tag-info {
+  background: var(--tag-bg);
+  color: var(--tag-text);
+  border-color: var(--tag-text);
+}
+
+/* Dense Craigslist listing tables */
+.cl-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  margin: 10px 0;
+  padding: 7px 9px;
+  background: var(--bg-rail);
+  border: 1px solid var(--border-light);
+  font-size: 12.5px;
+}
+
+.cl-controls input[type="search"],
+.cl-controls select {
+  padding: 3px 6px;
+  font-size: 12.5px;
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text);
+}
+
+.cl-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  margin-top: 6px;
+}
+
+.cl-table th {
+  text-align: left;
+  background: var(--bg-bar);
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  padding: 5px 7px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  cursor: pointer;
+  user-select: none;
+}
+
+.cl-table td {
+  padding: 5px 7px;
+  border-bottom: 1px solid var(--border-light);
+  vertical-align: top;
+}
+
+.cl-table tr:hover td {
+  background: var(--bg-card);
+}
+
+/* Posting / Dossier view */
+.posting-box {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  padding: 14px 16px;
+  margin-bottom: 14px;
+}
+
+.posting-title {
+  font-family: var(--font-serif);
+  font-size: 21px;
+  margin: 0 0 6px;
+}
+
+.posting-meta {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  color: var(--text-muted);
+  padding-bottom: 10px;
+  margin-bottom: 12px;
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.score-bar-row {
+  display: grid;
+  grid-template-columns: 185px minmax(0, 1fr) 52px;
+  gap: 8px;
+  align-items: center;
+  margin: 5px 0;
+  font-size: 12.5px;
+}
+
+.score-bar-track {
+  height: 11px;
+  background: var(--bg-bar);
+  border: 1px solid var(--border);
+}
+
+.score-bar-fill {
+  height: 100%;
+  background: var(--link);
+}
+
+.protocol-pre {
+  background: var(--bg-rail);
+  border: 1px solid var(--border);
+  padding: 10px 12px;
+  font-size: 12px;
+  overflow-x: auto;
+  white-space: pre-wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 3px 8px;
+  font-size: 12px;
+  font-family: var(--font-mono);
+  border: 1px solid var(--border);
+  background: var(--bg-bar);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--bg-card);
+  text-decoration: none;
+}
+
+.cl-footer {
+  max-width: 1180px;
+  margin: 0 auto;
+  border-top: 1px solid var(--border);
+  padding: 10px 14px 24px;
+  font-size: 12px;
+  color: var(--text-muted);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+/* Responsive */
+@media (max-width: 980px) {
+  .cl-shell {
+    grid-template-columns: 190px minmax(0, 1fr);
+  }
+  .cl-rail-right {
+    grid-column: 1 / -1;
+  }
+  .cl-dir-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .cl-shell, .cl-shell-wide {
+    grid-template-columns: 1fr;
+  }
+  .cl-dir-grid {
+    grid-template-columns: 1fr;
+  }
+  .score-bar-row {
+    grid-template-columns: 130px minmax(0, 1fr) 44px;
+  }
+}

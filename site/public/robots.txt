@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://cancerplebs.com/sitemap-index.xml

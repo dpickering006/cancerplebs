@@ -1,0 +1,67 @@
+[
+  {
+    "subtype": "pten-deficient",
+    "subtype_name": "PTEN-Deficient mCRPC",
+    "gene": "PIK3CB",
+    "evidence_mode": "cell_line_and_patient",
+    "is_positive_control": true,
+    "is_outline_preview": true,
+    "composite_score": null,
+    "components": {
+      "crispr_dependency": null,
+      "patient_grounding": null,
+      "proteomics": null,
+      "druggability": null,
+      "safety_specificity": null
+    },
+    "stats": {
+      "prostate_lines_altered_n": null,
+      "prostate_lines_wt_n": null,
+      "hedges_g": null,
+      "welch_p": null,
+      "pan_essential_frac": null,
+      "patient_expr_diff": null,
+      "cox_hr": null
+    },
+    "trials": [],
+    "papers": [],
+    "wetlab_checklist": [
+      "STATUS: Outline layout preview. Exact statistical values, cell-line panel contrasts, and live NCT trials will populate on the v1 multi-omic pipeline run.",
+      "Subtype context: PTEN-deficient mCRPC (LNCaP / PC-3 / C4-2B vs PTEN-intact 22Rv1 / DU-145 / VCaP).",
+      "Assay class: CRISPR/siRNA knockdown or isoform-selective PI3K-beta inhibitor dose-response (CellTiter-Glo 72-96h + p-AKT S473 Western blot).",
+      "Positive control comparator: AKT inhibitor (ipatasertib / capivasertib)."
+    ]
+  },
+  {
+    "subtype": "rb1-tp53-nepc",
+    "subtype_name": "RB1/TP53 Co-Loss & Neuroendocrine (NEPC)",
+    "gene": "EZH2",
+    "evidence_mode": "cell_line_and_patient",
+    "is_positive_control": true,
+    "is_outline_preview": true,
+    "composite_score": null,
+    "components": {
+      "crispr_dependency": null,
+      "patient_grounding": null,
+      "proteomics": null,
+      "druggability": null,
+      "safety_specificity": null
+    },
+    "stats": {
+      "prostate_lines_altered_n": null,
+      "prostate_lines_wt_n": null,
+      "hedges_g": null,
+      "welch_p": null,
+      "pan_essential_frac": null,
+      "patient_expr_diff": null,
+      "cox_hr": null
+    },
+    "trials": [],
+    "papers": [],
+    "wetlab_checklist": [
+      "STATUS: Outline layout preview. Exact NEPC-WCM-2016 differential expression, survival, and ProCan proteomics values will populate on the v1 multi-omic run.",
+      "Subtype context: RB1/TP53 co-loss & neuroendocrine prostate cancer (NCI-H660 / DU-145 vs AR+ adenocarcinoma lines).",
+      "Assay class: EZH2 enzymatic inhibition (tazemetostat / CPI-1205) +/- AR re-sensitization panel (H3K27me3 depletion + SYP/CHGA/AR qPCR)."
+    ]
+  }
+]

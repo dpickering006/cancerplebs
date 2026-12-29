@@ -1,0 +1,17 @@
+# Cloudflare Pages & DNS via Google Secret Manager (credentials never stored on disk)
+
+gcp_project: "sovereign-478723"
+account_id_secret: "cloudflare-account-id"
+api_token_secrets:
+  - "DUMBPRIME_CLOUDFLARE_API_TOKEN"
+  - "cloudflare-api-token"
+
+domain: "cancerplebs.com"
+www_domain: "www.cancerplebs.com"
+pages_project: "cancerplebs"
+production_branch: "main"
+dist_dir: "site/dist"
+schedule:
+  timezone: "Australia/Brisbane"  # Fixed AEST (UTC+10, no DST)
+  local_time: "05:45"
+  utc_cron: "45 19 * * *"

@@ -1,0 +1,78 @@
+---
+import BaseLayout from "../../../../layouts/BaseLayout.astro";
+import targetDossiers from "../../../../data/releases/latest/target_dossiers.json";
+
+export function getStaticPaths() {
+  return targetDossiers.map((dossier) => ({
+    params: { subtype: dossier.subtype, gene: dossier.gene.toLowerCase() },
+    props: { dossier },
+  }));
+}
+
+const { dossier } = Astro.props;
+const componentRows = Object.entries(dossier.components);
+const protocolText = [
+  `# Wet-Lab Validation Dossier: ${dossier.gene} in ${dossier.subtype_name}`,
+  `Source: https://cancerplebs.com/dossiers/targets/${dossier.subtype}/${dossier.gene.toLowerCase()}/`,
+  `Evidence Mode: ${dossier.evidence_mode}`,
+  `Composite Score: ${dossier.composite_score ?? "pending v1 ingest"}`,
+  "",
+  "## Checklist",
+  ...dossier.wetlab_checklist.map((step, i) => `${i + 1}. ${step}`),
+].join("\n");
+---
+
+<BaseLayout title={`[target] ${dossier.gene} — ${dossier.subtype_name}`}>
+  <div class="cl-topbar">
+    <h1>
+      <a href={`/subtypes/${dossier.subtype}/`}>{dossier.subtype}</a> &raquo; [target] {dossier.gene}
+    </h1>
+    <span>
+      {dossier.is_positive_control && <span class="tag tag-info">POSITIVE CONTROL</span>}
+      {dossier.is_outline_preview && <span class="tag tag-warn">OUTLINE PREVIEW</span>}
+    </span>
+  </div>
+
+  <article class="posting-box">
+    <h2 class="posting-title">
+      [target] {dossier.gene} — {dossier.subtype_name}
+      {dossier.composite_score !== null ? ` (score: ${dossier.composite_score}/100)` : " (score: pending v1 ingest)"}
+    </h2>
+
+    <div class="posting-meta">
+      <span>evidence mode: <strong>{dossier.evidence_mode}</strong></span>
+      <span>prostate lines altered N={dossier.stats.prostate_lines_altered_n ?? "pending"}</span>
+      <span>prostate lines WT N={dossier.stats.prostate_lines_wt_n ?? "pending"}</span>
+      <span>pan-essential frac: {dossier.stats.pan_essential_frac ?? "pending"}</span>
+    </div>
+
+    <h3 style="font-size:14px; margin:10px 0 6px;">Composite Evidence Decomposition</h3>
+    {componentRows.map(([key, val]) => (
+      <div class="score-bar-row">
+        <span class="mono">{key}</span>
+        <div class="score-bar-track">
+          <div class="score-bar-fill" style={`width: ${val !== null ? Math.round(Number(val) * 100) : 0}%`}></div>
+        </div>
+        <span class="mono">{val !== null ? `${Math.round(Number(val) * 100)}%` : "n/a"}</span>
+      </div>
+    ))}
+
+    <h3 style="font-size:14px; margin:16px 0 6px;">Deterministic Wet-Lab Validation Checklist</h3>
+    <pre id="protocol-text" class="protocol-pre">{protocolText}</pre>
+    <button id="copy-protocol" class="btn" type="button">copy markdown protocol</button>
+  </article>
+
+  <script is:inline>
+    (function () {
+      const btn = document.getElementById("copy-protocol");
+      const pre = document.getElementById("protocol-text");
+      if (btn && pre) {
+        btn.addEventListener("click", async () => {
+          await navigator.clipboard.writeText(pre.textContent || "");
+          btn.textContent = "copied!";
+          setTimeout(() => (btn.textContent = "copy markdown protocol"), 1500);
+        });
+      }
+    })();
+  </script>
+</BaseLayout>

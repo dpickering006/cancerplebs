@@ -1,0 +1,136 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import summary from "../../data/releases/latest/summary.json";
+
+export function getStaticPaths() {
+  return summary.subtypes.map((subtype) => ({
+    params: { slug: subtype.slug },
+    props: { subtype },
+  }));
+}
+
+const { subtype } = Astro.props;
+---
+
+<BaseLayout title={subtype.name}>
+  <div class="cl-topbar">
+    <h1>{subtype.name}</h1>
+    <span class={`tag ${subtype.badge === "CL+PT" ? "tag-info" : "tag-warn"}`}>
+      evidence mode: {subtype.evidence_mode}
+    </span>
+  </div>
+
+  <div class="posting-box">
+    <p style="margin:0 0 8px;">{subtype.summary}</p>
+    <div class="posting-meta" style="margin-bottom:0; padding-bottom:0; border-bottom:none;">
+      <span>cohorts: {subtype.cohorts.join(", ")}</span>
+      <span>prostate lines altered: {subtype.n_cell_lines_altered ?? "pending ingest"}</span>
+      <span>prostate lines WT: {subtype.n_cell_lines_wt ?? "pending ingest"}</span>
+      <span>patient tumors: {subtype.n_patients_total ?? "pending ingest"}</span>
+    </div>
+  </div>
+
+  <div class="cl-controls">
+    <label>
+      filter:
+      <input id="subtype-filter" type="search" placeholder="gene, drug, tag..." />
+    </label>
+    <span class="mono" style="font-size:11.5px; color:var(--text-muted);">
+      click column headers to sort · full CSV/Parquet in <a href="/downloads/">downloads</a>
+    </span>
+  </div>
+
+  <h2 style="font-size:15px; margin:14px 0 4px;">Track A — Novel Genetic Targets</h2>
+  <table class="cl-table" data-sortable>
+    <thead>
+      <tr>
+        <th>gene</th>
+        <th>score</th>
+        <th>tags</th>
+        <th>summary / notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      {subtype.top_targets.length > 0 ? (
+        subtype.top_targets.map((t) => (
+          <tr>
+            <td>
+              <a href={`/dossiers/targets/${subtype.slug}/${t.gene.toLowerCase()}/`}>
+                <strong>{t.gene}</strong>
+              </a>
+            </td>
+            <td class="mono">{t.score !== null ? t.score : "pending"}</td>
+            <td>
+              {t.tags.map((tg) => (
+                <span class="tag" style="margin-right:3px;">{tg}</span>
+              ))}
+            </td>
+            <td>{t.note}</td>
+          </tr>
+        ))
+      ) : (
+        <tr>
+          <td colspan="4" style="color:var(--text-muted);">
+            Awaiting v1 multi-omic ingestion &amp; positive-control QC pass for {subtype.short_name}.
+          </td>
+        </tr>
+      )}
+    </tbody>
+  </table>
+
+  <h2 style="font-size:15px; margin:18px 0 4px;">Track B — Drug Repurposing Candidates</h2>
+  <table class="cl-table" data-sortable>
+    <thead>
+      <tr>
+        <th>drug</th>
+        <th>score</th>
+        <th>max phase</th>
+        <th>trial status</th>
+        <th>tags</th>
+        <th>notes</th>
+      </tr>
+    </thead>
+    <tbody>
+      {subtype.top_drugs.length > 0 ? (
+        subtype.top_drugs.map((d) => (
+          <tr>
+            <td>
+              <a href={`/dossiers/drugs/${subtype.slug}/${d.slug}/`}>
+                <strong>{d.drug}</strong>
+              </a>
+            </td>
+            <td class="mono">{d.score !== null ? d.score : "pending"}</td>
+            <td class="mono">{d.max_phase ?? "?"}</td>
+            <td>{d.trial_status}</td>
+            <td>
+              {d.tags.map((tg) => (
+                <span class="tag" style="margin-right:3px;">{tg}</span>
+              ))}
+            </td>
+            <td>{d.note}</td>
+          </tr>
+        ))
+      ) : (
+        <tr>
+          <td colspan="6" style="color:var(--text-muted);">
+            Awaiting v1 multi-omic ingestion &amp; GDSC/ChEMBL scoring for {subtype.short_name}.
+          </td>
+        </tr>
+      )}
+    </tbody>
+  </table>
+
+  <script is:inline>
+    (function () {
+      const filterInput = document.getElementById("subtype-filter");
+      if (filterInput) {
+        filterInput.addEventListener("input", () => {
+          const q = filterInput.value.trim().toLowerCase();
+          document.querySelectorAll(".cl-table tbody tr").forEach((row) => {
+            row.style.display = row.textContent.toLowerCase().includes(q) ? "" : "none";
+          });
+        });
+      }
+    })();
+  </script>
+</BaseLayout>

@@ -1,0 +1,180 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import summary from "../data/releases/latest/summary.json";
+import dailyLogs from "../data/daily/log_index.json";
+import provenance from "../data/releases/latest/provenance.json";
+
+const latestDaily = dailyLogs[0];
+const [pten, nepc, hrd, ar, spop] = summary.subtypes;
+---
+
+<BaseLayout title="prostate cancer open target & repurposing directory" showRightRail={true}>
+  <div class="cl-topbar">
+    <h1>prostate cancer — lethal mCRPC &amp; neuroendocrine (NEPC)</h1>
+    <span class="mono" style="font-size:12px;">
+      100% deterministic · zero paywalls · zero trackers
+    </span>
+  </div>
+
+  <!-- Last 24 Hours Daily Lab Log Pulse Strip -->
+  <div class="cl-pulse-bar">
+    <span>
+      <span class="tag tag-info">LAST 24H</span>
+      <strong class="mono">[{latestDaily.date}]</strong>
+      {latestDaily.headline}
+    </span>
+    <a href={`/daily/${latestDaily.date}/`}><strong>read full 24h log &raquo;</strong></a>
+  </div>
+
+  {summary.status === "outline_preview" && (
+    <div class="cl-pulse-bar" style="background: var(--accent-warn-bg); border-color: var(--accent-warn);">
+      <span>
+        <strong>Layout Preview Mode ({summary.release_version}):</strong> Structure, routing, and modern Craigslist directory UX are live for review. Full Sanger Project Score, GDSC1/2, ProCan proteomics, cBioPortal (SU2C-2019, NEPC-WCM-2016, TCGA-PRAD, MSK-CDK12), HPA, Open Targets, and ChEMBL multi-omic scoring will populate next.
+      </span>
+    </div>
+  )}
+
+  <!-- Classic 3-Column Craigslist Directory Grid -->
+  <div class="cl-dir-grid">
+    <!-- Column 1 -->
+    <div>
+      {[pten, nepc].map((sub) => (
+        <section class="cl-cat">
+          <div class="cl-cat-head">
+            <a href={`/subtypes/${sub.slug}/`}>{sub.short_name}</a>
+            <span class={`tag ${sub.badge === "CL+PT" ? "tag-info" : "tag-warn"}`}>{sub.badge}</span>
+          </div>
+          <div class="cl-cat-desc">{sub.summary}</div>
+          <ul class="cl-cat-list">
+            <li>
+              <a href={`/subtypes/${sub.slug}/`}><strong>browse all targets &amp; drugs</strong></a>
+              <span class="mono" style="font-size:11px; color:var(--text-muted);">hub &raquo;</span>
+            </li>
+            {sub.top_targets.slice(0, 6).map((t) => (
+              <li>
+                <a href={`/dossiers/targets/${sub.slug}/${t.gene.toLowerCase()}/`}>
+                  [target] {t.gene}
+                </a>
+                <span>
+                  {t.score !== null ? <span class="mono">{t.score}</span> : <span class="tag">preview</span>}
+                </span>
+              </li>
+            ))}
+            {sub.top_drugs.slice(0, 6).map((d) => (
+              <li>
+                <a href={`/dossiers/drugs/${sub.slug}/${d.slug}/`}>
+                  [drug] {d.drug.toLowerCase()}
+                </a>
+                <span>
+                  {d.score !== null ? <span class="mono">{d.score}</span> : <span class="tag">preview</span>}
+                </span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    <!-- Column 2 -->
+    <div>
+      {[hrd, ar].map((sub) => (
+        <section class="cl-cat">
+          <div class="cl-cat-head">
+            <a href={`/subtypes/${sub.slug}/`}>{sub.short_name}</a>
+            <span class={`tag ${sub.badge === "CL+PT" ? "tag-info" : "tag-warn"}`}>{sub.badge}</span>
+          </div>
+          <div class="cl-cat-desc">{sub.summary}</div>
+          <ul class="cl-cat-list">
+            <li>
+              <a href={`/subtypes/${sub.slug}/`}><strong>browse all targets &amp; drugs</strong></a>
+              <span class="mono" style="font-size:11px; color:var(--text-muted);">hub &raquo;</span>
+            </li>
+            {sub.top_targets.slice(0, 6).map((t) => (
+              <li>
+                <a href={`/dossiers/targets/${sub.slug}/${t.gene.toLowerCase()}/`}>
+                  [target] {t.gene}
+                </a>
+                <span>
+                  {t.score !== null ? <span class="mono">{t.score}</span> : <span class="tag">preview</span>}
+                </span>
+              </li>
+            ))}
+            {sub.top_drugs.slice(0, 6).map((d) => (
+              <li>
+                <a href={`/dossiers/drugs/${sub.slug}/${d.slug}/`}>
+                  [drug] {d.drug.toLowerCase()}
+                </a>
+                <span>
+                  {d.score !== null ? <span class="mono">{d.score}</span> : <span class="tag">preview</span>}
+                </span>
+              </li>
+            ))}
+            {sub.top_targets.length === 0 && sub.top_drugs.length === 0 && (
+              <li style="color:var(--text-muted); font-size:12px;">
+                awaiting v1 multi-omic ingest &amp; QC pass
+              </li>
+            )}
+          </ul>
+        </section>
+      ))}
+    </div>
+
+    <!-- Column 3 -->
+    <div>
+      <section class="cl-cat">
+        <div class="cl-cat-head">
+          <a href={`/subtypes/${spop.slug}/`}>{spop.short_name}</a>
+          <span class="tag tag-warn">{spop.badge}</span>
+        </div>
+        <div class="cl-cat-desc">{spop.summary}</div>
+        <ul class="cl-cat-list">
+          <li>
+            <a href={`/subtypes/${spop.slug}/`}><strong>browse patient-cohort track</strong></a>
+            <span class="mono" style="font-size:11px; color:var(--text-muted);">hub &raquo;</span>
+          </li>
+          {spop.top_targets.length === 0 && (
+            <li style="color:var(--text-muted); font-size:12px;">
+              0 endogenous DepMap lines — patient-tumor track queued for v1 ingest
+            </li>
+          )}
+        </ul>
+      </section>
+
+      <section class="cl-cat">
+        <div class="cl-cat-head">
+          <a href="/daily/">daily 24h lab log</a>
+          <span class="tag">05:45 AEST</span>
+        </div>
+        <ul class="cl-cat-list">
+          {dailyLogs.slice(0, 5).map((log) => (
+            <li>
+              <a href={`/daily/${log.date}/`}>
+                [{log.date}] {log.headline}
+              </a>
+            </li>
+          ))}
+          <li>
+            <a href="/benchmarks/">positive-control qc scorecard ({summary.qc_summary.status})</a>
+          </li>
+        </ul>
+      </section>
+
+      <section class="cl-cat">
+        <div class="cl-cat-head">
+          <a href="/downloads/">open datasets ({provenance.sources.length})</a>
+          <span class="tag tag-pass">HTTP 200</span>
+        </div>
+        <ul class="cl-cat-list">
+          {provenance.sources.slice(0, 7).map((src) => (
+            <li>
+              <a href={src.url} target="_blank" rel="noopener noreferrer">{src.name}</a>
+            </li>
+          ))}
+          <li>
+            <a href="/downloads/"><strong>all sources, sha-256 &amp; bulk parquet &raquo;</strong></a>
+          </li>
+        </ul>
+      </section>
+    </div>
+  </div>
+</BaseLayout>

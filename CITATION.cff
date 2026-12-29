@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "cancerplebs.com (OpenProstateAtlas): Deterministic Open-Science Target Discovery and Drug Repurposing Directory for Lethal Prostate Cancer"
+message: "If you use datasets, scores, or wet-lab dossiers from cancerplebs.com, please cite this repository and the upstream primary cohorts."
+type: software
+authors:
+  - name: "cancerplebs.com Open Contributors"
+url: "https://cancerplebs.com"
+license: MIT
+keywords:
+  - prostate cancer
+  - mCRPC
+  - neuroendocrine prostate cancer
+  - drug repurposing
+  - synthetic lethality
+  - CRISPR dependency
+  - open science

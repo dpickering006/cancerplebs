@@ -1,0 +1,69 @@
+# 5 Lethal Prostate Cancer Molecular Subtypes (Prostate-Only Cell Lines + Patient-Driven Fallback)
+
+min_cell_lines_per_group: 2
+
+subtypes:
+  pten-deficient:
+    name: "PTEN-Deficient mCRPC"
+    short_name: "pten-deficient"
+    summary: "Biallelic PTEN deletion or truncating loss (~40-50% of mCRPC) driving constitutive PI3K/AKT/mTOR signaling."
+    driver_genes: ["PTEN"]
+    alteration_rule: "lof_or_homdel"
+    primary_patient_cohorts: ["prad_su2c_2019", "prad_tcga_pan_can_atlas_2018", "prad_cdk12_mskcc_2020"]
+    known_altered_cell_lines: ["LNCaP-Clone-FGC", "LNCaP", "PC-3", "PC3", "C4-2B", "MDA-PCa-2b"]
+    known_wt_cell_lines: ["22Rv1", "DU-145", "DU145", "VCaP", "NCI-H660", "BPH-1"]
+    positive_control_targets: ["PIK3CB", "AKT1", "AKT2", "MTOR"]
+    positive_control_drugs: ["IPATASERTIB", "AFURESERTIB", "CAPIVASERTIB", "AZD5363", "MK-2206", "UPROSERTIB", "ALPELISIB", "PICTILISIB", "TAS-117", "AKT INHIBITOR VIII", "DACTOLISIB"]
+    standard_of_care_drugs: ["ENZALUTAMIDE", "ABIRATERONE", "DOCETAXEL", "CABAZITAXEL"]
+
+  rb1-tp53-nepc:
+    name: "RB1/TP53 Co-Loss & Neuroendocrine (NEPC)"
+    short_name: "rb1-tp53 / nepc"
+    summary: "AR-independent lineage plasticity driven by RB1 & TP53 loss; highest lethality and unmet clinical need in prostate cancer."
+    driver_genes: ["RB1", "TP53"]
+    alteration_rule: "rb1_tp53_or_nepc"
+    primary_patient_cohorts: ["nepc_wcm_2016", "prad_su2c_2019", "prad_tcga_pan_can_atlas_2018"]
+    known_altered_cell_lines: ["NCI-H660", "DU-145", "DU145", "PC-3", "PC3"]
+    known_wt_cell_lines: ["LNCaP-Clone-FGC", "LNCaP", "22Rv1", "VCaP", "MDA-PCa-2b"]
+    positive_control_targets: ["EZH2", "AURKA", "BCL2", "CHGA", "SYP", "ASCL1", "SOX2", "DLL3"]
+    positive_control_drugs: ["ALISERTIB", "VENETOCLAX", "NAVITOCLAX", "TAZEMETOSTAT", "ETOPOSIDE", "CISPLATIN", "CARBOPLATIN"]
+    standard_of_care_drugs: ["CISPLATIN", "CARBOPLATIN", "ETOPOSIDE"]
+
+  hrd-dna-repair:
+    name: "HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12)"
+    short_name: "hrd / dna-repair"
+    summary: "Homologous recombination or tandem-duplicator DNA-repair defects (BRCA2, ATM, CDK12, PALB2, CHEK2) sensitized to replication stress & PARP inhibition."
+    driver_genes: ["BRCA2", "ATM", "CDK12", "BRCA1", "PALB2"]
+    alteration_rule: "any_lof_or_homdel"
+    primary_patient_cohorts: ["prad_su2c_2019", "prad_cdk12_mskcc_2020", "prad_tcga_pan_can_atlas_2018"]
+    known_altered_cell_lines: []
+    known_wt_cell_lines: []
+    positive_control_targets: ["PARP1", "PARP2", "ATR", "WEE1", "POLQ", "CHEK1", "PRMT5"]
+    positive_control_drugs: ["OLAPARIB", "RUCAPARIB", "TALAZOPARIB", "NIRAPARIB", "VELIPARIB", "BERZOSERTIB", "ADAVOSERTIB"]
+    standard_of_care_drugs: ["OLAPARIB", "RUCAPARIB", "TALAZOPARIB", "NIRAPARIB"]
+
+  ar-lineage:
+    name: "AR-Driven & Prostate Lineage-Selective"
+    short_name: "ar / lineage"
+    summary: "Androgen-receptor amplified or lineage-addicted prostate adenocarcinomas dependent on the AR/FOXA1/HOXB13 transcriptional circuit."
+    driver_genes: ["AR", "FOXA1", "HOXB13"]
+    alteration_rule: "ar_lineage"
+    primary_patient_cohorts: ["prad_su2c_2019", "prad_tcga_pan_can_atlas_2018", "nepc_wcm_2016"]
+    known_altered_cell_lines: ["LNCaP-Clone-FGC", "LNCaP", "VCaP", "22Rv1", "MDA-PCa-2b", "C4-2B"]
+    known_wt_cell_lines: ["PC-3", "PC3", "DU-145", "DU145", "NCI-H660"]
+    positive_control_targets: ["AR", "FOXA1", "HOXB13", "NKX3-1", "EP300", "SMARCA4", "CDK9"]
+    positive_control_drugs: ["ENZALUTAMIDE", "BICALUTAMIDE", "APALUTAMIDE", "DAROLUTAMIDE", "ABIRATERONE", "FLUTAMIDE"]
+    standard_of_care_drugs: ["ENZALUTAMIDE", "ABIRATERONE", "APALUTAMIDE", "DAROLUTAMIDE", "BICALUTAMIDE"]
+
+  spop-mutant:
+    name: "SPOP-Mutant Prostate Cancer"
+    short_name: "spop-mutant"
+    summary: "Canonical SPOP MATH-domain hotspot mutations (~10% of PRAD/mCRPC); mutually exclusive with TMPRSS2-ERG and lacking endogenous DepMap cell-line models."
+    driver_genes: ["SPOP"]
+    alteration_rule: "missense_or_lof"
+    primary_patient_cohorts: ["prad_tcga_pan_can_atlas_2018", "prad_su2c_2019", "prad_cdk12_mskcc_2020"]
+    known_altered_cell_lines: []
+    known_wt_cell_lines: []
+    positive_control_targets: ["DEK", "TRIM24", "BRD4", "AR", "ERG", "NCOA3"]
+    positive_control_drugs: ["JQ1", "OTX015", "I-BET-762", "OTX-015", "OLAPARIB", "ENZALUTAMIDE"]
+    standard_of_care_drugs: ["ENZALUTAMIDE", "ABIRATERONE"]

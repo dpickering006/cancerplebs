@@ -1,0 +1,21 @@
+{
+  "title": "cancerplebs.com (OpenProstateAtlas): Lethal Prostate Cancer Target & Drug Repurposing Atlas",
+  "description": "Deterministic, 100% open-data computational oncology pipeline and wet-lab dossier directory for metastatic castration-resistant prostate cancer (mCRPC) and neuroendocrine prostate cancer (NEPC), combining Sanger Project Score, GDSC1/2, ProCan proteomics, cBioPortal (SU2C-2019, NEPC-WCM-2016, TCGA-PRAD, MSK-CDK12), Human Protein Atlas, Open Targets, ChEMBL, ClinicalTrials.gov, and Europe PMC.",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "prostate cancer",
+    "mCRPC",
+    "NEPC",
+    "drug repurposing",
+    "target discovery",
+    "computational oncology",
+    "open science"
+  ],
+  "creators": [
+    {
+      "name": "cancerplebs.com Open Contributors"
+    }
+  ]
+}

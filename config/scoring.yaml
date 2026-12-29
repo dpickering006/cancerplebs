@@ -1,0 +1,50 @@
+# Deterministic composite scoring weights & strict QC gate thresholds
+
+pan_essentiality:
+  max_non_prostate_essential_frac: 0.80
+
+vital_organs:
+  - "heart muscle"
+  - "cerebral cortex"
+  - "liver"
+  - "kidney"
+  - "bone marrow"
+  - "lung"
+
+target_weights:
+  cell_line_and_patient:
+    crispr_dependency: 0.30
+    patient_grounding: 0.25
+    proteomics: 0.15
+    druggability: 0.15
+    safety_specificity: 0.15
+  patient_driven_no_cell_line_model:
+    patient_grounding: 0.40
+    proteomics: 0.20
+    baseline_prostate_non_essential: 0.15
+    druggability: 0.15
+    safety_specificity: 0.10
+
+drug_weights:
+  cell_line_and_patient:
+    gdsc_selectivity: 0.35
+    target_grounding: 0.25
+    clinical_maturity: 0.20
+    novelty_safety: 0.20
+  patient_driven_no_cell_line_model:
+    target_grounding: 0.45
+    potency_and_gdsc_baseline: 0.25
+    clinical_maturity: 0.15
+    novelty_safety: 0.15
+
+dossiers:
+  top_novel_targets_per_subtype: 15
+  top_repurposing_drugs_per_subtype: 15
+
+qc_gates:
+  ar_lineage_max_percentile: 0.10         # AR or FOXA1 in top 10% (target <5%) of prostate-lineage dependencies
+  nepc_marker_max_pvalue: 0.01            # EZH2 / SYP / CHGA / AURKA upregulated in NEPC vs CRPC-Adeno
+  spop_erg_mutual_exclusivity_max_p: 0.01 # SPOP mutation vs ERG overexpression/alteration mutual exclusivity in TCGA-PRAD
+  pten_akt_concordance_required: true     # PI3K/AKT targets or AKT inhibitors enriched in PTEN-deficient prostate models
+  hrd_parp_recovery_required: true        # At least one PARP inhibitor recovered in HRD drug track
+  max_pan_essential_in_top15: 0           # Hard 0 tolerance for pan-essential artifacts in Top 15 Novel Targets

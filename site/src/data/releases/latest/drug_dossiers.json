@@ -1,0 +1,54 @@
+[
+  {
+    "subtype": "pten-deficient",
+    "subtype_name": "PTEN-Deficient mCRPC",
+    "drug": "IPATASERTIB",
+    "slug": "ipatasertib",
+    "evidence_mode": "cell_line_and_patient",
+    "is_positive_control": true,
+    "is_outline_preview": true,
+    "max_phase": 3,
+    "trial_status": "Active Phase III (Benchmark)",
+    "targets": ["AKT1", "AKT2", "AKT3"],
+    "composite_score": null,
+    "components": {
+      "gdsc_selectivity": null,
+      "target_grounding": null,
+      "clinical_maturity": 0.8,
+      "novelty_safety": null
+    },
+    "trials": [],
+    "papers": [],
+    "wetlab_checklist": [
+      "STATUS: Outline layout preview. Exact GDSC1/2 prostate IC50/AUC deltas and live ClinicalTrials.gov entries will populate on the v1 pipeline run.",
+      "Mechanism: Pan-AKT ATP-competitive inhibitor benchmarked in PTEN-deficient prostate models.",
+      "Validation panel: 7-point dose-response in PTEN-null (LNCaP, PC-3) vs PTEN-intact (22Rv1, DU-145) lines."
+    ]
+  },
+  {
+    "subtype": "hrd-dna-repair",
+    "subtype_name": "HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12)",
+    "drug": "OLAPARIB",
+    "slug": "olaparib",
+    "evidence_mode": "patient_driven_no_cell_line_model",
+    "is_positive_control": true,
+    "is_outline_preview": true,
+    "max_phase": 4,
+    "trial_status": "Approved / SOC (Benchmark)",
+    "targets": ["PARP1", "PARP2"],
+    "composite_score": null,
+    "components": {
+      "target_grounding": null,
+      "potency_and_gdsc_baseline": null,
+      "clinical_maturity": 1.0,
+      "novelty_safety": null
+    },
+    "trials": [],
+    "papers": [],
+    "wetlab_checklist": [
+      "STATUS: Outline layout preview (Patient-Driven fallback mode demonstration).",
+      "Because few endogenous biallelic BRCA2/CDK12 prostate cell lines exist in DepMap/Sanger, isogenic CRISPR-engineered BRCA2-/- or patient-derived mCRPC organoids are recommended for wet-lab validation.",
+      "Readout: 7-day clonogenic survival + gamma-H2AX / RAD51 foci formation."
+    ]
+  }
+]

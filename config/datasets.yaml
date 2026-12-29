@@ -1,0 +1,75 @@
+# Verified 100% open, no-login data sources (all HTTP 200 verified)
+
+sanger:
+  model_list: "https://cog.sanger.ac.uk/cmp/download/model_list_latest.csv"
+  binary_dep_scores: "https://cog.sanger.ac.uk/cmp/download/binaryDepScores.tsv.zip"
+  essentiality_matrices: "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+  mutations: "https://cog.sanger.ac.uk/cmp/download/mutations_all_20230202.zip"
+  rnaseq: "https://cog.sanger.ac.uk/cmp/download/rnaseq_all_20220624.zip"
+  procan_proteomics: "https://cog.sanger.ac.uk/cmp/download/Proteomics_20221214.zip"
+
+gdsc:
+  gdsc1_dose_response: "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC1_fitted_dose_response_27Oct23.xlsx"
+  gdsc2_dose_response: "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC2_fitted_dose_response_27Oct23.xlsx"
+
+cbioportal:
+  base_url: "https://www.cbioportal.org/api"
+  studies:
+    prad_su2c_2019:
+      label: "SU2C/PCF mCRPC (PNAS 2019)"
+      stage: "metastatic_crpc"
+      mutation_profile: "prad_su2c_2019_mutations"
+      cna_profile: "prad_su2c_2019_gistic"
+      mrna_profile: "prad_su2c_2019_mrna_seq_fpkm_polya_all_sample_Zscores"
+      mrna_fallback_profile: "prad_su2c_2019_mrna_seq_fpkm_capture_all_sample_Zscores"
+      rppa_profile: null
+      os_months_attr: "OS_MONTHS"
+      os_status_attr: "OS_STATUS"
+    nepc_wcm_2016:
+      label: "Neuroendocrine Prostate Cancer (Nat Med 2016)"
+      stage: "nepc_vs_crpc"
+      mutation_profile: "nepc_wcm_2016_mutations"
+      cna_profile: "nepc_wcm_2016_log2CNA"
+      mrna_profile: "nepc_wcm_2016_rna_seq_mrna_median_all_sample_Zscores"
+      mrna_fallback_profile: "nepc_wcm_2016_rna_seq_mrna"
+      rppa_profile: null
+      os_months_attr: null
+      os_status_attr: null
+    prad_tcga_pan_can_atlas_2018:
+      label: "TCGA-PRAD PanCancer Atlas (2018)"
+      stage: "primary_prad"
+      mutation_profile: "prad_tcga_pan_can_atlas_2018_mutations"
+      cna_profile: "prad_tcga_pan_can_atlas_2018_gistic"
+      mrna_profile: "prad_tcga_pan_can_atlas_2018_rna_seq_v2_mrna_median_all_sample_Zscores"
+      mrna_fallback_profile: "prad_tcga_pan_can_atlas_2018_rna_seq_v2_mrna"
+      rppa_profile: "prad_tcga_pan_can_atlas_2018_rppa_Zscores"
+      os_months_attr: "PFS_MONTHS"
+      os_status_attr: "PFS_STATUS"
+    prad_cdk12_mskcc_2020:
+      label: "MSK Prostate CDK12 Cohort (Eur Urol 2020)"
+      stage: "mixed_metastatic_primary"
+      mutation_profile: "prad_cdk12_mskcc_2020_mutations"
+      cna_profile: "prad_cdk12_mskcc_2020_cna"
+      mrna_profile: null
+      mrna_fallback_profile: null
+      rppa_profile: null
+      os_months_attr: "OS_MONTHS"
+      os_status_attr: "OS_STATUS"
+
+hpa:
+  cancer_ihc: "https://www.proteinatlas.org/download/tsv/cancer_data.tsv.zip"
+  normal_ihc: "https://www.proteinatlas.org/download/tsv/normal_ihc_data.tsv.zip"
+  rna_tissue_consensus: "https://www.proteinatlas.org/download/tsv/rna_tissue_consensus.tsv.zip"
+
+clinvar:
+  gene_summary: "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/gene_specific_summary.txt"
+
+apis:
+  opentargets_graphql: "https://api.platform.opentargets.org/api/v4/graphql"
+  opentargets_disease_ids:
+    - "MONDO_0005159"  # prostate carcinoma
+    - "MONDO_0006390"  # prostate small cell carcinoma (NEPC)
+    - "MONDO_0008315"  # prostate cancer
+  chembl_base: "https://www.ebi.ac.uk/chembl/api/data"
+  clinicaltrials_v2: "https://clinicaltrials.gov/api/v2/studies"
+  europe_pmc: "https://www.ebi.ac.uk/europepmc/webservices/rest/search"
