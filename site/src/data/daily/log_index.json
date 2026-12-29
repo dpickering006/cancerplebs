@@ -1,20 +1,71 @@
 [
   {
     "date": "2026-12-29",
-    "published_at_utc": "2026-12-29T05:55:00Z",
+    "published_at_utc": "2026-12-29T06:34:49+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Initial modern Craigslist directory outline deployed to cancerplebs.com",
-    "summary": "Day 0 deployment of the cancerplebs.com open-science layout for visual review. Verified HTTP 200 access to 13 open biomedical data sources (Sanger CMP/Project Score, GDSC1/2, ProCan proteomics, cBioPortal SU2C-2019/NEPC-WCM-2016/TCGA-PRAD/MSK-CDK12, HPA, ClinVar, Open Targets, ChEMBL, ClinicalTrials.gov, Europe PMC) and Google Secret Manager -> Cloudflare Pages deployment.",
+    "headline": "Daily 24h update: 0 trial diffs, 4 recent prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-29). Tracked 0 ClinicalTrials.gov updates and 4 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
     "trial_updates_24h": [],
-    "paper_updates_24h": [],
+    "paper_updates_24h": [
+      {
+        "pmid": "43244430",
+        "doi": "10.1111/bju.70592",
+        "title": "Psychosocial outcomes of polygenic risk scores for targeted prostate cancer screening.",
+        "journal": "BJU Int",
+        "year": "2026",
+        "first_pub_date": "2026-12-27",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244430/"
+      },
+      {
+        "pmid": "43250110",
+        "doi": "10.1002/pros.70298",
+        "title": "Assessment of the Predictive Value of <sup>68</sup>Ga-PSMA PET and mpMRI in Guiding Radical Prostatectomy Without Biopsy for Clinically Significant Prostate Cancer. ",
+        "journal": "Prostate",
+        "year": "2026",
+        "first_pub_date": "2026-12-28",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43250110/"
+      },
+      {
+        "pmid": "43244399",
+        "doi": "10.4274/ejbh.galenos.2026.2026-9-12",
+        "title": "Sequential Prostate and Male Breast Cancers in a Carrier of a Germline Pathogenic &lt;i&gt;BRCA2&lt;/i&gt; Variant: A Case Report.",
+        "journal": "Eur J Breast Health",
+        "year": "2026",
+        "first_pub_date": "2026-12-28",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244399/"
+      },
+      {
+        "pmid": "",
+        "doi": "10.21203/rs.3.rs-11722341/v1",
+        "title": "MRI-Based Radiomics Deep Learning Model and Nomogram for Predicting Bone Metastasis in Prostate Cancer Patients",
+        "journal": "Preprint",
+        "year": "2026",
+        "first_pub_date": "2026-12-28",
+        "matched_terms": [],
+        "url": "https://doi.org/10.21203/rs.3.rs-11722341/v1"
+      }
+    ],
     "robustness_spotlight": {
-      "status": "pending_v1_data",
-      "note": "Daily 500x bootstrap stability spotlights will begin automatically once the v1 multi-omic ingest completes."
+      "status": "completed",
+      "gene": "HDAC1",
+      "subtype": "pten-deficient",
+      "cohort": "prad_su2c_2019",
+      "n_alt": 95,
+      "n_wt": 171,
+      "n_boot": 500,
+      "direction_concordance": 1.0,
+      "ci_low": 0.2549,
+      "ci_high": 0.7194,
+      "note": "500x patient-cohort bootstrap on HDAC1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.2549, 0.7194])."
     },
     "activity_24h": [
-      "Initialized local repository, Python 3.12 + DuckDB/Polars environment, and disk-space guardrails on /mnt/dumbprime/cancer.",
-      "Verified Cloudflare zone cancerplebs.com and Pages API via Google Secret Manager.",
-      "Built and deployed the Astro v5 modern Craigslist site outline for user review."
+      "QC Gate status verified: PASS.",
+      "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (4 recent prostate publications).",
+      "500x patient-cohort bootstrap on HDAC1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.2549, 0.7194]).",
+      "Git commit (last 24h): 4864a1f feat: initial cancerplebs.com modern Craigslist outline and Cloudflare GSM deploy"
     ]
   }
 ]

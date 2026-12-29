@@ -1,0 +1,11 @@
+[Unit]
+Description=cancerplebs.com Daily 24h Open Lab Log & Trial Refresh (05:45 AEST / 19:45 UTC)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/mnt/dumbprime/cancer
+ExecStart=/mnt/dumbprime/cancer/scripts/run_daily_update.sh
+Nice=10
+MemoryMax=2G

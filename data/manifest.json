@@ -1,0 +1,178 @@
+{
+  "created_at": "2026-12-29T06:10:32+00:00",
+  "git_sha": "4864a1fdf9fb",
+  "sources": {
+    "cbioportal_nepc_wcm_2016": {
+      "clinical_rows": 1856,
+      "cna_rows": 122570,
+      "mrna_rows": 45325,
+      "mutations": 669,
+      "recorded_at": "2026-12-29T06:26:37+00:00",
+      "rppa_rows": 0,
+      "samples": 114,
+      "url": "https://www.cbioportal.org/api/studies/nepc_wcm_2016"
+    },
+    "cbioportal_prad_cdk12_mskcc_2020": {
+      "clinical_rows": 29004,
+      "cna_rows": 304720,
+      "mrna_rows": 0,
+      "mutations": 2973,
+      "recorded_at": "2026-12-29T06:27:11+00:00",
+      "rppa_rows": 0,
+      "samples": 1465,
+      "url": "https://www.cbioportal.org/api/studies/prad_cdk12_mskcc_2020"
+    },
+    "cbioportal_prad_su2c_2019": {
+      "clinical_rows": 12890,
+      "cna_rows": 511266,
+      "mrna_rows": 307496,
+      "mutations": 3895,
+      "recorded_at": "2026-12-29T06:26:24+00:00",
+      "rppa_rows": 0,
+      "samples": 444,
+      "url": "https://www.cbioportal.org/api/studies/prad_su2c_2019"
+    },
+    "cbioportal_prad_tcga_pan_can_atlas_2018": {
+      "clinical_rows": 24806,
+      "cna_rows": 565284,
+      "mrna_rows": 564910,
+      "mutations": 2189,
+      "recorded_at": "2026-12-29T06:27:03+00:00",
+      "rppa_rows": 19600,
+      "samples": 494,
+      "url": "https://www.cbioportal.org/api/studies/prad_tcga_pan_can_atlas_2018"
+    },
+    "chembl_mechanisms": {
+      "record_count": 3903,
+      "recorded_at": "2026-12-29T06:21:50+00:00",
+      "url": "https://www.ebi.ac.uk/chembl/api/data"
+    },
+    "clinvar_gene_summary": {
+      "bytes": 3501975,
+      "cached": false,
+      "etag": null,
+      "last_modified": "Mon, 21 Dec 2026 04:35:24 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/hpa_clinvar/gene_specific_summary.txt",
+      "recorded_at": "2026-12-29T06:12:23+00:00",
+      "sha256": "86e8828a9c0309e07ecda19ca76b98b168d9a2683494733ed02bfd189dd13319",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/gene_specific_summary.txt"
+    },
+    "gdsc_gdsc1": {
+      "bytes": 29353210,
+      "cached": true,
+      "path": "/mnt/dumbprime/cancer/data/raw/gdsc/GDSC1_fitted_dose_response_27Oct23.xlsx",
+      "recorded_at": "2026-12-29T06:14:24+00:00",
+      "sha256": "837b0686500fde75179e490de08f034abd9f882d8b0253d637bafe83e156dafd",
+      "url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC1_fitted_dose_response_27Oct23.xlsx"
+    },
+    "gdsc_gdsc2": {
+      "bytes": 21330376,
+      "cached": true,
+      "path": "/mnt/dumbprime/cancer/data/raw/gdsc/GDSC2_fitted_dose_response_27Oct23.xlsx",
+      "recorded_at": "2026-12-29T06:14:45+00:00",
+      "sha256": "f950a7027be265f8a7a74220a27fd18cbd368485349bd8c2048e88bb1cd07560",
+      "url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC2_fitted_dose_response_27Oct23.xlsx"
+    },
+    "hpa_cancer_ihc": {
+      "bytes": 1498162,
+      "cached": false,
+      "etag": "\"16dc32-65ff016c409c0\"",
+      "last_modified": "Tue, 10 Nov 2026 18:17:19 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/hpa_clinvar/cancer_data.tsv.zip",
+      "recorded_at": "2026-12-29T06:12:21+00:00",
+      "sha256": "37fdc5beb4ccb27196dc41baa262f886ad68ffbf9951eecc8de50ce784011a0e",
+      "url": "https://www.proteinatlas.org/download/tsv/cancer_data.tsv.zip"
+    },
+    "hpa_normal_ihc": {
+      "bytes": 5617166,
+      "cached": false,
+      "etag": "\"55b60e-65ff015ee6a40\"",
+      "last_modified": "Tue, 10 Nov 2026 18:17:05 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/hpa_clinvar/normal_ihc_data.tsv.zip",
+      "recorded_at": "2026-12-29T06:12:21+00:00",
+      "sha256": "d53cc1d677892359489528fd9ac733656a23f19106b0c975bd84b61b56d99846",
+      "url": "https://www.proteinatlas.org/download/tsv/normal_ihc_data.tsv.zip"
+    },
+    "hpa_rna_tissue_consensus": {
+      "bytes": 5293680,
+      "cached": false,
+      "etag": "\"50c670-65ff047d20580\"",
+      "last_modified": "Tue, 10 Nov 2026 18:31:02 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/hpa_clinvar/rna_tissue_consensus.tsv.zip",
+      "recorded_at": "2026-12-29T06:12:22+00:00",
+      "sha256": "1238e89fb1094c031db0b44cba9ed97e69f2465bdcc9065d13771fd05414108b",
+      "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_consensus.tsv.zip"
+    },
+    "opentargets_drugs": {
+      "record_count": 1615,
+      "recorded_at": "2026-12-29T06:15:05+00:00",
+      "url": "https://api.platform.opentargets.org/api/v4/graphql"
+    },
+    "opentargets_targets": {
+      "record_count": 1136,
+      "recorded_at": "2026-12-29T06:15:04+00:00",
+      "url": "https://api.platform.opentargets.org/api/v4/graphql"
+    },
+    "sanger_binary_dep_scores": {
+      "bytes": 282288,
+      "cached": false,
+      "etag": "\"edb53bcf5d5f3161715940e64414edc9\"",
+      "last_modified": "Wed, 22 May 2019 09:42:41 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/sanger/binaryDepScores.tsv.zip",
+      "recorded_at": "2026-12-29T06:10:34+00:00",
+      "sha256": "b0aa5e002c7d8407234a6ea0d44ca73f9f5ab0eb9d9b8a2b3ed17cbaa18149d1",
+      "url": "https://cog.sanger.ac.uk/cmp/download/binaryDepScores.tsv.zip"
+    },
+    "sanger_essentiality_matrices": {
+      "bytes": 241487762,
+      "cached": false,
+      "etag": "\"3037c028cd78da5459a8589d1b47c71e-16\"",
+      "last_modified": "Wed, 10 Apr 2019 15:12:58 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/sanger/essentiality_matrices.zip",
+      "recorded_at": "2026-12-29T06:10:40+00:00",
+      "sha256": "52bc7a58e39cbe8b973a82868057431f4b645c325d4994d20f11531a875c9d46",
+      "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+    },
+    "sanger_model_list": {
+      "bytes": 953924,
+      "cached": false,
+      "etag": "\"1fb091826232329b113be84bdccd065e\"",
+      "last_modified": "Tue, 13 Oct 2026 08:49:09 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/sanger/model_list_latest.csv",
+      "recorded_at": "2026-12-29T06:10:32+00:00",
+      "sha256": "5e2868d7c063dfd83b8965cbab60f7531f5089968107999e316a2a38e07da6d9",
+      "url": "https://cog.sanger.ac.uk/cmp/download/model_list_latest.csv"
+    },
+    "sanger_mutations": {
+      "bytes": 112642865,
+      "cached": false,
+      "etag": "\"0476579654f26e5020e75ff92a83e44a\"",
+      "last_modified": "Thu, 02 Feb 2023 12:54:29 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/sanger/mutations_all_20230202.zip",
+      "recorded_at": "2026-12-29T06:10:49+00:00",
+      "sha256": "bcd4a11690ed308706cc507377f8af2cc7abd2612fdf050c99ebd75631af58cb",
+      "url": "https://cog.sanger.ac.uk/cmp/download/mutations_all_20230202.zip"
+    },
+    "sanger_procan_proteomics": {
+      "bytes": 112671590,
+      "cached": false,
+      "etag": "\"cae8d78992af48653474650d44b42946\"",
+      "last_modified": "Wed, 14 Dec 2022 10:39:04 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/sanger/Proteomics_20221214.zip",
+      "recorded_at": "2026-12-29T06:11:02+00:00",
+      "sha256": "354d5ff900bec77d99881c890f09694df17f7fdd6f280d6e6392794d9c6ee9ca",
+      "url": "https://cog.sanger.ac.uk/cmp/download/Proteomics_20221214.zip"
+    },
+    "sanger_rnaseq": {
+      "bytes": 940707972,
+      "cached": false,
+      "etag": "\"db8f050608043ff6ea9eb6b70847ab6d\"",
+      "last_modified": "Fri, 24 Jun 2022 10:57:05 GMT",
+      "path": "/mnt/dumbprime/cancer/data/raw/sanger/rnaseq_all_20220624.zip",
+      "recorded_at": "2026-12-29T06:11:22+00:00",
+      "sha256": "2af6fd33a16c5c3d48a8d78976f54b4a09fcf0bac4102317b621f24d7bdca39a",
+      "url": "https://cog.sanger.ac.uk/cmp/download/rnaseq_all_20220624.zip"
+    }
+  },
+  "updated_at": "2026-12-29T06:27:11+00:00"
+}

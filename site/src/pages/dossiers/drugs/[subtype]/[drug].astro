@@ -11,14 +11,18 @@ export function getStaticPaths() {
 
 const { dossier } = Astro.props;
 const componentRows = Object.entries(dossier.components);
+const stats = dossier.stats || {};
+const trials = dossier.trials || [];
+const papers = dossier.papers || [];
+
 const protocolText = [
   `# Drug Repurposing Dossier: ${dossier.drug} in ${dossier.subtype_name}`,
-  `Source: https://cancerplebs.com/dossiers/drugs/${dossier.subtype}/${dossier.slug}/`,
-  `Max Clinical Phase: ${dossier.max_phase ?? "unknown"} | Trial Status: ${dossier.trial_status}`,
-  `Targets: ${dossier.targets.join(", ")}`,
-  `Evidence Mode: ${dossier.evidence_mode}`,
+  `URL: https://cancerplebs.com/dossiers/drugs/${dossier.subtype}/${dossier.slug}/`,
+  `ChEMBL ID: ${dossier.chembl_id || "n/a"} | Max Phase: ${dossier.max_phase ?? "?"} | Trial Status: ${dossier.trial_status}`,
+  `Targets: ${(dossier.targets || []).join(", ") || "n/a"}`,
+  `Evidence Mode: ${dossier.evidence_mode} | Composite Score: ${dossier.composite_score ?? "pending"}/100`,
   "",
-  "## Checklist",
+  "## Deterministic Wet-Lab Validation Checklist",
   ...dossier.wetlab_checklist.map((step, i) => `${i + 1}. ${step}`),
 ].join("\n");
 ---
@@ -30,24 +34,32 @@ const protocolText = [
     </h1>
     <span>
       <span class="tag tag-pass">PHASE {dossier.max_phase ?? "?"}</span>
+      <span class={`tag ${dossier.evidence_mode === "cell_line_and_patient" ? "tag-info" : "tag-warn"}`}>
+        {dossier.evidence_mode === "cell_line_and_patient" ? "CL+PT" : "PT-ONLY"}
+      </span>
       {dossier.is_positive_control && <span class="tag tag-info">POSITIVE CONTROL</span>}
-      {dossier.is_outline_preview && <span class="tag tag-warn">OUTLINE PREVIEW</span>}
     </span>
   </div>
 
   <article class="posting-box">
     <h2 class="posting-title">
       [drug] {dossier.drug} — {dossier.subtype_name}
-      {dossier.composite_score !== null ? ` (score: ${dossier.composite_score}/100)` : " (score: pending v1 ingest)"}
+      {dossier.composite_score !== null ? ` — score ${dossier.composite_score}/100` : ""}
     </h2>
 
     <div class="posting-meta">
-      <span>evidence mode: <strong>{dossier.evidence_mode}</strong></span>
       <span>trial status: <strong>{dossier.trial_status}</strong></span>
-      <span>known targets: {dossier.targets.join(", ")}</span>
+      <span>targets: {(dossier.targets || []).join(", ") || "n/a"}</span>
+      {dossier.chembl_id && <span>ChEMBL: <code>{dossier.chembl_id}</code></span>}
+      <span>prostate trials: {dossier.trials_total ?? 0} ({dossier.trials_active ?? 0} active)</span>
+      <span>Europe PMC papers: {dossier.papers_total ?? 0}</span>
     </div>
 
-    <h3 style="font-size:14px; margin:10px 0 6px;">Composite Repurposing Decomposition</h3>
+    {dossier.mechanism_of_action && (
+      <p style="margin:0 0 10px;"><strong>Mechanism / Pathway:</strong> {dossier.mechanism_of_action}</p>
+    )}
+
+    <h3 style="font-size:14px; margin:10px 0 6px;">1. Composite Repurposing Decomposition</h3>
     {componentRows.map(([key, val]) => (
       <div class="score-bar-row">
         <span class="mono">{key}</span>
@@ -58,7 +70,55 @@ const protocolText = [
       </div>
     ))}
 
-    <h3 style="font-size:14px; margin:16px 0 6px;">Deterministic Wet-Lab Validation Checklist</h3>
+    <h3 style="font-size:14px; margin:16px 0 6px;">2. GDSC1/GDSC2 Prostate Pharmacological Response</h3>
+    <table class="cl-table">
+      <thead>
+        <tr><th>metric</th><th>observed value</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Prostate lines screened (altered / WT)</td><td class="mono">{stats.gdsc_alt_n ?? 0} / {stats.gdsc_wt_n ?? 0}</td></tr>
+        <tr><td>Differential LN_IC50 (altered - WT; negative = more sensitive)</td><td class="mono">{stats.gdsc_delta_ln_ic50 ?? "n/a"}</td></tr>
+        <tr><td>Differential AUC (altered - WT)</td><td class="mono">{stats.gdsc_delta_auc ?? "n/a"}</td></tr>
+        <tr><td>Mean prostate pan-cancer Z-score</td><td class="mono">{stats.gdsc_mean_z_score ?? "n/a"}</td></tr>
+      </tbody>
+    </table>
+
+    <h3 style="font-size:14px; margin:16px 0 6px;">3. Live ClinicalTrials.gov Prostate Trials ({dossier.trials_total ?? 0} total)</h3>
+    {trials.length > 0 ? (
+      <table class="cl-table">
+        <thead>
+          <tr><th>NCT ID</th><th>phase</th><th>status</th><th>title</th></tr>
+        </thead>
+        <tbody>
+          {trials.map((t) => (
+            <tr>
+              <td class="mono"><a href={t.url} target="_blank" rel="noopener noreferrer">{t.nct_id}</a></td>
+              <td class="mono">{(t.phases || []).join("/") || "n/a"}</td>
+              <td><span class="tag">{t.status}</span></td>
+              <td>{t.title}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    ) : (
+      <p style="color:var(--text-muted); margin:4px 0;">0 prostate cancer trials found on ClinicalTrials.gov (untested repurposing candidate).</p>
+    )}
+
+    <h3 style="font-size:14px; margin:16px 0 6px;">4. Recent Europe PMC Prostate Cancer Citations ({dossier.papers_total ?? 0} total)</h3>
+    {papers.length > 0 ? (
+      <ul>
+        {papers.map((p) => (
+          <li>
+            <a href={p.url} target="_blank" rel="noopener noreferrer">{p.title}</a>
+            <span class="mono" style="color:var(--text-muted); font-size:11.5px;"> ({p.journal}, {p.year}{p.pmid ? `, PMID:${p.pmid}` : ""})</span>
+          </li>
+        ))}
+      </ul>
+    ) : (
+      <p style="color:var(--text-muted); margin:4px 0;">No recent prostate citations indexed for this compound.</p>
+    )}
+
+    <h3 style="font-size:14px; margin:16px 0 6px;">5. Deterministic Wet-Lab Validation Checklist</h3>
     <pre id="protocol-text" class="protocol-pre">{protocolText}</pre>
     <button id="copy-protocol" class="btn" type="button">copy markdown protocol</button>
   </article>

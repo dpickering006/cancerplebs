@@ -1,113 +1,1873 @@
 {
-  "release_version": "0.1.0-outline",
-  "status": "outline_preview",
-  "generated_at_utc": "2026-12-29T05:55:00Z",
+  "release_version": "v2026.12.29",
+  "status": "live",
+  "generated_at_utc": "2026-12-29T06:34:09+00:00",
   "next_daily_publish_aest": "05:45 AEST (19:45 UTC)",
-  "fingerprint_sha256": "outline-awaiting-v1-multiomic-ingest",
+  "fingerprint_sha256": "700c446c6171668313b060499aed4dee03aa1543af421dfbd8900b1d9a9ca320",
   "qc_summary": {
-    "status": "ARMED",
-    "passed": 0,
-    "total": 5,
-    "note": "Site outline deployed first for UI/UX review. Positive-control QC gates will execute on the upcoming full multi-omic ingest."
+    "status": "PASS",
+    "passed": 6,
+    "total": 6,
+    "note": "6/6 automated positive-control & safety gates verified."
   },
   "counts": {
     "subtypes": 5,
-    "target_dossiers": 2,
-    "drug_dossiers": 2,
-    "datasets_verified": 14
+    "target_dossiers": 90,
+    "drug_dossiers": 90,
+    "datasets_verified": 19
   },
   "subtypes": [
     {
       "slug": "pten-deficient",
       "name": "PTEN-Deficient mCRPC",
-      "short_name": "pten-deficient mCRPC",
+      "short_name": "pten-deficient",
       "evidence_mode": "cell_line_and_patient",
       "badge": "CL+PT",
       "summary": "Biallelic PTEN deletion or truncating loss (~40-50% of mCRPC) driving constitutive PI3K/AKT/mTOR signaling.",
-      "cohorts": ["Sanger CMP / Project Score", "GDSC1/2", "SU2C-2019", "TCGA-PRAD + RPPA", "HPA"],
-      "n_cell_lines_altered": null,
-      "n_cell_lines_wt": null,
-      "n_patients_total": null,
+      "cohorts": [
+        "prad_su2c_2019",
+        "prad_tcga_pan_can_atlas_2018",
+        "prad_cdk12_mskcc_2020"
+      ],
+      "n_cell_lines_altered": 2,
+      "n_cell_lines_wt": 6,
+      "altered_lines": [
+        "LNCaP-Clone-FGC",
+        "PC-3"
+      ],
+      "wt_lines": [
+        "22RV1",
+        "BPH-1",
+        "DU-145",
+        "NCI-H660",
+        "PWR-1E",
+        "VCaP"
+      ],
+      "n_patients_total": 2403,
+      "n_patients_altered": 540,
       "top_targets": [
         {
           "gene": "PIK3CB",
-          "score": null,
-          "status": "positive_control_preview",
-          "tags": ["CTRL", "CL+PT", "OUTLINE"],
-          "note": "Canonical PTEN-null PI3K-beta dependency (awaiting live Sanger/SU2C score)"
+          "score": 59.72,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.67 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "HOXB13",
+          "score": 55.56,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.40 \u00b7 HPA IHC 83% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "IL12A",
+          "score": 55.11,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=-0.07 \u00b7 HPA IHC 90%"
+        },
+        {
+          "gene": "HDAC1",
+          "score": 53.37,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.50 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "CDH1",
+          "score": 51.26,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.64 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "ATP1B1",
+          "score": 51.1,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.61 \u00b7 HPA IHC 45% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "KLK3",
+          "score": 50.02,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.08 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "CA9",
+          "score": 49.99,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.32 \u00b7 HPA IHC 0% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFA5",
+          "score": 49.9,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.31 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "RAD51B",
+          "score": 49.77,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.36 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "NDUFAF2",
+          "score": 49.41,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=-0.02 \u00b7 HPA IHC 90% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFAF1",
+          "score": 49.34,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.10 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "IDH1",
+          "score": 48.57,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.47 \u00b7 HPA IHC 81% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "FOXA1",
+          "score": 48.53,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.25 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "PSMC2",
+          "score": 48.11,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.24 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "F5",
+          "score": 47.98,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.22 \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "AKT1",
+          "score": 40.14,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.08 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "MTOR",
+          "score": 37.69,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.22 \u00b7 HPA IHC 83% \u00b7 ProCan MS+"
         }
       ],
       "top_drugs": [
         {
+          "drug": "TEMSIROLIMUS",
+          "slug": "temsirolimus",
+          "score": 70.62,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (1 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: FKBP1A, MTOR \u00b7 GDSC dLN_IC50=-3.65 \u00b7 FK506-binding protein 1A inhibitor"
+        },
+        {
+          "drug": "DACTOLISIB",
+          "slug": "dactolisib",
+          "score": 65.81,
+          "max_phase": 3,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "PHASE-3"
+          ],
+          "note": "targets: (CLASS, 1), MTOR \u00b7 GDSC dLN_IC50=-2.15 \u00b7 PI3-kinase class I inhibitor"
+        },
+        {
+          "drug": "AFURESERTIB",
+          "slug": "afuresertib",
+          "score": 65.06,
+          "max_phase": 3,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "PHASE-3"
+          ],
+          "note": "targets: AKT1, AKT2, AKT3 \u00b7 GDSC dLN_IC50=-2.83 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
           "drug": "IPATASERTIB",
           "slug": "ipatasertib",
-          "score": null,
+          "score": 62.41,
           "max_phase": 3,
-          "trial_status": "Active Phase III",
-          "tags": ["CTRL", "PHASE-3", "OUTLINE"],
-          "note": "AKT inhibitor positive control in PTEN-deficient mCRPC"
+          "trial_status": "Active Prostate Trials (3 recruiting/active)",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "PHASE-3"
+          ],
+          "note": "targets: AKT, AKT1, AKT2 \u00b7 GDSC dLN_IC50=-2.22 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
+          "drug": "BUPARLISIB",
+          "slug": "buparlisib",
+          "score": 52.61,
+          "max_phase": 3,
+          "trial_status": "Clinical Phase 2",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "PHASE-3"
+          ],
+          "note": "targets: PI3KALPHA, PI3KBETA, PI3KDELTA \u00b7 GDSC dLN_IC50=-0.78 \u00b7 PI3-kinase class I inhibitor"
+        },
+        {
+          "drug": "USTEKINUMAB",
+          "slug": "ustekinumab",
+          "score": 51.91,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: IL12A, IL12B, IL23A \u00b7 Interleukin-12 inhibitor"
+        },
+        {
+          "drug": "CYTARABINE",
+          "slug": "cytarabine",
+          "score": 50.43,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 2",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: ANTIMETABOLITE, POLA1, POLA2 \u00b7 GDSC dLN_IC50=-0.63 \u00b7 DNA polymerase (alpha/delta/epsilon) inhibitor"
+        },
+        {
+          "drug": "PALBOCICLIB",
+          "slug": "palbociclib",
+          "score": 49.87,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (5 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: CCND1, CDK4, CDK6 \u00b7 GDSC dLN_IC50=-0.73 \u00b7 CDK6/cyclin D1 inhibitor"
+        },
+        {
+          "drug": "METOCLOPRAMIDE HYDROCHLORIDE",
+          "slug": "metoclopramide-hydrochloride",
+          "score": 49.53,
+          "max_phase": 4,
+          "trial_status": "Untested Repurposing Opportunity (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: DRD2, HTR3A, HTR4 \u00b7 Serotonin 3a (5-HT3a) receptor antagonist"
+        },
+        {
+          "drug": "BICALUTAMIDE",
+          "slug": "bicalutamide",
+          "score": 49.52,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (6 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: AR \u00b7 GDSC dLN_IC50=-1.21 \u00b7 Androgen Receptor antagonist"
+        },
+        {
+          "drug": "TEGASEROD MALEATE",
+          "slug": "tegaserod-maleate",
+          "score": 49.34,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: HTR4 \u00b7 Serotonin 4 (5-HT4) receptor partial agonist"
+        },
+        {
+          "drug": "CISAPRIDE MONOHYDRATE",
+          "slug": "cisapride-monohydrate",
+          "score": 49.34,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: HTR4 \u00b7 Serotonin 4 (5-HT4) receptor agonist"
+        },
+        {
+          "drug": "GSK690693",
+          "slug": "gsk690693",
+          "score": 49.26,
+          "max_phase": 0,
+          "trial_status": "Preclinical / Tool Compound",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "targets: AKT1, AKT2, AKT3 \u00b7 GDSC dLN_IC50=-2.38 \u00b7 PI3K/MTOR signaling"
+        },
+        {
+          "drug": "METYROSINE",
+          "slug": "metyrosine",
+          "score": 49.07,
+          "max_phase": 4,
+          "trial_status": "Untested Repurposing Opportunity (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: TH \u00b7 Tyrosine 3-hydroxylase inhibitor"
+        },
+        {
+          "drug": "PROTIRELIN",
+          "slug": "protirelin",
+          "score": 48.89,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: TRHR \u00b7 Thyrotropin-releasing hormone receptor agonist"
+        },
+        {
+          "drug": "ETHOXZOLAMIDE",
+          "slug": "ethoxzolamide",
+          "score": 48.87,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: CA1, CA12, CA13 \u00b7 Carbonic anhydrase inhibitor"
+        },
+        {
+          "drug": "IMATINIB",
+          "slug": "imatinib",
+          "score": 48.69,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 2",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: ABL, ABL1, BCR \u00b7 GDSC dLN_IC50=-0.99 \u00b7 Bcr/Abl fusion protein inhibitor"
+        },
+        {
+          "drug": "BELINOSTAT",
+          "slug": "belinostat",
+          "score": 48.54,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: HDAC1, HDAC10, HDAC11 \u00b7 GDSC dLN_IC50=+0.63 \u00b7 Histone deacetylase inhibitor"
         }
       ]
     },
     {
       "slug": "rb1-tp53-nepc",
       "name": "RB1/TP53 Co-Loss & Neuroendocrine (NEPC)",
-      "short_name": "rb1/tp53 & NEPC",
+      "short_name": "rb1-tp53 / nepc",
       "evidence_mode": "cell_line_and_patient",
       "badge": "CL+PT",
-      "summary": "AR-independent lineage plasticity driven by RB1 & TP53 loss; highest lethality and unmet clinical need.",
-      "cohorts": ["Sanger CMP / Project Score", "GDSC1/2", "NEPC-WCM-2016", "SU2C-2019", "HPA"],
-      "n_cell_lines_altered": null,
-      "n_cell_lines_wt": null,
-      "n_patients_total": null,
+      "summary": "AR-independent lineage plasticity driven by RB1 & TP53 loss; highest lethality and unmet clinical need in prostate cancer.",
+      "cohorts": [
+        "nepc_wcm_2016",
+        "prad_su2c_2019",
+        "prad_tcga_pan_can_atlas_2018"
+      ],
+      "n_cell_lines_altered": 3,
+      "n_cell_lines_wt": 5,
+      "altered_lines": [
+        "DU-145",
+        "NCI-H660",
+        "PC-3"
+      ],
+      "wt_lines": [
+        "22RV1",
+        "BPH-1",
+        "LNCaP-Clone-FGC",
+        "PWR-1E",
+        "VCaP"
+      ],
+      "n_patients_total": 1052,
+      "n_patients_altered": 104,
       "top_targets": [
         {
-          "gene": "EZH2",
-          "score": null,
-          "status": "positive_control_preview",
-          "tags": ["CTRL", "CL+PT", "OUTLINE"],
-          "note": "Neuroendocrine plasticity epigenetic driver benchmark (NEPC-WCM-2016)"
+          "gene": "SCN9A",
+          "score": 52.52,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+1.05 \u00b7 HPA IHC 77%"
+        },
+        {
+          "gene": "SLC29A1",
+          "score": 51.37,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+0.95 \u00b7 HPA IHC 66% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "DNMT1",
+          "score": 50.87,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+1.51 \u00b7 HPA IHC 0% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "CDKN2C",
+          "score": 50.31,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+1.43 \u00b7 HPA IHC 90% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFA6",
+          "score": 48.79,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+0.45 \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFS5",
+          "score": 48.43,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+0.57 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "CNOT3",
+          "score": 48.2,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+1.24 \u00b7 HPA IHC 83% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "AURKA",
+          "score": 48.02,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+1.05 \u00b7 HPA IHC 0% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "RET",
+          "score": 47.68,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4"
+          ],
+          "note": "nepc_wcm_2016 dZ=+0.67 \u00b7 HPA IHC 83% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "KIF18A",
+          "score": 47.67,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+1.01 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "SCN3A",
+          "score": 47.63,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+1.49 \u00b7 HPA IHC 66%"
+        },
+        {
+          "gene": "HTR4",
+          "score": 47.43,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+0.83 \u00b7 HPA IHC 91%"
+        },
+        {
+          "gene": "INSM1",
+          "score": 47.42,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+2.10 \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFA3",
+          "score": 46.99,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+0.76 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "BCR",
+          "score": 46.72,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4"
+          ],
+          "note": "nepc_wcm_2016 dZ=+0.15 \u00b7 HPA IHC 63% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "ABCC8",
+          "score": 46.28,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "nepc_wcm_2016 dZ=+1.33 \u00b7 HPA IHC 88%"
+        },
+        {
+          "gene": "DLL3",
+          "score": 41.53,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL"
+          ],
+          "note": "nepc_wcm_2016 dZ=+1.57 \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "SOX2",
+          "score": 36.39,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL"
+          ],
+          "note": "nepc_wcm_2016 dZ=+1.59 \u00b7 HPA IHC 0% \u00b7 ProCan MS+"
         }
       ],
-      "top_drugs": []
+      "top_drugs": [
+        {
+          "drug": "BEXAROTENE",
+          "slug": "bexarotene",
+          "score": 55.66,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: (RXR), AGONIST, RECEPTOR \u00b7 GDSC dLN_IC50=-1.29 \u00b7 Retinoid X receptor agonist"
+        },
+        {
+          "drug": "RABEPRAZOLE SODIUM",
+          "slug": "rabeprazole-sodium",
+          "score": 50.76,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (1 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: ATP4A, ATP4B \u00b7 Potassium-transporting ATPase inhibitor"
+        },
+        {
+          "drug": "ESOMEPRAZOLE SODIUM",
+          "slug": "esomeprazole-sodium",
+          "score": 50.76,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: ATP4A, ATP4B \u00b7 Potassium-transporting ATPase inhibitor"
+        },
+        {
+          "drug": "PANTOPRAZOLE SODIUM",
+          "slug": "pantoprazole-sodium",
+          "score": 50.76,
+          "max_phase": 4,
+          "trial_status": "Untested Repurposing Opportunity (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: ATP4A, ATP4B \u00b7 Potassium-transporting ATPase inhibitor"
+        },
+        {
+          "drug": "DEXLANSOPRAZOLE",
+          "slug": "dexlansoprazole",
+          "score": 50.76,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: ATP4A, ATP4B \u00b7 Potassium-transporting ATPase inhibitor"
+        },
+        {
+          "drug": "OMEPRAZOLE MAGNESIUM",
+          "slug": "omeprazole-magnesium",
+          "score": 50.76,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (3 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: ATP4A, ATP4B \u00b7 Potassium-transporting ATPase inhibitor"
+        },
+        {
+          "drug": "ESOMEPRAZOLE MAGNESIUM",
+          "slug": "esomeprazole-magnesium",
+          "score": 50.76,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: ATP4A, ATP4B \u00b7 Potassium-transporting ATPase inhibitor"
+        },
+        {
+          "drug": "LANSOPRAZOLE",
+          "slug": "lansoprazole",
+          "score": 50.76,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: ATP4A, ATP4B \u00b7 Potassium-transporting ATPase inhibitor"
+        },
+        {
+          "drug": "METOCLOPRAMIDE HYDROCHLORIDE",
+          "slug": "metoclopramide-hydrochloride",
+          "score": 50.33,
+          "max_phase": 4,
+          "trial_status": "Untested Repurposing Opportunity (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: DRD2, HTR3A, HTR4 \u00b7 Serotonin 3a (5-HT3a) receptor antagonist"
+        },
+        {
+          "drug": "TEGASEROD MALEATE",
+          "slug": "tegaserod-maleate",
+          "score": 50.14,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: HTR4 \u00b7 Serotonin 4 (5-HT4) receptor partial agonist"
+        },
+        {
+          "drug": "CISAPRIDE MONOHYDRATE",
+          "slug": "cisapride-monohydrate",
+          "score": 50.14,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: HTR4 \u00b7 Serotonin 4 (5-HT4) receptor agonist"
+        },
+        {
+          "drug": "DRONEDARONE HYDROCHLORIDE",
+          "slug": "dronedarone-hydrochloride",
+          "score": 50.03,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: CACNA1C, CACNA1D, CACNA1F \u00b7 Voltage-gated L-type calcium channel blocker"
+        },
+        {
+          "drug": "PRIMIDONE",
+          "slug": "primidone",
+          "score": 49.84,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: GABRA1, GABRA2, GABRA3 \u00b7 GABA-A receptor; anion channel positive allosteric modulator"
+        },
+        {
+          "drug": "TOCAINIDE HYDROCHLORIDE",
+          "slug": "tocainide-hydrochloride",
+          "score": 49.76,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: SCN10A, SCN11A, SCN1A \u00b7 Sodium channel alpha subunit blocker"
+        },
+        {
+          "drug": "BENOXINATE HYDROCHLORIDE",
+          "slug": "benoxinate-hydrochloride",
+          "score": 49.76,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: SCN10A, SCN11A, SCN1A \u00b7 Sodium channel alpha subunit blocker"
+        },
+        {
+          "drug": "NAVITOCLAX",
+          "slug": "navitoclax",
+          "score": 48.13,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 2",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: BCL-W, BCL-XL, BCL2 \u00b7 GDSC dLN_IC50=-1.09 \u00b7 Apoptosis regulator Bcl-X inhibitor"
+        },
+        {
+          "drug": "VENETOCLAX",
+          "slug": "venetoclax",
+          "score": 42.25,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: BCL2 \u00b7 GDSC dLN_IC50=-0.59 \u00b7 Apoptosis regulator Bcl-2 inhibitor"
+        },
+        {
+          "drug": "TAZEMETOSTAT",
+          "slug": "tazemetostat",
+          "score": 41.08,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (3 recruiting/active)",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: EZH2 \u00b7 Histone-lysine N-methyltransferase EZH2 inhibitor"
+        }
+      ]
     },
     {
       "slug": "hrd-dna-repair",
       "name": "HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12)",
-      "short_name": "hrd / brca2 / atm / cdk12",
-      "evidence_mode": "patient_driven_no_cell_line_model",
-      "badge": "PT-ONLY",
-      "summary": "Homologous recombination & tandem-duplicator DNA-repair defects sensitized to replication stress & PARP inhibition.",
-      "cohorts": ["SU2C-2019", "MSK-CDK12-2020", "TCGA-PRAD", "Open Targets", "ChEMBL", "HPA"],
-      "n_cell_lines_altered": null,
-      "n_cell_lines_wt": null,
-      "n_patients_total": null,
-      "top_targets": [],
+      "short_name": "hrd / dna-repair",
+      "evidence_mode": "cell_line_and_patient",
+      "badge": "CL+PT",
+      "summary": "Homologous recombination or tandem-duplicator DNA-repair defects (BRCA2, ATM, CDK12, PALB2, CHEK2) sensitized to replication stress & PARP inhibition.",
+      "cohorts": [
+        "prad_su2c_2019",
+        "prad_cdk12_mskcc_2020",
+        "prad_tcga_pan_can_atlas_2018"
+      ],
+      "n_cell_lines_altered": 2,
+      "n_cell_lines_wt": 6,
+      "altered_lines": [
+        "22RV1",
+        "LNCaP-Clone-FGC"
+      ],
+      "wt_lines": [
+        "BPH-1",
+        "DU-145",
+        "NCI-H660",
+        "PC-3",
+        "PWR-1E",
+        "VCaP"
+      ],
+      "n_patients_total": 2403,
+      "n_patients_altered": 426,
+      "top_targets": [
+        {
+          "gene": "IL12A",
+          "score": 51.68,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=-0.12 \u00b7 HPA IHC 90%"
+        },
+        {
+          "gene": "NDUFAF2",
+          "score": 51.01,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.12 \u00b7 HPA IHC 90% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "ARID2",
+          "score": 50.4,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.32 \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "HOXB13",
+          "score": 49.03,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.07 \u00b7 HPA IHC 83% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "IMPA1",
+          "score": 48.97,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.22 \u00b7 HPA IHC 81% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "MDM2",
+          "score": 48.05,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.32 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "TUBB8",
+          "score": 48.04,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "ProCan MS+"
+        },
+        {
+          "gene": "NDUFAF1",
+          "score": 48.02,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=-0.21 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFB10",
+          "score": 47.37,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.14 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NKX3-1",
+          "score": 47.28,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.19 \u00b7 HPA IHC 70% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "PPAT",
+          "score": 46.94,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.28 \u00b7 HPA IHC 18% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "ODC1",
+          "score": 46.46,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.44 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "SMO",
+          "score": 46.45,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.33 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "FDPS",
+          "score": 46.2,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.16 \u00b7 HPA IHC 0% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFAF4",
+          "score": 46.16,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.15 \u00b7 HPA IHC 90% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "PARP1",
+          "score": 40.82,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.05 \u00b7 HPA IHC 81% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "PRMT5",
+          "score": 38.91,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.20 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "POLQ",
+          "score": 36.17,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.07"
+        }
+      ],
       "top_drugs": [
         {
-          "drug": "OLAPARIB",
-          "slug": "olaparib",
-          "score": null,
+          "drug": "TEMSIROLIMUS",
+          "slug": "temsirolimus",
+          "score": 67.02,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (1 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: FKBP1A, MTOR \u00b7 GDSC dLN_IC50=-2.85 \u00b7 FK506-binding protein 1A inhibitor"
+        },
+        {
+          "drug": "AFURESERTIB",
+          "slug": "afuresertib",
+          "score": 64.95,
+          "max_phase": 3,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "PHASE-3"
+          ],
+          "note": "targets: AKT1, AKT2, AKT3 \u00b7 GDSC dLN_IC50=-3.88 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
+          "drug": "CAPIVASERTIB",
+          "slug": "capivasertib",
+          "score": 64.17,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (6 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: AKT, AKT1, AKT2 \u00b7 GDSC dLN_IC50=-1.86 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
+          "drug": "IPATASERTIB",
+          "slug": "ipatasertib",
+          "score": 64.04,
+          "max_phase": 3,
+          "trial_status": "Active Prostate Trials (3 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "PHASE-3"
+          ],
+          "note": "targets: AKT, AKT1, AKT2 \u00b7 GDSC dLN_IC50=-2.89 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
+          "drug": "PALBOCICLIB",
+          "slug": "palbociclib",
+          "score": 60.51,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (5 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: CCND1, CDK4, CDK6 \u00b7 GDSC dLN_IC50=-1.87 \u00b7 CDK6/cyclin D1 inhibitor"
+        },
+        {
+          "drug": "RIBOCICLIB",
+          "slug": "ribociclib",
+          "score": 60.01,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: CDK4, CDK6 \u00b7 GDSC dLN_IC50=-2.04 \u00b7 Cyclin-dependent kinase 4 inhibitor"
+        },
+        {
+          "drug": "MK-2206",
+          "slug": "mk-2206",
+          "score": 57.51,
+          "max_phase": 2,
+          "trial_status": "Active Prostate Trials (1 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "PHASE-2"
+          ],
+          "note": "targets: AKT1, AKT2, AKT3 \u00b7 GDSC dLN_IC50=-2.21 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
+          "drug": "DACTOLISIB",
+          "slug": "dactolisib",
+          "score": 55.77,
+          "max_phase": 3,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "PHASE-3"
+          ],
+          "note": "targets: (CLASS, 1), MTOR \u00b7 GDSC dLN_IC50=-1.96 \u00b7 PI3-kinase class I inhibitor"
+        },
+        {
+          "drug": "MITOXANTRONE",
+          "slug": "mitoxantrone",
+          "score": 54.64,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (1 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: TOP2, TOP2A \u00b7 GDSC dLN_IC50=-1.91 \u00b7 DNA topoisomerase II alpha inhibitor"
+        },
+        {
+          "drug": "BELINOSTAT",
+          "slug": "belinostat",
+          "score": 52.41,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: HDAC1, HDAC10, HDAC11 \u00b7 GDSC dLN_IC50=-0.58 \u00b7 Histone deacetylase inhibitor"
+        },
+        {
+          "drug": "TENIPOSIDE",
+          "slug": "teniposide",
+          "score": 51.61,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: TOP2A, TOP2B \u00b7 GDSC dLN_IC50=-0.58 \u00b7 DNA topoisomerase II inhibitor"
+        },
+        {
+          "drug": "BUPARLISIB",
+          "slug": "buparlisib",
+          "score": 51.22,
+          "max_phase": 3,
+          "trial_status": "Clinical Phase 2",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "PHASE-3"
+          ],
+          "note": "targets: PI3KALPHA, PI3KBETA, PI3KDELTA \u00b7 GDSC dLN_IC50=-1.20 \u00b7 PI3-kinase class I inhibitor"
+        },
+        {
+          "drug": "USTEKINUMAB",
+          "slug": "ustekinumab",
+          "score": 51.06,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: IL12A, IL12B, IL23A \u00b7 Interleukin-12 inhibitor"
+        },
+        {
+          "drug": "MYCOPHENOLIC ACID",
+          "slug": "mycophenolic-acid",
+          "score": 50.95,
+          "max_phase": 4,
+          "trial_status": "Untested Repurposing Opportunity (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: IMPDH1, IMPDH2 \u00b7 GDSC dLN_IC50=-0.58 \u00b7 Inosine-5'-monophosphate dehydrogenase (IMPDH) inhibitor"
+        },
+        {
+          "drug": "GSK690693",
+          "slug": "gsk690693",
+          "score": 49.94,
+          "max_phase": 0,
+          "trial_status": "Preclinical / Tool Compound",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "targets: AKT1, AKT2, AKT3 \u00b7 GDSC dLN_IC50=-2.62 \u00b7 PI3K/MTOR signaling"
+        },
+        {
+          "drug": "TALAZOPARIB",
+          "slug": "talazoparib",
+          "score": 49.04,
           "max_phase": 4,
           "trial_status": "Approved / SOC",
-          "tags": ["CTRL", "FDA-4", "PT-ONLY", "OUTLINE"],
-          "note": "PARP inhibitor positive control for BRCA2/HRD mCRPC"
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: PARP1, PARP2 \u00b7 GDSC dLN_IC50=-1.06 \u00b7 Poly [ADP-ribose] polymerase 2 inhibitor"
+        },
+        {
+          "drug": "NIRAPARIB",
+          "slug": "niraparib",
+          "score": 47.35,
+          "max_phase": 4,
+          "trial_status": "Approved / SOC",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: PARP1, PARP2 \u00b7 GDSC dLN_IC50=-1.18 \u00b7 Poly [ADP-ribose] polymerase-1 inhibitor"
+        },
+        {
+          "drug": "RUCAPARIB",
+          "slug": "rucaparib",
+          "score": 43.05,
+          "max_phase": 4,
+          "trial_status": "Approved / SOC",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: PARP1, PARP2, PARP3 \u00b7 GDSC dLN_IC50=-0.66 \u00b7 PARP 1, 2 and 3 inhibitor"
         }
       ]
     },
     {
       "slug": "ar-lineage",
       "name": "AR-Driven & Prostate Lineage-Selective",
-      "short_name": "ar-driven & lineage",
+      "short_name": "ar / lineage",
       "evidence_mode": "cell_line_and_patient",
       "badge": "CL+PT",
-      "summary": "Androgen-receptor amplified or lineage-addicted tumors dependent on the AR/FOXA1/HOXB13 transcriptional circuit.",
-      "cohorts": ["Sanger CMP / Project Score", "GDSC1/2", "ProCan Proteomics", "SU2C-2019", "TCGA-PRAD"],
-      "n_cell_lines_altered": null,
-      "n_cell_lines_wt": null,
-      "n_patients_total": null,
-      "top_targets": [],
-      "top_drugs": []
+      "summary": "Androgen-receptor amplified or lineage-addicted prostate adenocarcinomas dependent on the AR/FOXA1/HOXB13 transcriptional circuit.",
+      "cohorts": [
+        "prad_su2c_2019",
+        "prad_tcga_pan_can_atlas_2018",
+        "nepc_wcm_2016"
+      ],
+      "n_cell_lines_altered": 3,
+      "n_cell_lines_wt": 5,
+      "altered_lines": [
+        "22RV1",
+        "LNCaP-Clone-FGC",
+        "VCaP"
+      ],
+      "wt_lines": [
+        "BPH-1",
+        "DU-145",
+        "NCI-H660",
+        "PC-3",
+        "PWR-1E"
+      ],
+      "n_patients_total": 1052,
+      "n_patients_altered": 538,
+      "top_targets": [
+        {
+          "gene": "HOXB13",
+          "score": 67.54,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.78 \u00b7 HPA IHC 83% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "AR",
+          "score": 64.99,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "DRUGGABLE-P4"
+          ],
+          "note": "prad_su2c_2019 dZ=+1.27 \u00b7 HPA IHC 87% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "FOXA1",
+          "score": 60.48,
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.86 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "KLK3",
+          "score": 55.27,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT"
+          ],
+          "note": "prad_su2c_2019 dZ=+1.01 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "SLC45A3",
+          "score": 52.09,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+1.06 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "KLK2",
+          "score": 52.0,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT"
+          ],
+          "note": "prad_su2c_2019 dZ=+1.03 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFB10",
+          "score": 50.26,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.71 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "ADRM1",
+          "score": 49.43,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.58 \u00b7 HPA IHC 90% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "FKBP4",
+          "score": 49.29,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.84 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "TBX3",
+          "score": 49.21,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "ProCan MS+"
+        },
+        {
+          "gene": "NDUFV1",
+          "score": 47.68,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.60 \u00b7 HPA IHC 80% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "GATA2",
+          "score": 47.42,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.93 \u00b7 HPA IHC 91% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFAF2",
+          "score": 47.42,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.39 \u00b7 HPA IHC 90% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "ODC1",
+          "score": 46.81,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.64 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "NDUFC2",
+          "score": 45.72,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.57 \u00b7 HPA IHC 70% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "IMPDH2",
+          "score": 45.11,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.61 \u00b7 HPA IHC 90% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "SMO",
+          "score": 44.98,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.44 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "HDAC1",
+          "score": 44.38,
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_su2c_2019 dZ=+0.55 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        }
+      ],
+      "top_drugs": [
+        {
+          "drug": "AFURESERTIB",
+          "slug": "afuresertib",
+          "score": 65.19,
+          "max_phase": 3,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "PHASE-3"
+          ],
+          "note": "targets: AKT1, AKT2, AKT3 \u00b7 GDSC dLN_IC50=-3.65 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
+          "drug": "IPATASERTIB",
+          "slug": "ipatasertib",
+          "score": 63.02,
+          "max_phase": 3,
+          "trial_status": "Active Prostate Trials (3 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "PHASE-3"
+          ],
+          "note": "targets: AKT, AKT1, AKT2 \u00b7 GDSC dLN_IC50=-2.47 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
+          "drug": "BELINOSTAT",
+          "slug": "belinostat",
+          "score": 59.88,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: HDAC1, HDAC10, HDAC11 \u00b7 GDSC dLN_IC50=-1.04 \u00b7 Histone deacetylase inhibitor"
+        },
+        {
+          "drug": "PALBOCICLIB",
+          "slug": "palbociclib",
+          "score": 57.15,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (5 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: CCND1, CDK4, CDK6 \u00b7 GDSC dLN_IC50=-1.59 \u00b7 CDK6/cyclin D1 inhibitor"
+        },
+        {
+          "drug": "RIBOCICLIB",
+          "slug": "ribociclib",
+          "score": 55.55,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: CDK4, CDK6 \u00b7 GDSC dLN_IC50=-1.46 \u00b7 Cyclin-dependent kinase 4 inhibitor"
+        },
+        {
+          "drug": "PANOBINOSTAT",
+          "slug": "panobinostat",
+          "score": 55.22,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 2",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: HDAC, HDAC1, HDAC10 \u00b7 GDSC dLN_IC50=-0.78 \u00b7 Histone deacetylase inhibitor"
+        },
+        {
+          "drug": "CAPIVASERTIB",
+          "slug": "capivasertib",
+          "score": 54.01,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (6 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: AKT, AKT1, AKT2 \u00b7 GDSC dLN_IC50=-1.05 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
+          "drug": "ENTINOSTAT",
+          "slug": "entinostat",
+          "score": 53.84,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 1",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: HDAC1, HDAC10, HDAC11 \u00b7 GDSC dLN_IC50=-1.14 \u00b7 Histone deacetylase inhibitor"
+        },
+        {
+          "drug": "MK-2206",
+          "slug": "mk-2206",
+          "score": 53.59,
+          "max_phase": 2,
+          "trial_status": "Active Prostate Trials (1 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "PHASE-2"
+          ],
+          "note": "targets: AKT1, AKT2, AKT3 \u00b7 GDSC dLN_IC50=-1.90 \u00b7 Serine/threonine-protein kinase AKT inhibitor"
+        },
+        {
+          "drug": "DANAZOL",
+          "slug": "danazol",
+          "score": 51.46,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: AR, PGR \u00b7 Androgen Receptor agonist"
+        },
+        {
+          "drug": "LESTAURTINIB",
+          "slug": "lestaurtinib",
+          "score": 50.72,
+          "max_phase": 4,
+          "trial_status": "Clinical Phase 2",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: FLT3, JAK2, NTRK1 \u00b7 GDSC dLN_IC50=-0.83 \u00b7 Tyrosine-protein kinase receptor RET inhibitor"
+        },
+        {
+          "drug": "VORINOSTAT",
+          "slug": "vorinostat",
+          "score": 50.57,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (1 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4"
+          ],
+          "note": "targets: CLASS, HDAC, HDAC1 \u00b7 GDSC dLN_IC50=-0.78 \u00b7 Histone deacetylase 3 inhibitor"
+        },
+        {
+          "drug": "GSK690693",
+          "slug": "gsk690693",
+          "score": 50.18,
+          "max_phase": 0,
+          "trial_status": "Preclinical / Tool Compound",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "UNTESTED"
+          ],
+          "note": "targets: AKT1, AKT2, AKT3 \u00b7 GDSC dLN_IC50=-2.89 \u00b7 PI3K/MTOR signaling"
+        },
+        {
+          "drug": "OXYMETHOLONE",
+          "slug": "oxymetholone",
+          "score": 49.87,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: AR \u00b7 Androgen Receptor agonist"
+        },
+        {
+          "drug": "DROMOSTANOLONE PROPIONATE",
+          "slug": "dromostanolone-propionate",
+          "score": 49.87,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "CL+PT",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: AR \u00b7 Androgen Receptor agonist"
+        },
+        {
+          "drug": "BICALUTAMIDE",
+          "slug": "bicalutamide",
+          "score": 46.03,
+          "max_phase": 4,
+          "trial_status": "Approved / SOC",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: AR \u00b7 GDSC dLN_IC50=-0.25 \u00b7 Androgen Receptor antagonist"
+        },
+        {
+          "drug": "ABIRATERONE",
+          "slug": "abiraterone",
+          "score": 44.98,
+          "max_phase": 4,
+          "trial_status": "Approved / SOC",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: AR, CYP17A1, SRD5A1 \u00b7 Steroid 5-alpha-reductase inhibitor"
+        },
+        {
+          "drug": "FLUTAMIDE",
+          "slug": "flutamide",
+          "score": 43.37,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (6 recruiting/active)",
+          "is_positive_control": true,
+          "tags": [
+            "CL+PT",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: AR \u00b7 Androgen Receptor antagonist"
+        }
+      ]
     },
     {
       "slug": "spop-mutant",
@@ -115,13 +1875,467 @@
       "short_name": "spop-mutant",
       "evidence_mode": "patient_driven_no_cell_line_model",
       "badge": "PT-ONLY",
-      "summary": "Canonical SPOP MATH-domain hotspot mutations (~10% of PRAD/mCRPC); 0 endogenous DepMap cell lines -> Patient-Cohort Driven track.",
-      "cohorts": ["TCGA-PRAD + RPPA", "SU2C-2019", "MSK-CDK12-2020", "Open Targets", "ChEMBL", "HPA"],
+      "summary": "Canonical SPOP MATH-domain hotspot mutations (~10% of PRAD/mCRPC); mutually exclusive with TMPRSS2-ERG and lacking endogenous DepMap cell-line models.",
+      "cohorts": [
+        "prad_tcga_pan_can_atlas_2018",
+        "prad_su2c_2019",
+        "prad_cdk12_mskcc_2020"
+      ],
       "n_cell_lines_altered": 0,
-      "n_cell_lines_wt": null,
-      "n_patients_total": null,
-      "top_targets": [],
-      "top_drugs": []
+      "n_cell_lines_wt": 8,
+      "altered_lines": [],
+      "wt_lines": [
+        "22RV1",
+        "BPH-1",
+        "DU-145",
+        "LNCaP-Clone-FGC",
+        "NCI-H660",
+        "PC-3",
+        "PWR-1E",
+        "VCaP"
+      ],
+      "n_patients_total": 2403,
+      "n_patients_altered": 246,
+      "top_targets": [
+        {
+          "gene": "MAPK11",
+          "score": 73.84,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+1.18 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "IL11RA",
+          "score": 66.88,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.74 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "PIK3CB",
+          "score": 65.77,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.71 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "PRIM2",
+          "score": 65.69,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.78 \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFB10",
+          "score": 63.87,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.68 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "HCN2",
+          "score": 62.02,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.84 \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "SLC45A3",
+          "score": 61.42,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.69 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "GLRX2",
+          "score": 61.1,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.94 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "LAMA1",
+          "score": 60.92,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.84 \u00b7 HPA IHC 36% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "AP2S1",
+          "score": 60.65,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+1.36 \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "ABAT",
+          "score": 60.5,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.84 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "CDKN2C",
+          "score": 60.46,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.87 \u00b7 HPA IHC 90% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "NDUFA2",
+          "score": 60.19,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.59 \u00b7 HPA IHC 83% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "SIDT1",
+          "score": 60.19,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.51 \u00b7 HPA IHC 100%"
+        },
+        {
+          "gene": "NDUFA13",
+          "score": 59.74,
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "DRUGGABLE-P4",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.58 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "TRIM24",
+          "score": 43.19,
+          "is_positive_control": true,
+          "tags": [
+            "PT-ONLY",
+            "CTRL",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=+0.44 \u00b7 HPA IHC 10% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "AR",
+          "score": 42.45,
+          "is_positive_control": true,
+          "tags": [
+            "PT-ONLY",
+            "CTRL",
+            "DRUGGABLE-P4"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=-0.15 \u00b7 HPA IHC 87% \u00b7 ProCan MS+"
+        },
+        {
+          "gene": "BRD4",
+          "score": 28.99,
+          "is_positive_control": true,
+          "tags": [
+            "PT-ONLY",
+            "CTRL",
+            "UNTESTED"
+          ],
+          "note": "prad_tcga_pan_can_atlas_2018 dZ=-0.65 \u00b7 HPA IHC 100% \u00b7 ProCan MS+"
+        }
+      ],
+      "top_drugs": [
+        {
+          "drug": "REGORAFENIB",
+          "slug": "regorafenib",
+          "score": 76.19,
+          "max_phase": 4,
+          "trial_status": "Untested Repurposing Opportunity (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4"
+          ],
+          "note": "targets: ABL1, BRAF, DDR2 \u00b7 Tyrosine-protein kinase FRK inhibitor"
+        },
+        {
+          "drug": "FLUDARABINE PHOSPHATE",
+          "slug": "fludarabine-phosphate",
+          "score": 72.86,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (6 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4"
+          ],
+          "note": "targets: POLA1, POLA2, POLD1 \u00b7 DNA polymerase (alpha/delta/epsilon) inhibitor"
+        },
+        {
+          "drug": "CLOFARABINE",
+          "slug": "clofarabine",
+          "score": 72.86,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: POLA1, POLA2, POLD1 \u00b7 DNA polymerase (alpha/delta/epsilon) inhibitor"
+        },
+        {
+          "drug": "ORLISTAT",
+          "slug": "orlistat",
+          "score": 71.06,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: LIPF, PNLIP \u00b7 Pancreatic lipase inhibitor"
+        },
+        {
+          "drug": "GEMCITABINE HYDROCHLORIDE",
+          "slug": "gemcitabine-hydrochloride",
+          "score": 70.71,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (1 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4"
+          ],
+          "note": "targets: POLA1, POLA2, POLD1 \u00b7 DNA polymerase (alpha/delta/epsilon) inhibitor"
+        },
+        {
+          "drug": "DOXACURIUM CHLORIDE",
+          "slug": "doxacurium-chloride",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "CISATRACURIUM BESYLATE",
+          "slug": "cisatracurium-besylate",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Untested Repurposing Opportunity (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "GALLAMINE TRIETHIODIDE",
+          "slug": "gallamine-triethiodide",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "VECURONIUM BROMIDE",
+          "slug": "vecuronium-bromide",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Untested Repurposing Opportunity (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "MIVACURIUM CHLORIDE",
+          "slug": "mivacurium-chloride",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "METOCURINE IODIDE",
+          "slug": "metocurine-iodide",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "PIPECURONIUM BROMIDE",
+          "slug": "pipecuronium-bromide",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "ATRACURIUM BESYLATE",
+          "slug": "atracurium-besylate",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "PANCURONIUM BROMIDE",
+          "slug": "pancuronium-bromide",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Untested in Prostate (FDA Phase 4)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4",
+            "UNTESTED"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "ROCURONIUM BROMIDE",
+          "slug": "rocuronium-bromide",
+          "score": 69.8,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (2 recruiting/active)",
+          "is_positive_control": false,
+          "tags": [
+            "PT-ONLY",
+            "FDA-4"
+          ],
+          "note": "targets: CHRNA1, CHRNB1, CHRND \u00b7 Muscle-type nicotinic acetylcholine receptor antagonist"
+        },
+        {
+          "drug": "ABIRATERONE",
+          "slug": "abiraterone",
+          "score": 57.4,
+          "max_phase": 4,
+          "trial_status": "Approved / SOC",
+          "is_positive_control": true,
+          "tags": [
+            "PT-ONLY",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: AR, CYP17A1, SRD5A1 \u00b7 Steroid 5-alpha-reductase inhibitor"
+        },
+        {
+          "drug": "ENZALUTAMIDE",
+          "slug": "enzalutamide",
+          "score": 55.71,
+          "max_phase": 4,
+          "trial_status": "Approved / SOC",
+          "is_positive_control": true,
+          "tags": [
+            "PT-ONLY",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: AR \u00b7 Androgen Receptor antagonist"
+        },
+        {
+          "drug": "OLAPARIB",
+          "slug": "olaparib",
+          "score": 52.22,
+          "max_phase": 4,
+          "trial_status": "Active Prostate Trials (7 recruiting/active)",
+          "is_positive_control": true,
+          "tags": [
+            "PT-ONLY",
+            "CTRL",
+            "FDA-4"
+          ],
+          "note": "targets: PARP1, PARP2, PARP3 \u00b7 GDSC Z=+0.03 \u00b7 PARP 1, 2 and 3 inhibitor"
+        }
+      ]
     }
   ]
 }

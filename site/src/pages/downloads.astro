@@ -14,18 +14,26 @@ import provenance from "../data/releases/latest/provenance.json";
       <strong>Release:</strong> <code>{provenance.release_version}</code> |
       <strong>Fingerprint:</strong> <code>{provenance.fingerprint_sha256}</code>
     </p>
-    <p style="margin-bottom:0; color:var(--text-muted);">
-      Full downloadable CSV and Parquet matrices (~18,000 genes and all screened GDSC/ChEMBL compounds across all 5 subtypes) will appear here upon completion of the v1 multi-omic pipeline run.
+    <div style="display:flex; flex-wrap:wrap; gap:8px; margin:10px 0;">
+      <a class="btn" href="/downloads/all_targets.parquet">download all_targets.parquet</a>
+      <a class="btn" href="/downloads/all_targets.csv.gz">download all_targets.csv.gz</a>
+      <a class="btn" href="/downloads/all_drugs.parquet">download all_drugs.parquet</a>
+      <a class="btn" href="/downloads/all_drugs.csv">download all_drugs.csv</a>
+      <a class="btn" href="/downloads/provenance.json">provenance.json</a>
+      <a class="btn" href="/downloads/qc_report.json">qc_report.json</a>
+    </div>
+    <p style="margin-bottom:0; color:var(--text-muted); font-size:12px;">
+      Source code &amp; reproducible pipeline: <a href="https://github.com/dpickering006/cancerplebs" target="_blank" rel="noopener noreferrer">github.com/dpickering006/cancerplebs</a>
     </p>
   </div>
 
-  <h2 style="font-size:15px;">Verified 100% Open Upstream Sources ({provenance.sources.length})</h2>
+  <h2 style="font-size:15px;">Ingested 100% Open Upstream Sources ({provenance.sources.length})</h2>
   <table class="cl-table">
     <thead>
       <tr>
         <th>dataset / API</th>
         <th>status</th>
-        <th>license</th>
+        <th>sha256 / records</th>
       </tr>
     </thead>
     <tbody>
@@ -33,7 +41,7 @@ import provenance from "../data/releases/latest/provenance.json";
         <tr>
           <td><a href={s.url} target="_blank" rel="noopener noreferrer">{s.name}</a></td>
           <td><span class="tag tag-pass">{s.status}</span></td>
-          <td class="mono">{s.license}</td>
+          <td class="mono">{s.sha256 || s.license}</td>
         </tr>
       ))}
     </tbody>

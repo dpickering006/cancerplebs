@@ -39,18 +39,29 @@ const { entry } = Astro.props;
     {entry.trial_updates_24h.length > 0 ? (
       <ul>
         {entry.trial_updates_24h.map((t) => (
-          <li><code>{t.nct_id}</code> — {t.title} ({t.status})</li>
+          <li>
+            <a href={t.url} target="_blank" rel="noopener noreferrer"><code>{t.nct_id}</code></a>
+            — <strong>{t.term}</strong> ({t.change}): {t.title} [{t.status}]
+          </li>
         ))}
       </ul>
     ) : (
-      <p style="color:var(--text-muted);">No tracked prostate trial changes recorded in this window.</p>
+      <p style="color:var(--text-muted);">No tracked prostate trial status changes recorded in the last 24h window.</p>
     )}
 
-    <h3 style="font-size:14px;">Europe PMC / Preprint 24h Sweep</h3>
+    <h3 style="font-size:14px;">Europe PMC / Preprint Recent Prostate Papers</h3>
     {entry.paper_updates_24h.length > 0 ? (
       <ul>
         {entry.paper_updates_24h.map((p) => (
-          <li>{p.title} ({p.journal}, {p.year})</li>
+          <li>
+            <a href={p.url} target="_blank" rel="noopener noreferrer">{p.title}</a>
+            <span class="mono" style="color:var(--text-muted); font-size:11.5px;">
+              ({p.journal}, {p.first_pub_date || p.year})
+            </span>
+            {p.matched_terms && p.matched_terms.length > 0 && (
+              <span class="tag tag-info" style="margin-left:4px;">{p.matched_terms.join(", ")}</span>
+            )}
+          </li>
         ))}
       </ul>
     ) : (

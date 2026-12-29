@@ -1,0 +1,141 @@
+{
+  "release_version": "v2026.12.29",
+  "generated_at_utc": "2026-12-29T06:34:09+00:00",
+  "fingerprint_sha256": "700c446c6171668313b060499aed4dee03aa1543af421dfbd8900b1d9a9ca320",
+  "git_sha": "4864a1fdf9fb",
+  "sources": [
+    {
+      "name": "cbioportal_nepc_wcm_2016",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:114",
+      "url": "https://www.cbioportal.org/api/studies/nepc_wcm_2016"
+    },
+    {
+      "name": "cbioportal_prad_cdk12_mskcc_2020",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:1465",
+      "url": "https://www.cbioportal.org/api/studies/prad_cdk12_mskcc_2020"
+    },
+    {
+      "name": "cbioportal_prad_su2c_2019",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:444",
+      "url": "https://www.cbioportal.org/api/studies/prad_su2c_2019"
+    },
+    {
+      "name": "cbioportal_prad_tcga_pan_can_atlas_2018",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:494",
+      "url": "https://www.cbioportal.org/api/studies/prad_tcga_pan_can_atlas_2018"
+    },
+    {
+      "name": "chembl_mechanisms",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:3903",
+      "url": "https://www.ebi.ac.uk/chembl/api/data"
+    },
+    {
+      "name": "clinvar_gene_summary",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "86e8828a9c0309e0",
+      "url": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/gene_specific_summary.txt"
+    },
+    {
+      "name": "gdsc_gdsc1",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "837b0686500fde75",
+      "url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC1_fitted_dose_response_27Oct23.xlsx"
+    },
+    {
+      "name": "gdsc_gdsc2",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "f950a7027be265f8",
+      "url": "https://cog.sanger.ac.uk/cancerrxgene/GDSC_release8.5/GDSC2_fitted_dose_response_27Oct23.xlsx"
+    },
+    {
+      "name": "hpa_cancer_ihc",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "37fdc5beb4ccb271",
+      "url": "https://www.proteinatlas.org/download/tsv/cancer_data.tsv.zip"
+    },
+    {
+      "name": "hpa_normal_ihc",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "d53cc1d677892359",
+      "url": "https://www.proteinatlas.org/download/tsv/normal_ihc_data.tsv.zip"
+    },
+    {
+      "name": "hpa_rna_tissue_consensus",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "1238e89fb1094c03",
+      "url": "https://www.proteinatlas.org/download/tsv/rna_tissue_consensus.tsv.zip"
+    },
+    {
+      "name": "opentargets_drugs",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:1615",
+      "url": "https://api.platform.opentargets.org/api/v4/graphql"
+    },
+    {
+      "name": "opentargets_targets",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:1136",
+      "url": "https://api.platform.opentargets.org/api/v4/graphql"
+    },
+    {
+      "name": "sanger_binary_dep_scores",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "b0aa5e002c7d8407",
+      "url": "https://cog.sanger.ac.uk/cmp/download/binaryDepScores.tsv.zip"
+    },
+    {
+      "name": "sanger_essentiality_matrices",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "52bc7a58e39cbe8b",
+      "url": "https://cog.sanger.ac.uk/cmp/download/essentiality_matrices.zip"
+    },
+    {
+      "name": "sanger_model_list",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "5e2868d7c063dfd8",
+      "url": "https://cog.sanger.ac.uk/cmp/download/model_list_latest.csv"
+    },
+    {
+      "name": "sanger_mutations",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "bcd4a11690ed3087",
+      "url": "https://cog.sanger.ac.uk/cmp/download/mutations_all_20230202.zip"
+    },
+    {
+      "name": "sanger_procan_proteomics",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "354d5ff900bec77d",
+      "url": "https://cog.sanger.ac.uk/cmp/download/Proteomics_20221214.zip"
+    },
+    {
+      "name": "sanger_rnaseq",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "2af6fd33a16c5c3d",
+      "url": "https://cog.sanger.ac.uk/cmp/download/rnaseq_all_20220624.zip"
+    }
+  ]
+}

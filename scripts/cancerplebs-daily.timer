@@ -1,0 +1,10 @@
+[Unit]
+Description=Run cancerplebs.com daily 24h publish at 05:45 AEST (UTC+10 = 19:45 UTC)
+
+[Timer]
+OnCalendar=*-*-* 19:45:00 UTC
+Persistent=true
+Unit=cancerplebs-daily.service
+
+[Install]
+WantedBy=timers.target

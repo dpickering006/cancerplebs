@@ -1,0 +1,50 @@
+{
+  "status": "PASS",
+  "evaluated_at_utc": "2026-12-29T06:30:26+00:00",
+  "passed": 6,
+  "total": 6,
+  "gates": [
+    {
+      "id": "ar_lineage_recovery",
+      "subtype": "ar-lineage",
+      "label": "AR / FOXA1 / HOXB13 prostate-lineage CRISPR recovery (top 10%)",
+      "status": "PASS",
+      "detail": "AR: rank 4/17245 (0.02%); FOXA1: rank 6/17245 (0.03%); HOXB13: rank 1/17245 (0.01%)"
+    },
+    {
+      "id": "pten_akt_concordance",
+      "subtype": "pten-deficient",
+      "label": "PI3K/AKT target or AKT inhibitor concordance in PTEN-deficient prostate models",
+      "status": "PASS",
+      "detail": "Targets: [PIK3CB (score=59.72), AKT1 (score=40.14), MTOR (score=37.69)] | Drugs: [DACTOLISIB (score=65.81, dIC50=-2.15), AFURESERTIB (score=65.06, dIC50=-2.83), IPATASERTIB (score=62.41, dIC50=-2.22)]"
+    },
+    {
+      "id": "nepc_marker_upregulation",
+      "subtype": "rb1-tp53-nepc",
+      "label": "Canonical NEPC marker upregulation in patient tumors (p < 0.01)",
+      "status": "PASS",
+      "detail": "7/8 significant: AURKA (diff=+1.05, p=4.58e-03), DLL3 (diff=+1.57, p=1.66e-04), SOX2 (diff=+1.59, p=3.69e-05), EZH2 (diff=+1.11, p=4.50e-03), CHGA (diff=+1.50, p=1.36e-04)"
+    },
+    {
+      "id": "hrd_parp_recovery",
+      "subtype": "hrd-dna-repair",
+      "label": "PARP inhibitor (olaparib/rucaparib/talazoparib/niraparib) recovery in HRD track",
+      "status": "PASS",
+      "detail": "TALAZOPARIB (score=49.04, phase=4), NIRAPARIB (score=47.35, phase=4), RUCAPARIB (score=43.05, phase=4), VELIPARIB (score=42.46, phase=4), OLAPARIB (score=37.88, phase=4)"
+    },
+    {
+      "id": "spop_erg_mutual_exclusivity",
+      "subtype": "spop-mutant",
+      "label": "SPOP mutation vs TMPRSS2-ERG mutual exclusivity in TCGA-PRAD (Fisher p < 0.01)",
+      "status": "PASS",
+      "detail": "N=493, SPOP=55, ERG-high=191, both=0, OR=0.000, Fisher p=2.377e-13"
+    },
+    {
+      "id": "pan_essential_zero_tolerance",
+      "subtype": "ar-lineage",
+      "label": "Zero pan-essential artifacts (>80% non-prostate essential) in Top 15 Novel Targets across all 5 subtypes",
+      "status": "PASS",
+      "detail": "Detected 0 pan-essential leaks across all 5 subtypes (max allowed: 0)."
+    }
+  ]
+}
