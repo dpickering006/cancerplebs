@@ -1,0 +1,85 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import dna from "../data/releases/latest/dna_atlas.json";
+---
+
+<BaseLayout title="novel DNA methods — 5,678 human prostate tumors">
+  <div class="cl-topbar">
+    <h1>novel DNA methods — {dna.total_human_prostate_tumors.toLocaleString()} de-identified human prostate tumors</h1>
+    <span class="tag tag-pass">100% PUBLIC DE-IDENTIFIED DNA</span>
+  </div>
+
+  <div class="posting-box">
+    <p style="margin-top:0;">
+      Pooled strictly from 7 public, de-identified cancer genomics studies (zero personal/consumer DNA uploads, zero HIPAA/GDPR privacy risk):
+      {Object.entries(dna.cohorts).map(([k, v]) => `${k} (N=${v})`).join(" · ")}.
+    </p>
+    <div class="posting-meta" style="margin-bottom:0; padding-bottom:0; border-bottom:none;">
+      <span>HRD altered: <strong>{dna.dna_repair_phenotypes.hrd_altered_tumors} ({dna.dna_repair_phenotypes.hrd_pct}%)</strong></span>
+      <span>CDK12 altered: <strong>{dna.dna_repair_phenotypes.cdk12_altered_tumors} ({dna.dna_repair_phenotypes.cdk12_pct}%)</strong></span>
+      <span>MMR/MSI altered: <strong>{dna.dna_repair_phenotypes.mmr_msi_tumors} ({dna.dna_repair_phenotypes.mmr_pct}%)</strong></span>
+      <span>Structural Variants: <strong>{dna.total_sv_events.toLocaleString()}</strong></span>
+    </div>
+  </div>
+
+  <h2 id="synthetic-lethality" style="font-size:15px;">1. All-Pairs DNA Synthetic Lethality (Mutual Exclusivity, FDR &lt; 0.05)</h2>
+  <table class="cl-table">
+    <thead>
+      <tr><th>gene A</th><th>gene B</th><th>n_A</th><th>n_B</th><th>both</th><th>odds ratio</th><th>Fisher p</th><th>BH-FDR</th><th>note</th></tr>
+    </thead>
+    <tbody>
+      {dna.top_synthetic_lethality_pairs.map((p) => (
+        <tr>
+          <td class="mono"><strong>{p.gene_a}</strong></td>
+          <td class="mono"><strong>{p.gene_b}</strong></td>
+          <td class="mono">{p.n_a}</td>
+          <td class="mono">{p.n_b}</td>
+          <td class="mono">{p.both}</td>
+          <td class="mono">{p.odds_ratio}</td>
+          <td class="mono">{Number(p.p_mutual_exclusivity).toExponential(2)}</td>
+          <td class="mono">{Number(p.fdr_mutual_exclusivity).toExponential(2)}</td>
+          <td>{p.is_known_lineage_exclusivity ? <span class="tag tag-info">LINEAGE CTRL</span> : <span class="tag tag-warn">CANDIDATE SL</span>}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <h2 id="structural-variants" style="font-size:15px; margin-top:20px;">2. Recurrent Structural Variant Fusions &amp; Rearrangements (MSK-2024 &amp; mCSPC-2020)</h2>
+  <table class="cl-table">
+    <thead>
+      <tr><th>gene 1</th><th>gene 2</th><th>SV fusion events</th><th>% of SVs</th></tr>
+    </thead>
+    <tbody>
+      {dna.top_sv_fusions.map((sv) => (
+        <tr>
+          <td class="mono"><strong>{sv.gene_a}</strong></td>
+          <td class="mono"><strong>{sv.gene_b}</strong></td>
+          <td class="mono">{sv.fusion_events}</td>
+          <td class="mono">{sv.pct_sv_events}%</td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+
+  <h2 id="hotspots" style="font-size:15px; margin-top:20px;">3. Clonal Missense Hotspots — Shared Neoantigen (TCR-T/Vaccine) &amp; Base-Editing Targets</h2>
+  <table class="cl-table">
+    <thead>
+      <tr><th>gene</th><th>protein change</th><th>patients</th><th>cohorts</th><th>prevalence</th><th>modalities</th></tr>
+    </thead>
+    <tbody>
+      {dna.top_clonal_hotspots.map((h) => (
+        <tr>
+          <td class="mono"><strong>{h.gene}</strong></td>
+          <td class="mono">p.{h.protein_change}</td>
+          <td class="mono">{h.patient_count}</td>
+          <td class="mono">{h.cohort_count}</td>
+          <td class="mono">{h.prevalence_pct}%</td>
+          <td>
+            {h.neoantigen_candidate && <span class="tag tag-pass" style="margin-right:4px;">NEOANTIGEN</span>}
+            {h.base_editing_candidate && <span class="tag tag-info">BASE-EDIT</span>}
+          </td>
+        </tr>
+      ))}
+    </tbody>
+  </table>
+</BaseLayout>

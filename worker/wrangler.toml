@@ -1,0 +1,21 @@
+name = "cancerplebs-api"
+main = "src/index.ts"
+compatibility_date = "2025-04-10"
+workers_dev = true
+
+routes = [
+  { pattern = "api.cancerplebs.com", custom_domain = true }
+]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cancerplebs-db"
+database_id = "b988a0d6-7f3d-4a58-9b6e-b2c97617740b"
+
+[[r2_buckets]]
+binding = "ARTIFACTS"
+bucket_name = "cancerplebs-artifacts"
+
+[[kv_namespaces]]
+binding = "CACHE"
+id = "10561e4553544f40a5ab01a6ff463686"

@@ -16,14 +16,15 @@ jobs:
         run: uv python install 3.12 && uv sync --extra dev
       - name: Lint & pytest
         run: |
-          uv run ruff check pipeline tests
+          uv run ruff check pipeline worker_cli mcp_server tests
           uv run pytest -v
-      - name: Setup Node 22 & build Astro site
+      - name: Setup Node 22
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-          cache: "npm"
-          cache-dependency-path: site/package-lock.json
+      - name: Typecheck & test Cloudflare Worker API
+        working-directory: worker
+        run: npm ci && npm run typecheck && npm test
       - name: Build cancerplebs.com static site
         working-directory: site
         run: npm ci && npm run build

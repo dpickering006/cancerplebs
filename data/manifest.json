@@ -1,7 +1,31 @@
 {
   "created_at": "2026-12-29T06:10:32+00:00",
-  "git_sha": "4864a1fdf9fb",
+  "git_sha": "0b69bffa77ca",
   "sources": {
+    "cbioportal_dna_prad_cpcg_2017": {
+      "cna_rows": 0,
+      "mutations": 231,
+      "recorded_at": "2026-12-29T11:14:06+00:00",
+      "samples": 477,
+      "sv_rows": 0,
+      "url": "https://www.cbioportal.org/api/studies/prad_cpcg_2017"
+    },
+    "cbioportal_dna_prad_mcspc_mskcc_2020": {
+      "cna_rows": 72080,
+      "mutations": 1184,
+      "recorded_at": "2026-12-29T11:14:10+00:00",
+      "samples": 424,
+      "sv_rows": 248,
+      "url": "https://www.cbioportal.org/api/studies/prad_mcspc_mskcc_2020"
+    },
+    "cbioportal_dna_prostate_msk_2024": {
+      "cna_rows": 390980,
+      "mutations": 6718,
+      "recorded_at": "2026-12-29T11:14:05+00:00",
+      "samples": 2260,
+      "sv_rows": 1308,
+      "url": "https://www.cbioportal.org/api/studies/prostate_msk_2024"
+    },
     "cbioportal_nepc_wcm_2016": {
       "clinical_rows": 1856,
       "cna_rows": 122570,
@@ -174,5 +198,5 @@
       "url": "https://cog.sanger.ac.uk/cmp/download/rnaseq_all_20220624.zip"
     }
   },
-  "updated_at": "2026-12-29T06:27:11+00:00"
+  "updated_at": "2026-12-29T11:14:10+00:00"
 }

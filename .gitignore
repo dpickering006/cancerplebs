@@ -15,10 +15,12 @@ data/raw/
 data/processed/
 !data/raw/dropin/.gitkeep
 
-# Astro build & node
+# Astro build, Worker & node
 site/node_modules/
 site/dist/
 site/.astro/
+worker/node_modules/
+worker/.wrangler/
 .wrangler/
 
 # Never commit credentials

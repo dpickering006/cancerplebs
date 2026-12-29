@@ -9,7 +9,15 @@ import typer
 from rich import print_json
 
 from pipeline.cohorts.subtypes import run_cohort_harmonization
-from pipeline.deploy.cloudflare import check_cloudflare, deploy_pages
+from pipeline.deploy.cloudflare import (
+    check_cloudflare,
+    deploy_edge_api,
+    deploy_pages,
+    seed_hypotheses_remote,
+)
+from pipeline.dna.analyze_dna import analyze_dna_cohorts
+from pipeline.dna.hypothesis_generator import generate_hypothesis_queue
+from pipeline.dna.ingest_dna_cohorts import ingest_dna_cohorts
 from pipeline.enrich.clinical_trials import refresh_clinical_trials
 from pipeline.enrich.daily_log import write_daily_log
 from pipeline.enrich.europe_pmc import refresh_europe_pmc
@@ -175,6 +183,29 @@ def cmd_deploy_pages(
     configure_local_env()
     res = deploy_pages(apply=apply, bind_domain=bind_domain)
     print_json(json.dumps(res))
+
+
+@app.command("deploy-worker")
+def cmd_deploy_worker(
+    apply: bool = typer.Option(False, "--apply", help="Provision D1/R2/KV and deploy api.cancerplebs.com Worker."),
+) -> None:
+    """Provision Cloudflare Edge Backend (Workers, D1, R2, KV) and deploy api.cancerplebs.com."""
+    configure_local_env()
+    res = deploy_edge_api(apply=apply)
+    print_json(json.dumps(res))
+
+
+@app.command("dna-run")
+def cmd_dna_run(
+    seed_remote: bool = typer.Option(True, "--seed-remote/--local-only", help="Seed generated hypotheses to api.cancerplebs.com."),
+) -> None:
+    """Ingest 3,161+ additional DNA tumors (5,678 total), run DNA discovery, and seed 100+ hypotheses."""
+    configure_local_env()
+    ing = ingest_dna_cohorts()
+    ana = analyze_dna_cohorts()
+    hyps = generate_hypothesis_queue()
+    seeded = seed_hypotheses_remote(hyps) if seed_remote else {"skipped": True}
+    print_json(json.dumps({"ingest": ing, "analysis": ana, "hypotheses_generated": len(hyps), "seeded": seeded}))
 
 
 if __name__ == "__main__":

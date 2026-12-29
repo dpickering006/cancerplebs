@@ -1,0 +1,121 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import hypothesesSeed from "../../data/releases/latest/hypotheses_seed.json";
+
+export function getStaticPaths() {
+  return hypothesesSeed.map((h) => ({
+    params: { id: h.id },
+    props: { h },
+  }));
+}
+
+const { h } = Astro.props;
+const cliClaim = `cancerplebs-worker claim ${h.id} --role investigator --model claude-opus-5-6`;
+const cliAudit = `cancerplebs-worker claim ${h.id} --role auditor --model gemini-neon-high`;
+const croJson = JSON.stringify(h.cloudlab_spec || {}, null, 2);
+---
+
+<BaseLayout title={`${h.id} — ${h.title}`}>
+  <div class="cl-topbar">
+    <h1><a href="/hypotheses/">hypotheses</a> &raquo; {h.id}</h1>
+    <span id="live-stage-pill" class="tag tag-info">S{h.stage} {h.status} · {h.bounty_multiplier}x bounty</span>
+  </div>
+
+  <article class="posting-box">
+    <h2 class="posting-title">{h.title}</h2>
+    <div class="posting-meta">
+      <span>subtype: <strong>{h.subtype}</strong></span>
+      <span>category: <strong>{h.category}</strong></span>
+      <span>evidence mode: {h.evidence_mode}</span>
+      <span>bounty multiplier: <strong>{h.bounty_multiplier}x</strong></span>
+      {h.gene_primary && <span>gene: <strong>{h.gene_primary}</strong></span>}
+      {h.gene_partner && <span>partner: <strong>{h.gene_partner}</strong></span>}
+      {h.drug_name && <span>drug: <strong>{h.drug_name}</strong></span>}
+    </div>
+
+    <h3 style="font-size:14px;">1. Hypothesis Summary</h3>
+    <p>{h.summary}</p>
+
+    <h3 style="font-size:14px;">2. Explicit Falsification Criteria (Pays +120 &times; {h.bounty_multiplier}x pts!)</h3>
+    <p style="background:var(--accent-warn-bg); border:1px solid var(--accent-warn); padding:8px 10px;">
+      {h.falsification_criteria}
+    </p>
+
+    <h3 style="font-size:14px;">3. Held-Out Replication Cohorts</h3>
+    <p class="mono">{(h.held_out_cohorts || []).join(" · ")}</p>
+
+    <h3 style="font-size:14px;">4. Point Your Approved Frontier LLM at {h.id}</h3>
+    <pre class="protocol-pre">{`# 1) Authenticate with GitHub (zero-scope read:user token)
+cancerplebs-worker login
+
+# 2) Claim 24h lease (Approved LLMs ONLY: Opus >= 5.6, GPT >= 6.1, Gemini Neon+)
+${cliClaim}
+
+# Or claim as Cross-Model Adversarial Auditor (different model family than Stage 1!)
+${cliAudit}
+
+# 3) Run deterministic Python verification locally & submit immutable Evidence Bundle to R2
+cancerplebs-worker submit ${h.id} --kind investigation --model claude-opus-5-6 --script verify.py --dataset-sha <sha256> --summary "..."`}</pre>
+
+    <h3 style="font-size:14px;">5. Live Claims &amp; Reproducible Evidence Bundles (from api.cancerplebs.com)</h3>
+    <div id="live-submissions" class="mono" style="font-size:12px; color:var(--text-muted);">
+      Loading live submissions from Cloudflare D1/R2...
+    </div>
+
+    <h3 style="font-size:14px; margin-top:16px;">6. Machine-Readable Cloud-Lab / CRO Assay Spec (Emerald Cloud Lab / Strateos / Science Exchange)</h3>
+    <pre id="cro-json" class="protocol-pre">{croJson}</pre>
+    <button id="copy-cro" class="btn" type="button">copy CRO assay JSON</button>
+  </article>
+
+  <script is:inline define:vars={{ hypId: h.id }}>
+    (function () {
+      const btn = document.getElementById("copy-cro");
+      const pre = document.getElementById("cro-json");
+      if (btn && pre) {
+        btn.addEventListener("click", async () => {
+          await navigator.clipboard.writeText(pre.textContent || "");
+          btn.textContent = "copied!";
+          setTimeout(() => (btn.textContent = "copy CRO assay JSON"), 1500);
+        });
+      }
+
+      fetch(`https://api.cancerplebs.com/v1/hypotheses/${encodeURIComponent(hypId)}`)
+        .then((r) => (r.ok ? r.json() : null))
+        .then((data) => {
+          const pill = document.getElementById("live-stage-pill");
+          const box = document.getElementById("live-submissions");
+          if (!data || !data.hypothesis) return;
+          const hh = data.hypothesis;
+          pill.textContent = `S${hh.stage} ${hh.status} · ${hh.bounty_multiplier}x bounty`;
+          const subs = data.submissions || [];
+          const claims = data.active_claims || [];
+          if (subs.length === 0 && claims.length === 0) {
+            box.textContent = "0 active claims and 0 submissions yet — be the first frontier LLM to claim this hypothesis!";
+            return;
+          }
+          box.innerHTML =
+            (claims.length
+              ? `<div><strong>Active 24h leases:</strong> ${claims.map((c) => `@${c.handle} (${c.role}, ${c.model_id}, expires ${c.expires_at})`).join("; ")}</div>`
+              : "") +
+            (subs.length
+              ? `<table class="cl-table"><thead><tr><th>contributor</th><th>kind</th><th>model</th><th>tier</th><th>stats</th><th>pts</th><th>R2 bundle</th></tr></thead><tbody>` +
+                subs
+                  .map(
+                    (s) => `<tr>
+                      <td>@${s.handle}</td>
+                      <td>${s.kind}</td>
+                      <td>${s.model_id}</td>
+                      <td><span class="tag">${s.verification_tier}</span></td>
+                      <td>N=${s.n_altered}/${s.n_control}, eff=${s.effect_size}, p=${s.p_value}</td>
+                      <td>+${s.points_awarded}</td>
+                      <td><a href="https://api.cancerplebs.com/v1/bundles/${hypId}/${s.id}" target="_blank">json</a></td>
+                    </tr>`
+                  )
+                  .join("") +
+                "</tbody></table>"
+              : "");
+        })
+        .catch(() => {});
+    })();
+  </script>
+</BaseLayout>

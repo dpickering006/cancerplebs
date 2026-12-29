@@ -56,6 +56,28 @@ cbioportal:
       os_months_attr: "OS_MONTHS"
       os_status_attr: "OS_STATUS"
 
+dna_cohorts:
+  base_url: "https://www.cbioportal.org/api"
+  studies:
+    prostate_msk_2024:
+      label: "Prostate Cancer MSK Clinical Cohort (Clin Cancer Res 2024, N=2,260)"
+      mutation_profile: "prostate_msk_2024_mutations"
+      cna_profile: "prostate_msk_2024_cna"
+      sv_profile: "prostate_msk_2024_structural_variants"
+      sequencing_type: "targeted_panel_plus_sv"
+    prad_cpcg_2017:
+      label: "CPC-GENE Whole-Genome Prostate Cohort (Nature 2017, N=477 WGS)"
+      mutation_profile: "prad_cpcg_2017_mutations"
+      cna_profile: null
+      sv_profile: null
+      sequencing_type: "wgs"
+    prad_mcspc_mskcc_2020:
+      label: "Metastatic Castration-Sensitive Prostate Cancer (MSK 2020, N=424)"
+      mutation_profile: "prad_mcspc_mskcc_2020_mutations"
+      cna_profile: "prad_mcspc_mskcc_2020_cna"
+      sv_profile: "prad_mcspc_mskcc_2020_structural_variants"
+      sequencing_type: "targeted_panel_plus_sv"
+
 hpa:
   cancer_ihc: "https://www.proteinatlas.org/download/tsv/cancer_data.tsv.zip"
   normal_ihc: "https://www.proteinatlas.org/download/tsv/normal_ihc_data.tsv.zip"

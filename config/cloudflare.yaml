@@ -1,14 +1,23 @@
-# Cloudflare Pages & DNS via Google Secret Manager (credentials never stored on disk)
+# Cloudflare Pages, Workers, D1, R2, KV & DNS via Google Secret Manager (zero secrets on disk)
 
 gcp_project: "sovereign-478723"
 account_id_secret: "cloudflare-account-id"
 api_token_secrets:
   - "DUMBPRIME_CLOUDFLARE_API_TOKEN"
   - "cloudflare-api-token"
+edge_api_token_secrets:
+  - "apipunt-cloudflare-api-token"
+  - "DPR-cloudflare-api-token"
+  - "DUMBPRIME_CLOUDFLARE_API_TOKEN"
 
 domain: "cancerplebs.com"
 www_domain: "www.cancerplebs.com"
+api_domain: "api.cancerplebs.com"
 pages_project: "cancerplebs"
+worker_name: "cancerplebs-api"
+d1_database_name: "cancerplebs-db"
+r2_bucket_name: "cancerplebs-artifacts"
+kv_namespace_title: "cancerplebs-cache"
 production_branch: "main"
 dist_dir: "site/dist"
 schedule:

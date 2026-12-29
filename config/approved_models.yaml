@@ -1,0 +1,89 @@
+# Approved Model Registries for cancerplebs.com v2.0
+# Strict separation between Frontier Reasoning LLMs and Stage 3 Dry-Lab Bio-Models
+
+frontier_llms:
+  policy: "Only frontier-tier models (Anthropic Opus >= 5.6, OpenAI GPT >= 6.1, Google Gemini Neon and above) are approved for hypothesis reasoning, code generation, orthogonal replication, and cross-model adversarial auditing."
+  families:
+    anthropic:
+      display_name: "Anthropic Opus >= 5.6"
+      min_version: [5, 6]
+      exact_allowlist:
+        - "claude-opus-5-6"
+        - "claude-opus-5.6"
+        - "opus-5.6"
+        - "claude-opus-5-7"
+        - "claude-opus-6"
+      regex_patterns:
+        - "^(claude-)?opus-(5[.-](6|7|8|9|[1-9][0-9]+)|([6-9]|[1-9][0-9]+)([.-][0-9]+)*)(-[a-z0-9-]+)?$"
+      gateway_base_url: "https://api.anthropic.com/v1/messages"
+    openai:
+      display_name: "OpenAI GPT >= 6.1"
+      min_version: [6, 1]
+      exact_allowlist:
+        - "gpt-6.1"
+        - "gpt-6-1"
+        - "gpt-6.2"
+        - "gpt-6.5"
+        - "gpt-7"
+      regex_patterns:
+        - "^gpt-(6[.-](1|2|3|4|5|6|7|8|9|[1-9][0-9]+)|([7-9]|[1-9][0-9]+)([.-][0-9]+)*)(-[a-z0-9-]+)?$"
+      gateway_base_url: "https://api.openai.com/v1/chat/completions"
+    google:
+      display_name: "Google Gemini Neon+"
+      min_tier: "neon"
+      exact_allowlist:
+        - "gemini-neon"
+        - "gemini-neon-high"
+        - "gemini-neon-xhigh"
+        - "gemini-neon-pro"
+        - "gemini-neon-2"
+        - "gemini-argon"
+      regex_patterns:
+        - "^gemini-(neon|argon|krypton|xenon)(-[a-z0-9.-]+)?$"
+      gateway_base_url: "https://generativelanguage.googleapis.com/v1beta/models"
+
+dry_lab_bio_models:
+  policy: "Approved scientific bio-simulation models strictly for Stage 3 dry-lab structural docking, ADMET, and virtual-cell perturbation bundles (cannot be used for Stage 1/2 LLM reasoning)."
+  allowlist:
+    - id: "boltz-1"
+      category: "structural_complex"
+      description: "Open biomolecular structure & protein-ligand complex prediction"
+    - id: "boltz-2"
+      category: "structural_complex"
+      description: "Protein-ligand complex & binding affinity prediction"
+    - id: "chai-1"
+      category: "structural_complex"
+      description: "Multi-modal molecular structure prediction"
+    - id: "alphafold3"
+      category: "structural_complex"
+      description: "AlphaFold 3 protein-ligand-DNA complex modeling"
+    - id: "autodock-vina"
+      category: "molecular_docking"
+      description: "Deterministic small-molecule docking & binding energy scoring"
+    - id: "gnina"
+      category: "molecular_docking"
+      description: "CNN-scored molecular docking"
+    - id: "geneformer"
+      category: "virtual_cell"
+      description: "Single-cell transformer in-silico knockout perturbation model"
+    - id: "lincs-l1000-cmap"
+      category: "perturbation_signature"
+      description: "Transcriptomic drug signature reversal scoring"
+
+scoring_rules:
+  points:
+    stage1_verified_frontier: 150
+    stage1_self_attested: 100
+    stage2_adversarial_falsification: 120
+    stage2_confirmation_audit: 60
+    stage3_dry_lab_run: 40
+    stage5_wet_lab_readout: 500
+  subtype_multipliers:
+    rb1-tp53-nepc: 2.5
+    spop-mutant: 2.0
+    hrd-dna-repair: 1.5
+    pten-deficient: 1.25
+    ar-lineage: 1.0
+    pan-prostate-dna: 1.5
+  lease_ttl_hours: 24
+  min_github_account_age_days: 7

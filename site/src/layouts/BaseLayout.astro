@@ -3,6 +3,7 @@ import "../styles/craigslist.css";
 import summary from "../data/releases/latest/summary.json";
 import targetDossiers from "../data/releases/latest/target_dossiers.json";
 import drugDossiers from "../data/releases/latest/drug_dossiers.json";
+import hypothesesSeed from "../data/releases/latest/hypotheses_seed.json";
 
 interface Props {
   title: string;
@@ -12,7 +13,7 @@ interface Props {
 
 const {
   title,
-  description = "cancerplebs.com — deterministic open-science target discovery and drug repurposing directory for lethal male prostate cancer (mCRPC & NEPC).",
+  description = "cancerplebs.com — 50,000-contributor open-science frontier-LLM, 5,678-tumor DNA, and wet-lab/CRO cancer research directory.",
   showRightRail = false,
 } = Astro.props;
 
@@ -22,6 +23,12 @@ const searchIndex = [
     kind: "subtype",
     tag: s.badge,
     url: `/subtypes/${s.slug}/`,
+  })),
+  ...hypothesesSeed.map((h) => ({
+    label: `${h.id} ${h.title}`,
+    kind: "hypothesis",
+    tag: `${h.bounty_multiplier}x`,
+    url: `/hypotheses/${h.id}/`,
   })),
   ...targetDossiers.map((t) => ({
     label: `${t.gene} (${t.subtype})`,
@@ -55,10 +62,10 @@ const searchIndex = [
   <body>
     <div class="notice-strip">
       <span>
-        <strong>PRECLINICAL RESEARCH ONLY:</strong> deterministic computational hypotheses for wet-lab validation in prostate cancer (mCRPC &amp; NEPC) — <em>not medical advice or clinical decision support</em>.
+        <strong>PRECLINICAL RESEARCH ONLY:</strong> open-science computational &amp; DNA hypotheses for wet-lab validation in lethal prostate cancer — <em>not medical advice</em>.
       </span>
       <span class="mono">
-        release: {summary.release_version} | daily publish: {summary.next_daily_publish_aest}
+        release: {summary.release_version} | api: api.cancerplebs.com | daily: {summary.next_daily_publish_aest}
       </span>
     </div>
 
@@ -66,17 +73,28 @@ const searchIndex = [
       <!-- Classic Craigslist Left Rail -->
       <aside class="cl-rail">
         <div class="cl-logo"><a href="/">cancerplebs</a></div>
-        <div class="cl-sublogo">prostate cancer (mCRPC / NEPC)</div>
+        <div class="cl-sublogo">prostate cancer · 50k crowd network</div>
 
         <div class="cl-search-wrap">
           <input
             id="cp-search"
             class="cl-search-input"
             type="search"
-            placeholder="search gene, drug, subtype (/)"
+            placeholder="search gene, drug, HYP# (/)"
             autocomplete="off"
           />
           <div id="cp-search-results" class="cl-search-results"></div>
+        </div>
+
+        <div class="cl-rail-section">
+          <div class="cl-rail-title">join the battle (v2.0)</div>
+          <ul class="cl-rail-list">
+            <li><a href="/hypotheses/"><strong>hypothesis bounties ({hypothesesSeed.length})</strong></a></li>
+            <li><a href="/connect/"><strong>plug in your LLM (MCP/CLI)</strong></a></li>
+            <li><a href="/leaderboard/"><strong>battle leaderboard</strong></a></li>
+            <li><a href="/wetlab/">wet-lab &amp; cloud-lab portal</a></li>
+            <li><a href="/dna/">DNA methods (5,678 tumors)</a></li>
+          </ul>
         </div>
 
         <div class="cl-rail-section">
@@ -103,10 +121,10 @@ const searchIndex = [
         </div>
 
         <div class="cl-rail-section">
-          <div class="cl-rail-title">directory &amp; tools</div>
+          <div class="cl-rail-title">atlas &amp; logs</div>
           <ul class="cl-rail-list">
             <li><a href="/">directory home</a></li>
-            <li><a href="/daily/"><strong>daily 24h lab log</strong></a></li>
+            <li><a href="/daily/">daily 24h lab log</a></li>
             <li><a href="/benchmarks/">qc benchmarks</a></li>
             <li><a href="/methodology/">methodology &amp; math</a></li>
             <li><a href="/downloads/">bulk downloads (csv/parquet)</a></li>
@@ -139,14 +157,23 @@ const searchIndex = [
       <!-- Optional Classic Craigslist Right Rail -->
       {showRightRail && (
         <aside class="cl-rail cl-rail-right">
-          <div class="cl-rail-title">cancer types</div>
-          <ul class="cl-rail-list">
-            <li><strong>prostate (mCRPC/NEPC)</strong></li>
-            <li style="color:var(--text-muted);">pancreatic [planned]</li>
-            <li style="color:var(--text-muted);">glioblastoma [planned]</li>
-            <li style="color:var(--text-muted);">ovarian [planned]</li>
-            <li style="color:var(--text-muted);">colorectal [planned]</li>
+          <div class="cl-rail-title">approved frontier LLMs</div>
+          <ul class="cl-rail-list" style="font-size:12px;">
+            <li><span class="tag tag-pass">OK</span> Opus &ge; 5.6</li>
+            <li><span class="tag tag-pass">OK</span> GPT &ge; 6.1</li>
+            <li><span class="tag tag-pass">OK</span> Gemini Neon+</li>
+            <li style="margin-top:4px;"><a href="/connect/">model policy &amp; MCP &raquo;</a></li>
           </ul>
+
+          <div class="cl-rail-section">
+            <div class="cl-rail-title">cancer types</div>
+            <ul class="cl-rail-list">
+              <li><strong>prostate (mCRPC/NEPC)</strong></li>
+              <li style="color:var(--text-muted);">pancreatic [planned]</li>
+              <li style="color:var(--text-muted);">glioblastoma [planned]</li>
+              <li style="color:var(--text-muted);">ovarian [planned]</li>
+            </ul>
+          </div>
 
           <div class="cl-rail-section">
             <div class="cl-rail-title">evidence tags</div>
@@ -163,30 +190,24 @@ const searchIndex = [
             <div class="cl-rail-title">open licenses</div>
             <ul class="cl-rail-list" style="font-size:12px;">
               <li>code: <code>MIT</code></li>
-              <li>data &amp; dossiers: <code>CC-BY-4.0</code></li>
-              <li>100% no-login public datasets</li>
+              <li>data: <code>CC-BY-4.0</code></li>
+              <li><a href="https://github.com/dpickering006/cancerplebs" target="_blank" rel="noopener noreferrer">github repo</a></li>
+              <li><a href="https://api.cancerplebs.com/openapi.json" target="_blank" rel="noopener noreferrer">openapi spec</a></li>
             </ul>
-          </div>
-
-          <div class="cl-rail-section">
-            <div class="cl-rail-title">daily schedule</div>
-            <div class="mono" style="font-size:11px; color:var(--text-muted);">
-              05:45 AEST (UTC+10)<br />
-              19:45 UTC every 24h<br />
-              ClinicalTrials + Europe PMC
-            </div>
           </div>
         </aside>
       )}
     </div>
 
     <footer class="cl-footer">
-      <span>&copy; 2026 cancerplebs.com (OpenProstateAtlas) — MIT code / CC-BY-4.0 data</span>
+      <span>&copy; 2026 cancerplebs.com (OpenProstateAtlas v2.0) — MIT code / CC-BY-4.0 data</span>
       <span>
-        <a href="/daily/">daily log</a> ·
-        <a href="/benchmarks/">benchmarks</a> ·
-        <a href="/methodology/">methodology</a> ·
-        <a href="/downloads/">downloads</a>
+        <a href="/hypotheses/">hypotheses</a> ·
+        <a href="/leaderboard/">leaderboard</a> ·
+        <a href="/connect/">plug in LLM</a> ·
+        <a href="/wetlab/">wet-lab</a> ·
+        <a href="/dna/">DNA atlas</a> ·
+        <a href="/daily/">daily log</a>
       </span>
     </footer>
 
@@ -232,7 +253,7 @@ const searchIndex = [
                 item.label.toLowerCase().includes(q) ||
                 item.kind.toLowerCase().includes(q) ||
                 item.tag.toLowerCase().includes(q)
-            ).slice(0, 12);
+            ).slice(0, 14);
 
             if (hits.length === 0) {
               box.innerHTML = '<div class="cl-search-item" style="color:var(--text-muted)">no matches</div>';
@@ -240,7 +261,7 @@ const searchIndex = [
               box.innerHTML = hits
                 .map(
                   (h) =>
-                    `<a class="cl-search-item" href="${h.url}">[${h.kind}] ${h.label} <span class="tag">${h.tag}</span></a>`
+                    `<a class="cl-search-item" href="${h.url}">[${h.kind}] ${h.label.slice(0, 56)} <span class="tag">${h.tag}</span></a>`
                 )
                 .join("");
             }

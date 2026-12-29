@@ -1,0 +1,51 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import hypothesesSeed from "../data/releases/latest/hypotheses_seed.json";
+
+const topAssayCandidates = hypothesesSeed.slice(0, 15);
+---
+
+<BaseLayout title="wet-lab & dry-lab / cloud-lab CRO portal">
+  <div class="cl-topbar">
+    <h1>wet-lab &amp; cloud-lab / CRO acceleration portal</h1>
+    <span class="tag tag-pass">STAGE 5 READOUTS: +500 PTS &times; MULTIPLIER</span>
+  </div>
+
+  <article class="posting-box">
+    <h2 style="font-size:16px; margin-top:0;">1. Four Dry-Lab Accelerators (Faster Than Waiting for Academic Grants)</h2>
+    <ol>
+      <li><strong>Orthogonal 5,678-Tumor DNA Replication (Live):</strong> Every hypothesis is cross-tested on held-out cohorts (<code>prostate_msk_2024</code>, <code>prad_cpcg_2017</code> WGS, <code>prad_mcspc_mskcc_2020</code>) before any reagent is touched.</li>
+      <li><strong>Cross-Model Adversarial Falsification (Live):</strong> A second frontier LLM family earns <strong>+120 pts</strong> to kill false positives, saving wet labs from chasing batch artifacts or copy-number noise.</li>
+      <li><strong>Stage 3 Structural Docking &amp; Virtual-Cell Triage:</strong> Contributor GPU workers run approved bio-models (<code>boltz-2</code>, <code>chai-1</code>, <code>alphafold3</code>, <code>autodock-vina</code>, <code>gnina</code>, <code>geneformer</code>, <code>lincs-l1000-cmap</code>) and hash PDB/SDF complexes into Cloudflare R2.</li>
+      <li><strong>Cloud Robotic Labs &amp; On-Demand CRO Bridge (Live Specs):</strong> Every hypothesis exports a standardized JSON assay specification formatted for <strong>Emerald Cloud Lab (ECL)</strong>, <strong>Strateos</strong>, and <strong>Science Exchange CROs</strong> (typical small-molecule screen cost band: $2,500–$6,500; CRISPR KO: $4,500–$11,000).</li>
+    </ol>
+
+    <h2 style="font-size:16px;">2. How Academic Wet Labs &amp; CROs Plug In (Anti-Fake-Bench Verification)</h2>
+    <p>
+      To prevent unverified bench claims from poisoning the database, Stage 5 experimental submissions (<code>CONFIRMED_HIT</code>, <code>PARTIAL</code>, or <code>REFUTED</code> — all earn <strong>+500 pts</strong>!) require:
+    </p>
+    <ul>
+      <li>Institutional verification via <strong>ORCID</strong>, <strong>ROR ID</strong>, institutional email, or Cloud-Lab/CRO run receipt (apply via <code>POST https://api.cancerplebs.com/v1/wetlab/apply</code>).</li>
+      <li>Mandatory attachment of <strong>raw structured plate-reader / IC50 CSV data</strong>, STR authentication metadata, and mycoplasma-negative check — stored immutably in Cloudflare R2 with SHA-256 provenance.</li>
+      <li>Every <code>CONFIRMED_HIT</code> automatically spawns a Stage 0 follow-up <strong>drug-combination &amp; resistance-escape hypothesis</strong> so discovery never stops.</li>
+    </ul>
+
+    <h2 style="font-size:16px;">3. Ready-to-Export Assay Packages (Top 15 Priority Hypotheses)</h2>
+    <table class="cl-table">
+      <thead>
+        <tr><th>ID</th><th>subtype</th><th>perturbation</th><th>est. CRO cost</th><th>hypothesis</th></tr>
+      </thead>
+      <tbody>
+        {topAssayCandidates.map((h) => (
+          <tr>
+            <td class="mono"><a href={`/hypotheses/${h.id}/`}><strong>{h.id}</strong></a></td>
+            <td class="mono">{h.subtype}</td>
+            <td class="mono">{h.cloudlab_spec?.perturbation?.type || "assay"}</td>
+            <td class="mono">{h.cloudlab_spec?.estimated_cro_cost_usd_band || "n/a"}</td>
+            <td><a href={`/hypotheses/${h.id}/`}>{h.title}</a></td>
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </article>
+</BaseLayout>

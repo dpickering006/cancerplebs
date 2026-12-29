@@ -1,0 +1,1268 @@
+{
+  "generated_at_utc": "2026-12-29T11:14:12+00:00",
+  "total_human_prostate_tumors": 5678,
+  "cohorts": {
+    "prad_su2c_2019": 444,
+    "nepc_wcm_2016": 114,
+    "prad_tcga_pan_can_atlas_2018": 494,
+    "prad_cdk12_mskcc_2020": 1465,
+    "prostate_msk_2024": 2260,
+    "prad_cpcg_2017": 477,
+    "prad_mcspc_mskcc_2020": 424
+  },
+  "dna_repair_phenotypes": {
+    "hrd_altered_tumors": 1115,
+    "hrd_pct": 19.64,
+    "cdk12_altered_tumors": 362,
+    "cdk12_pct": 6.38,
+    "mmr_msi_tumors": 259,
+    "mmr_pct": 4.56,
+    "tmb_high_panel_tumors": 232
+  },
+  "total_sv_events": 1556,
+  "top_synthetic_lethality_pairs": [
+    {
+      "gene_a": "ERG",
+      "gene_b": "SPOP",
+      "n_a": 774,
+      "n_b": 731,
+      "both": 35,
+      "odds_ratio": 0.2863,
+      "p_mutual_exclusivity": 8.223001547896669e-17,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": true,
+      "fdr_mutual_exclusivity": 1.710384321962507e-13,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "PTEN",
+      "gene_b": "SPOP",
+      "n_a": 1158,
+      "n_b": 731,
+      "both": 72,
+      "odds_ratio": 0.3884,
+      "p_mutual_exclusivity": 3.176180011903155e-16,
+      "p_co_occurrence": 0.9999999999999999,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 3.303227212379281e-13,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "TMPRSS2",
+      "gene_b": "SPOP",
+      "n_a": 872,
+      "n_b": 731,
+      "both": 48,
+      "odds_ratio": 0.3516,
+      "p_mutual_exclusivity": 1.0277096472722396e-14,
+      "p_co_occurrence": 0.9999999999999964,
+      "is_known_lineage_exclusivity": true,
+      "fdr_mutual_exclusivity": 7.125453554420861e-12,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "TP53",
+      "gene_b": "SPOP",
+      "n_a": 1571,
+      "n_b": 731,
+      "both": 121,
+      "odds_ratio": 0.4784,
+      "p_mutual_exclusivity": 3.924325329607152e-14,
+      "p_co_occurrence": 0.9999999999999816,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 2.0406491713957188e-11,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "TP53",
+      "gene_b": "CDK12",
+      "n_a": 1571,
+      "n_b": 362,
+      "both": 57,
+      "odds_ratio": 0.4693,
+      "p_mutual_exclusivity": 2.5325225596666064e-08,
+      "p_co_occurrence": 0.9999999883708514,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0535293848213082e-05,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "CSMD3",
+      "gene_b": "ZFHX3",
+      "n_a": 250,
+      "n_b": 236,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 1.9246356592033203e-05,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.006672070285238176,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "PREX2",
+      "gene_b": "ZFHX3",
+      "n_a": 240,
+      "n_b": 236,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 3.000546201773401e-05,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.008915908713840962,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "GRHL2",
+      "n_a": 236,
+      "n_b": 214,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 9.482504141441889e-05,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.020926100550035753,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "POU5F1B",
+      "n_a": 236,
+      "n_b": 210,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00011313256360745422,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.020926100550035753,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "NDUFB9",
+      "n_a": 236,
+      "n_b": 208,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.0001235658397879065,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.020926100550035753,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "NSMCE2",
+      "n_a": 236,
+      "n_b": 208,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.0001235658397879065,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.020926100550035753,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "DPY19L4",
+      "n_a": 236,
+      "n_b": 206,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00013495684123041246,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.020926100550035753,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "ANXA13",
+      "n_a": 236,
+      "n_b": 205,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00014103853199428073,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.020926100550035753,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "PABPC1",
+      "n_a": 236,
+      "n_b": 204,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.0001473930744819957,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.020926100550035753,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "LRATD2",
+      "n_a": 236,
+      "n_b": 202,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00016097000423104425,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.020926100550035753,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "NCOA2",
+      "n_a": 236,
+      "n_b": 202,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00016097000423104425,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.020926100550035753,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "AZIN1",
+      "n_a": 236,
+      "n_b": 200,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00017579177366188354,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021228085129573818,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "IMPA1",
+      "n_a": 236,
+      "n_b": 199,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00018370458285208114,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021228085129573818,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "DSCC1",
+      "n_a": 236,
+      "n_b": 195,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00021906354045919132,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021632627905086858,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "RSPO2",
+      "n_a": 236,
+      "n_b": 195,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00021906354045919132,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021632627905086858,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "NDRG1",
+      "n_a": 236,
+      "n_b": 194,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.0002289147210133777,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021632627905086858,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "ADCY8",
+      "n_a": 236,
+      "n_b": 193,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00023920694318124892,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021632627905086858,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "RUNX1T1",
+      "n_a": 236,
+      "n_b": 193,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00023920694318124892,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021632627905086858,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "EXT1",
+      "n_a": 236,
+      "n_b": 192,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.0002499598648175869,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021663188284190865,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "EIF3E",
+      "n_a": 236,
+      "n_b": 190,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.0002729308377869089,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021970402286620516,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "EIF3H",
+      "n_a": 236,
+      "n_b": 189,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00028519272198978553,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021970402286620516,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "CA2",
+      "n_a": 236,
+      "n_b": 189,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00028519272198978553,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.021970402286620516,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "GSDMC",
+      "n_a": 236,
+      "n_b": 188,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.00029800305362084585,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.022137369697548547,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "CA13",
+      "n_a": 236,
+      "n_b": 185,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.0003399744122592442,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.024384371637904412,
+      "fdr_co_occurrence": 1.0
+    },
+    {
+      "gene_a": "ZFHX3",
+      "gene_b": "CA1",
+      "n_a": 236,
+      "n_b": 184,
+      "both": 0,
+      "odds_ratio": 0.0,
+      "p_mutual_exclusivity": 0.0003552338191236756,
+      "p_co_occurrence": 1.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 0.024629544792574842,
+      "fdr_co_occurrence": 1.0
+    }
+  ],
+  "top_lethal_co_alterations": [
+    {
+      "gene_a": "TMPRSS2",
+      "gene_b": "ERG",
+      "n_a": 872,
+      "n_b": 774,
+      "both": 569,
+      "odds_ratio": 42.1471,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "GRHL2",
+      "gene_b": "PABPC1",
+      "n_a": 214,
+      "n_b": 204,
+      "both": 196,
+      "odds_ratio": 7426.2222,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "GRHL2",
+      "gene_b": "AZIN1",
+      "n_a": 214,
+      "n_b": 200,
+      "both": 195,
+      "odds_ratio": 11205.3158,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "POU5F1B",
+      "gene_b": "NSMCE2",
+      "n_a": 210,
+      "n_b": 208,
+      "both": 197,
+      "odds_ratio": 7517.6853,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "POU5F1B",
+      "gene_b": "LRATD2",
+      "n_a": 210,
+      "n_b": 202,
+      "both": 201,
+      "odds_ratio": 122096.3333,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "NDUFB9",
+      "gene_b": "NSMCE2",
+      "n_a": 208,
+      "n_b": 208,
+      "both": 203,
+      "odds_ratio": 44375.8,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "NDUFB9",
+      "gene_b": "ANXA13",
+      "n_a": 208,
+      "n_b": 205,
+      "both": 194,
+      "odds_ratio": 6876.9221,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "NDUFB9",
+      "gene_b": "LRATD2",
+      "n_a": 208,
+      "n_b": 202,
+      "both": 195,
+      "odds_ratio": 11706.4286,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "NSMCE2",
+      "gene_b": "LRATD2",
+      "n_a": 208,
+      "n_b": 202,
+      "both": 197,
+      "odds_ratio": 19574.6364,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "RSPO2",
+      "gene_b": "EIF3E",
+      "n_a": 195,
+      "n_b": 190,
+      "both": 186,
+      "odds_ratio": 28308.1667,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "CA13",
+      "gene_b": "CA1",
+      "n_a": 185,
+      "n_b": 184,
+      "both": 183,
+      "odds_ratio": 502518.0,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 0.0,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 0.0
+    },
+    {
+      "gene_a": "CA2",
+      "gene_b": "CA1",
+      "n_a": 189,
+      "n_b": 184,
+      "both": 180,
+      "odds_ratio": 27425.0,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 2e-323,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 3.424e-321
+    },
+    {
+      "gene_a": "CA2",
+      "gene_b": "CA13",
+      "n_a": 189,
+      "n_b": 185,
+      "both": 180,
+      "odds_ratio": 21936.0,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 7.36e-322,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 1.17785e-319
+    },
+    {
+      "gene_a": "POU5F1B",
+      "gene_b": "NDUFB9",
+      "n_a": 210,
+      "n_b": 208,
+      "both": 194,
+      "odds_ratio": 4723.5536,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 1.38e-321,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 2.04795e-319
+    },
+    {
+      "gene_a": "NSMCE2",
+      "gene_b": "ANXA13",
+      "n_a": 208,
+      "n_b": 205,
+      "both": 191,
+      "odds_ratio": 4378.5546,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 2.46417173e-316,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 3.4169847944e-314
+    },
+    {
+      "gene_a": "PABPC1",
+      "gene_b": "AZIN1",
+      "n_a": 204,
+      "n_b": 200,
+      "both": 186,
+      "odds_ratio": 4030.0,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 2.6202329485190607e-308,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 3.406302833074779e-306
+    },
+    {
+      "gene_a": "DSCC1",
+      "gene_b": "EXT1",
+      "n_a": 195,
+      "n_b": 192,
+      "both": 180,
+      "odds_ratio": 5471.0,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 2.1882381651472133e-305,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 2.677373755003649e-303
+    },
+    {
+      "gene_a": "ANXA13",
+      "gene_b": "DSCC1",
+      "n_a": 205,
+      "n_b": 195,
+      "both": 183,
+      "odds_ratio": 3785.4659,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 1.917345589369152e-302,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 2.2155993477154644e-300
+    },
+    {
+      "gene_a": "ANXA13",
+      "gene_b": "LRATD2",
+      "n_a": 205,
+      "n_b": 202,
+      "both": 185,
+      "odds_ratio": 2968.7059,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 1.4144003443691612e-301,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 1.548396166467292e-299
+    },
+    {
+      "gene_a": "IMPA1",
+      "gene_b": "CA13",
+      "n_a": 199,
+      "n_b": 185,
+      "both": 176,
+      "odds_ratio": 4650.8213,
+      "p_mutual_exclusivity": 1.0,
+      "p_co_occurrence": 2.387040930214206e-295,
+      "is_known_lineage_exclusivity": false,
+      "fdr_mutual_exclusivity": 1.0,
+      "fdr_co_occurrence": 2.482522567422774e-293
+    }
+  ],
+  "top_sv_fusions": [
+    {
+      "gene_a": "ERG",
+      "gene_b": "TMPRSS2",
+      "fusion_events": 490,
+      "pct_sv_events": 31.49
+    },
+    {
+      "gene_a": "ERG",
+      "gene_b": "KMT2C",
+      "fusion_events": 9,
+      "pct_sv_events": 0.58
+    },
+    {
+      "gene_a": "ETV4",
+      "gene_b": "TMPRSS2",
+      "fusion_events": 8,
+      "pct_sv_events": 0.51
+    },
+    {
+      "gene_a": "ERG",
+      "gene_b": "PTEN",
+      "fusion_events": 7,
+      "pct_sv_events": 0.45
+    },
+    {
+      "gene_a": "AR",
+      "gene_b": "ERG",
+      "fusion_events": 6,
+      "pct_sv_events": 0.39
+    },
+    {
+      "gene_a": "ERG",
+      "gene_b": "FOXA1",
+      "fusion_events": 6,
+      "pct_sv_events": 0.39
+    },
+    {
+      "gene_a": "ETV1",
+      "gene_b": "TMPRSS2",
+      "fusion_events": 5,
+      "pct_sv_events": 0.32
+    },
+    {
+      "gene_a": "ETV5",
+      "gene_b": "TMPRSS2",
+      "fusion_events": 5,
+      "pct_sv_events": 0.32
+    },
+    {
+      "gene_a": "LINC00114",
+      "gene_b": "TMPRSS2",
+      "fusion_events": 5,
+      "pct_sv_events": 0.32
+    },
+    {
+      "gene_a": "BRAF",
+      "gene_b": "TMPRSS2",
+      "fusion_events": 4,
+      "pct_sv_events": 0.26
+    },
+    {
+      "gene_a": "BRAF",
+      "gene_b": "SND1",
+      "fusion_events": 4,
+      "pct_sv_events": 0.26
+    },
+    {
+      "gene_a": "BRCA2",
+      "gene_b": "TMPRSS2",
+      "fusion_events": 3,
+      "pct_sv_events": 0.19
+    },
+    {
+      "gene_a": "BRCA2",
+      "gene_b": "ERG",
+      "fusion_events": 3,
+      "pct_sv_events": 0.19
+    },
+    {
+      "gene_a": "ERG",
+      "gene_b": "FANCA",
+      "fusion_events": 3,
+      "pct_sv_events": 0.19
+    },
+    {
+      "gene_a": "ERG",
+      "gene_b": "PIK3R1",
+      "fusion_events": 3,
+      "pct_sv_events": 0.19
+    },
+    {
+      "gene_a": "ERG",
+      "gene_b": "TBX3",
+      "fusion_events": 3,
+      "pct_sv_events": 0.19
+    },
+    {
+      "gene_a": "ERG",
+      "gene_b": "FOXP1",
+      "fusion_events": 3,
+      "pct_sv_events": 0.19
+    },
+    {
+      "gene_a": "ERG",
+      "gene_b": "NCOR1",
+      "fusion_events": 3,
+      "pct_sv_events": 0.19
+    },
+    {
+      "gene_a": "TMPRSS2",
+      "gene_b": "TP53",
+      "fusion_events": 3,
+      "pct_sv_events": 0.19
+    },
+    {
+      "gene_a": "TMPRSS2",
+      "gene_b": "ZFHX3",
+      "fusion_events": 3,
+      "pct_sv_events": 0.19
+    }
+  ],
+  "top_sv_gene_breaks": [
+    {
+      "gene": "TMPRSS2",
+      "sv_breaks": 702
+    },
+    {
+      "gene": "ERG",
+      "sv_breaks": 657
+    },
+    {
+      "gene": "PTEN",
+      "sv_breaks": 33
+    },
+    {
+      "gene": "KMT2C",
+      "sv_breaks": 33
+    },
+    {
+      "gene": "BRAF",
+      "sv_breaks": 32
+    },
+    {
+      "gene": "TP53",
+      "sv_breaks": 30
+    },
+    {
+      "gene": "FOXA1",
+      "sv_breaks": 24
+    },
+    {
+      "gene": "KMT2D",
+      "sv_breaks": 23
+    },
+    {
+      "gene": "AR",
+      "sv_breaks": 22
+    },
+    {
+      "gene": "BRCA2",
+      "sv_breaks": 21
+    },
+    {
+      "gene": "PIK3R1",
+      "sv_breaks": 20
+    },
+    {
+      "gene": "CDK12",
+      "sv_breaks": 15
+    },
+    {
+      "gene": "ETV1",
+      "sv_breaks": 14
+    },
+    {
+      "gene": "ZFHX3",
+      "sv_breaks": 13
+    },
+    {
+      "gene": "KDM6A",
+      "sv_breaks": 12
+    },
+    {
+      "gene": "APC",
+      "sv_breaks": 11
+    },
+    {
+      "gene": "ETV6",
+      "sv_breaks": 11
+    },
+    {
+      "gene": "FANCA",
+      "sv_breaks": 10
+    },
+    {
+      "gene": "CDKN1B",
+      "sv_breaks": 10
+    },
+    {
+      "gene": "FAT1",
+      "sv_breaks": 9
+    }
+  ],
+  "top_clonal_hotspots": [
+    {
+      "gene": "SPOP",
+      "protein_change": "F133L",
+      "patient_count": 133,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 2.342,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "SPOP",
+      "protein_change": "F133V",
+      "patient_count": 105,
+      "cohort_count": 7,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 1.849,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "AR",
+      "protein_change": "L702H",
+      "patient_count": 68,
+      "cohort_count": 4,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_su2c_2019,prostate_msk_2024",
+      "prevalence_pct": 1.198,
+      "clinvar_pathogenic_alleles": 413,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "TP53",
+      "protein_change": "R273C",
+      "patient_count": 67,
+      "cohort_count": 7,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 1.18,
+      "clinvar_pathogenic_alleles": 1219,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "TP53",
+      "protein_change": "R175H",
+      "patient_count": 64,
+      "cohort_count": 5,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 1.127,
+      "clinvar_pathogenic_alleles": 1219,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "SPOP",
+      "protein_change": "F102C",
+      "patient_count": 62,
+      "cohort_count": 7,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 1.092,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "TP53",
+      "protein_change": "R248Q",
+      "patient_count": 56,
+      "cohort_count": 7,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.986,
+      "clinvar_pathogenic_alleles": 1219,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "AR",
+      "protein_change": "H875Y",
+      "patient_count": 53,
+      "cohort_count": 5,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_mcspc_mskcc_2020,prad_su2c_2019,prostate_msk_2024",
+      "prevalence_pct": 0.933,
+      "clinvar_pathogenic_alleles": 413,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "MED12",
+      "protein_change": "L1224F",
+      "patient_count": 48,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.845,
+      "clinvar_pathogenic_alleles": 105,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "SPOP",
+      "protein_change": "W131G",
+      "patient_count": 44,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.775,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "SPOP",
+      "protein_change": "F102V",
+      "patient_count": 42,
+      "cohort_count": 5,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.74,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "AKT1",
+      "protein_change": "E17K",
+      "patient_count": 41,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.722,
+      "clinvar_pathogenic_alleles": 4,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "AR",
+      "protein_change": "T878A",
+      "patient_count": 39,
+      "cohort_count": 4,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_mcspc_mskcc_2020,prad_su2c_2019,prostate_msk_2024",
+      "prevalence_pct": 0.687,
+      "clinvar_pathogenic_alleles": 413,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "PIK3CA",
+      "protein_change": "E542K",
+      "patient_count": 36,
+      "cohort_count": 4,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_mcspc_mskcc_2020,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.634,
+      "clinvar_pathogenic_alleles": 121,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "PIK3CA",
+      "protein_change": "E545K",
+      "patient_count": 34,
+      "cohort_count": 5,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prostate_msk_2024",
+      "prevalence_pct": 0.599,
+      "clinvar_pathogenic_alleles": 121,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "SPOP",
+      "protein_change": "Y87N",
+      "patient_count": 32,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.564,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "HRAS",
+      "protein_change": "Q61R",
+      "patient_count": 31,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.546,
+      "clinvar_pathogenic_alleles": 54,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "PIK3CA",
+      "protein_change": "H1047R",
+      "patient_count": 28,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.493,
+      "clinvar_pathogenic_alleles": 121,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "BRAF",
+      "protein_change": "K601E",
+      "patient_count": 27,
+      "cohort_count": 7,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.476,
+      "clinvar_pathogenic_alleles": 140,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "SPOP",
+      "protein_change": "Y87C",
+      "patient_count": 26,
+      "cohort_count": 7,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.458,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "TP53",
+      "protein_change": "R282W",
+      "patient_count": 25,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.44,
+      "clinvar_pathogenic_alleles": 1219,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "TP53",
+      "protein_change": "G245S",
+      "patient_count": 24,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.423,
+      "clinvar_pathogenic_alleles": 1219,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "CTNNB1",
+      "protein_change": "T41A",
+      "patient_count": 23,
+      "cohort_count": 7,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.405,
+      "clinvar_pathogenic_alleles": 282,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "SPOP",
+      "protein_change": "F133I",
+      "patient_count": 21,
+      "cohort_count": 7,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.37,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "SPOP",
+      "protein_change": "W131C",
+      "patient_count": 21,
+      "cohort_count": 3,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_mcspc_mskcc_2020,prostate_msk_2024",
+      "prevalence_pct": 0.37,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "AR",
+      "protein_change": "W742C",
+      "patient_count": 20,
+      "cohort_count": 4,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_su2c_2019,prostate_msk_2024",
+      "prevalence_pct": 0.352,
+      "clinvar_pathogenic_alleles": 413,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "FOXA1",
+      "protein_change": "R219S",
+      "patient_count": 20,
+      "cohort_count": 4,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_su2c_2019,prostate_msk_2024",
+      "prevalence_pct": 0.352,
+      "clinvar_pathogenic_alleles": 0,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "CTNNB1",
+      "protein_change": "S37F",
+      "patient_count": 19,
+      "cohort_count": 4,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_mcspc_mskcc_2020,prad_su2c_2019,prostate_msk_2024",
+      "prevalence_pct": 0.335,
+      "clinvar_pathogenic_alleles": 282,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "FOXA1",
+      "protein_change": "F266L",
+      "patient_count": 19,
+      "cohort_count": 5,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.335,
+      "clinvar_pathogenic_alleles": 0,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "TP53",
+      "protein_change": "R248W",
+      "patient_count": 18,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.317,
+      "clinvar_pathogenic_alleles": 1219,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "TP53",
+      "protein_change": "R273H",
+      "patient_count": 18,
+      "cohort_count": 5,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prostate_msk_2024",
+      "prevalence_pct": 0.317,
+      "clinvar_pathogenic_alleles": 1219,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "FOXA1",
+      "protein_change": "R219C",
+      "patient_count": 18,
+      "cohort_count": 5,
+      "cohorts": "nepc_wcm_2016,prad_cdk12_mskcc_2020,prad_mcspc_mskcc_2020,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.317,
+      "clinvar_pathogenic_alleles": 0,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "BRAF",
+      "protein_change": "G469A",
+      "patient_count": 17,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.299,
+      "clinvar_pathogenic_alleles": 140,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "CTNNB1",
+      "protein_change": "D32Y",
+      "patient_count": 17,
+      "cohort_count": 5,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.299,
+      "clinvar_pathogenic_alleles": 282,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    },
+    {
+      "gene": "SPOP",
+      "protein_change": "F133S",
+      "patient_count": 17,
+      "cohort_count": 6,
+      "cohorts": "prad_cdk12_mskcc_2020,prad_cpcg_2017,prad_mcspc_mskcc_2020,prad_su2c_2019,prad_tcga_pan_can_atlas_2018,prostate_msk_2024",
+      "prevalence_pct": 0.299,
+      "clinvar_pathogenic_alleles": 11,
+      "neoantigen_candidate": true,
+      "base_editing_candidate": true
+    }
+  ]
+}
