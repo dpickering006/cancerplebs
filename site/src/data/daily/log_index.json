@@ -1,5 +1,27 @@
 [
   {
+    "date": "2026-12-30",
+    "published_at_utc": "2026-12-30T00:07:59+00:00",
+    "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
+    "headline": "Daily 24h update: 0 trial diffs, 0 recent prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-30). Tracked 0 ClinicalTrials.gov updates and 0 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "trial_updates_24h": [],
+    "paper_updates_24h": [],
+    "robustness_spotlight": {
+      "status": "pending_v1_data",
+      "note": "Daily 500x bootstrap stability spotlight requires completed v1 multi-omic ingest."
+    },
+    "activity_24h": [
+      "QC Gate status verified: PASS.",
+      "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (0 recent prostate publications).",
+      "Daily 500x bootstrap stability spotlight requires completed v1 multi-omic ingest.",
+      "Git commit (last 24h): 9a62751 fix(ci): use uv run python in daily-refresh workflow fallback",
+      "Git commit (last 24h): ca819de feat(v2): 50k-contributor Cloudflare Edge API (D1/R2/KV), 5,678-tumor DNA engine, 123 seeded hypotheses, MCP server, CLI worker, and leaderboard",
+      "Git commit (last 24h): 0b69bff feat: full v1 prostate cancer multi-omic pipeline, 6/6 QC pass, 180 dossiers, and 05:45 AEST daily publish",
+      "Git commit (last 24h): 4864a1f feat: initial cancerplebs.com modern Craigslist outline and Cloudflare GSM deploy"
+    ]
+  },
+  {
     "date": "2026-12-29",
     "published_at_utc": "2026-12-29T06:34:49+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
