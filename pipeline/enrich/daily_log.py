@@ -8,6 +8,7 @@ import math
 import subprocess
 from typing import Any
 
+import httpx
 import polars as pl
 
 from pipeline.utils.paths import (
@@ -22,6 +23,40 @@ from pipeline.utils.paths import (
 )
 from pipeline.utils.provenance import utc_now_iso
 from pipeline.utils.stats import bootstrap_direction_stability
+
+
+def _fetch_live_network_pulse() -> dict[str, Any]:
+    """Pull live contributor/frontier-LLM investigations & leaderboard stats from api.cancerplebs.com."""
+    try:
+        with httpx.Client(timeout=15.0, headers={"User-Agent": "cancerplebs-daily-log/2.0"}) as client:
+            lb = client.get("https://api.cancerplebs.com/v1/leaderboard").json()
+            hyps = client.get("https://api.cancerplebs.com/v1/hypotheses", params={"limit": 100}).json()
+        investigated = [
+            {
+                "id": h["id"],
+                "title": h["title"],
+                "subtype": h["subtype"],
+                "stage": h["stage"],
+                "status": h["status"],
+                "winning_model_id": h.get("winning_model_id"),
+                "replications_count": h.get("replications_count", 0),
+                "audits_count": h.get("audits_count", 0),
+                "updated_at": h.get("updated_at"),
+            }
+            for h in (hyps.get("hypotheses") or [])
+            if int(h.get("replications_count") or 0) > 0
+            or int(h.get("audits_count") or 0) > 0
+            or int(h.get("stage") or 0) != 0
+        ]
+        investigated.sort(key=lambda x: str(x.get("updated_at") or ""), reverse=True)
+        return {
+            "stats": lb.get("stats") or {},
+            "top_contributors": (lb.get("contributors") or [])[:5],
+            "model_benchmark": lb.get("frontier_model_benchmark") or [],
+            "recent_investigations": investigated[:10],
+        }
+    except Exception:
+        return {"stats": {}, "top_contributors": [], "model_benchmark": [], "recent_investigations": []}
 
 
 def _sanitize_json(obj: Any) -> Any:
@@ -159,20 +194,29 @@ def write_daily_log() -> dict[str, Any]:
 
     commits = _git_commits_last_24h()
     spotlight = _daily_robustness_spotlight(today)
+    network = _fetch_live_network_pulse()
+    n_subs = int((network.get("stats") or {}).get("total_submissions") or 0)
+    n_inv = len(network.get("recent_investigations") or [])
 
     activity: list[str] = [
         f"QC Gate status verified: {qc_status}.",
+        f"Live 50k network pulse: {n_subs} verified Evidence Bundles submitted across {n_inv} active/investigated hypotheses.",
         f"Queried ClinicalTrials.gov v2 ({len(ct_diffs)} 24h trial status diffs) and Europe PMC ({len(epmc_recent)} recent prostate publications).",
         spotlight["note"],
     ]
+    for inv in (network.get("recent_investigations") or [])[:5]:
+        activity.append(
+            f"Frontier-LLM investigation {inv['id']} ({inv['subtype']}, {inv['status']}, model={inv.get('winning_model_id') or 'n/a'}): {inv['title']}"
+        )
     for c in commits:
         activity.append(f"Git commit (last 24h): {c}")
 
     headline = (
-        f"Daily 24h update: {len(ct_diffs)} trial diffs, {len(epmc_recent)} recent prostate papers, QC {qc_status}"
+        f"Daily 24h update: {n_subs} verified bundles, {len(ct_diffs)} trial diffs, {len(epmc_recent)} prostate papers, QC {qc_status}"
     )
     summary = (
         f"Automated 24-hour refresh for cancerplebs.com ({today_str}). "
+        f"Live network: {n_subs} reproducible frontier-LLM Evidence Bundles ({n_inv} hypotheses advanced beyond Stage 0). "
         f"Tracked {len(ct_diffs)} ClinicalTrials.gov updates and {len(epmc_recent)} recent Europe PMC prostate cancer papers/preprints. "
         f"All positive-control QC gates status: {qc_status}."
     )
@@ -185,6 +229,7 @@ def write_daily_log() -> dict[str, Any]:
         "summary": summary,
         "trial_updates_24h": ct_diffs[:20],
         "paper_updates_24h": epmc_recent[:15],
+        "network_pulse": network,
         "robustness_spotlight": spotlight,
         "activity_24h": activity,
     }

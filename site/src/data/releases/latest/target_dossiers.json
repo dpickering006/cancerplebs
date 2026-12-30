@@ -49,7 +49,7 @@
         "phases": [
           "PHASE2"
         ],
-        "last_update": "2026-11-25",
+        "last_update": "2026-12-29",
         "url": "https://clinicaltrials.gov/study/NCT02465060"
       },
       {
@@ -253,7 +253,7 @@
         "url": "https://clinicaltrials.gov/study/NCT06659614"
       }
     ],
-    "papers_total": 1950,
+    "papers_total": 1952,
     "papers": [
       {
         "pmid": "43106789",
@@ -263,6 +263,15 @@
         "year": "2027",
         "first_pub_date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43106789/"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
+        "year": "2026",
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
       },
       {
         "pmid": "",
@@ -290,15 +299,6 @@
         "year": "2026",
         "first_pub_date": "2026-12-02",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43127563/"
-      },
-      {
-        "pmid": "42963536",
-        "doi": "10.1007/s40265-026-02402-1",
-        "title": "PSMA Biology Through the Clinical Lens: Implications for Radioligand Therapy of Prostate Cancer with [&lt;sup&gt;177&lt;/sup&gt;Lu]Lu-PSMA-617.",
-        "journal": "Drugs",
-        "year": "2026",
-        "first_pub_date": "2026-10-31",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42963536/"
       }
     ],
     "wetlab_checklist": [
@@ -391,8 +391,17 @@
         "url": "https://clinicaltrials.gov/study/NCT00003439"
       }
     ],
-    "papers_total": 370,
+    "papers_total": 372,
     "papers": [
+      {
+        "pmid": "43244055",
+        "doi": "10.1002/cam4.72293",
+        "title": "NSUN7 Alters the Expression of Interleukin-Related Genes, Interferon-Induced Genes, and MHC Class I Molecules in a Cancer Cell-Intrinsic Manner.",
+        "journal": "Cancer Med",
+        "year": "2027",
+        "first_pub_date": "2027-01-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244055/"
+      },
       {
         "pmid": "43212288",
         "doi": "10.1038/s41467-026-80072-z",
@@ -428,15 +437,6 @@
         "year": "2026",
         "first_pub_date": "2026-04-10",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41963781/"
-      },
-      {
-        "pmid": "",
-        "doi": "",
-        "title": "Letter of Thanks for UEG Week 2026 Reviewers",
-        "journal": "United European Gastroenterol J",
-        "year": "2026",
-        "first_pub_date": "2026-11-01",
-        "url": "https://europepmc.org/article/PMC/PMC13817277"
       }
     ],
     "wetlab_checklist": [
@@ -490,7 +490,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 5199,
+    "papers_total": 5204,
     "papers": [
       {
         "pmid": "43141733",
@@ -529,13 +529,13 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/43170031/"
       },
       {
-        "pmid": "43222164",
-        "doi": "10.1186/s43556-026-00705-z",
-        "title": "Protein kinase CK2 (casein kinase-2): structure, mechanism of action, biology, diseases and therapeutic targets.",
-        "journal": "Mol Biomed",
+        "pmid": "",
+        "doi": "",
+        "title": "Targeted Protein Degradation in Cancer Therapy: Proteasomal and Lysosomal Strategies, Clinical Advances, and Combination Approaches",
+        "journal": "Pharmaceutics",
         "year": "2026",
-        "first_pub_date": "2026-12-21",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43222164/"
+        "first_pub_date": "2026-12-01",
+        "url": "https://europepmc.org/article/PMC/PMC13909246"
       }
     ],
     "wetlab_checklist": [
@@ -636,7 +636,7 @@
         "url": "https://clinicaltrials.gov/study/NCT02208583"
       }
     ],
-    "papers_total": 6329,
+    "papers_total": 6333,
     "papers": [
       {
         "pmid": "43135357",
@@ -657,6 +657,15 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42871460/"
       },
       {
+        "pmid": "43249820",
+        "doi": "10.1093/pnasnexus/pgag435",
+        "title": "Multi-omics investigation reveals molecular determinants of cancer cell evolution on soft extracellular matrix. ",
+        "journal": "PNAS Nexus",
+        "year": "2027",
+        "first_pub_date": "2026-12-14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249820/"
+      },
+      {
         "pmid": "42869701",
         "doi": "10.1016/j.urolonc.2026.09.008",
         "title": "Translational research models for variant subtype bladder cancers: A comprehensive review of the current landscape.",
@@ -673,15 +682,6 @@
         "year": "2027",
         "first_pub_date": "2026-08-13",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42595906/"
-      },
-      {
-        "pmid": "43210203",
-        "doi": "10.1167/iovs.67.14.32",
-        "title": "Decoding Retinoblastoma Through Multi-Omics Integration: From Molecular Pathways to Targeted Therapeutics.",
-        "journal": "Invest Ophthalmol Vis Sci",
-        "year": "2026",
-        "first_pub_date": "2026-12-01",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43210203/"
       }
     ],
     "wetlab_checklist": [
@@ -832,27 +832,38 @@
       "clinvar_pathogenic_alleles": 0
     },
     "trials_total": 1782,
-    "trials_active": 6,
+    "trials_active": 8,
     "trials": [
       {
-        "nct_id": "NCT06029998",
-        "title": "Bortezomib in Patients With Metastatic Castration-Resistant Prostate Cancer With PTEN Deletion",
-        "status": "WITHDRAWN",
-        "phases": [
-          "PHASE2"
-        ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT06029998"
-      },
-      {
-        "nct_id": "NCT07745361",
-        "title": "Study of Oral MRT-2359 With Apalutamide in Prostate Cancer",
+        "nct_id": "NCT03972657",
+        "title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castra",
         "status": "RECRUITING",
         "phases": [
+          "PHASE1",
           "PHASE2"
         ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT03972657"
+      },
+      {
+        "nct_id": "NCT04821622",
+        "title": "Study of Talazoparib With Enzalutamide in Men With DDR Gene Mutated mCSPC",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT04821622"
+      },
+      {
+        "nct_id": "NCT06136624",
+        "title": "Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003)",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
         "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT07745361"
+        "url": "https://clinicaltrials.gov/study/NCT06136624"
       },
       {
         "nct_id": "NCT08010158",
@@ -863,16 +874,6 @@
         ],
         "last_update": "2026-12-28",
         "url": "https://clinicaltrials.gov/study/NCT08010158"
-      },
-      {
-        "nct_id": "NCT05849298",
-        "title": "A Phase II Study of AAA617 Alone and AAA617 in Combination With ARPI in Patients With PSMA PET Scan Positive CRPC",
-        "status": "TERMINATED",
-        "phases": [
-          "PHASE2"
-        ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT05849298"
       },
       {
         "nct_id": "NCT04706663",
@@ -893,7 +894,7 @@
         "url": "https://clinicaltrials.gov/study/NCT06925737"
       }
     ],
-    "papers_total": 4127,
+    "papers_total": 4128,
     "papers": [
       {
         "pmid": "43105712",
@@ -992,7 +993,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 1384,
+    "papers_total": 1386,
     "papers": [
       {
         "pmid": "42809658",
@@ -1013,6 +1014,15 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/43072292/"
       },
       {
+        "pmid": "",
+        "doi": "",
+        "title": "Glutamatergic and GABAergic Targets as Candidate Mediators of the Antidepressant Effects of Creatine: A Hypothesis-Generating Network Pharmacology and Bioinformatics Study",
+        "journal": "Int J Mol Sci",
+        "year": "2026",
+        "first_pub_date": "2026-12-01",
+        "url": "https://europepmc.org/article/PMC/PMC13906234"
+      },
+      {
         "pmid": "43202839",
         "doi": "10.1002/cam4.72587",
         "title": "A Review of Rapidly Expanding Molecular and Biological Knowledge of Meningioma.",
@@ -1029,15 +1039,6 @@
         "year": "2026",
         "first_pub_date": "2026-11-06",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42992556/"
-      },
-      {
-        "pmid": "42247481",
-        "doi": "10.1080/15384047.2026.2683942",
-        "title": "The tumor microenvironment in triple negative breast cancer and a strategy to improve responses to immunotherapy using cryoablation and immunostimulants.",
-        "journal": "Cancer Biol Ther",
-        "year": "2026",
-        "first_pub_date": "2026-06-05",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42247481/"
       }
     ],
     "wetlab_checklist": [
@@ -1251,8 +1252,17 @@
         "url": "https://clinicaltrials.gov/study/NCT02952534"
       }
     ],
-    "papers_total": 875,
+    "papers_total": 876,
     "papers": [
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
+        "year": "2026",
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
+      },
       {
         "pmid": "42816529",
         "doi": "10.1038/s41416-026-03601-z",
@@ -1288,15 +1298,6 @@
         "year": "2026",
         "first_pub_date": "2026-11-17",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43091953/"
-      },
-      {
-        "pmid": "43089433",
-        "doi": "10.3390/genes17111437",
-        "title": "Putative Deep Deletions at the WW Domain Containing Oxidoreductase (WWOX) Common Fragile Site (CFS) in Gastric Cancer Delineate a Subset of Cancers with Microsatellite Instability and Additional CFS.",
-        "journal": "Genes (Basel)",
-        "year": "2026",
-        "first_pub_date": "2026-11-16",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43089433/"
       }
     ],
     "wetlab_checklist": [
@@ -1590,7 +1591,7 @@
         "url": "https://clinicaltrials.gov/study/NCT04601441"
       }
     ],
-    "papers_total": 4420,
+    "papers_total": 4421,
     "papers": [
       {
         "pmid": "42871768",
@@ -1718,7 +1719,7 @@
         "url": "https://clinicaltrials.gov/study/NCT03677414"
       }
     ],
-    "papers_total": 4215,
+    "papers_total": 4220,
     "papers": [
       {
         "pmid": "43103183",
@@ -1728,6 +1729,24 @@
         "year": "2027",
         "first_pub_date": "2026-11-16",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43103183/"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Structure-Based Screening Identifies Mulberrofuran G with Antitumor Activity in Prostate Cancer",
+        "journal": "Pharmaceuticals (Basel)",
+        "year": "2026",
+        "first_pub_date": "2026-12-01",
+        "url": "https://europepmc.org/article/PMC/PMC13909469"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
+        "year": "2026",
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
       },
       {
         "pmid": "43204699",
@@ -1746,24 +1765,6 @@
         "year": "2026",
         "first_pub_date": "2026-12-15",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43191623/"
-      },
-      {
-        "pmid": "43174427",
-        "doi": "10.3390/diagnostics16234032",
-        "title": "Targeting the Neuregulin-ErbB Axis in Solid Tumors: Histological Tropism, and Diagnostic Strategies for &lt;i&gt;NRG1&lt;/i&gt; Fusion Detection in Precision Oncology.",
-        "journal": "Diagnostics (Basel)",
-        "year": "2026",
-        "first_pub_date": "2026-12-01",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43174427/"
-      },
-      {
-        "pmid": "43166222",
-        "doi": "10.1016/j.prp.2026.156780",
-        "title": "Integrative genomic and epigenomic analysis of the prostate-breast cancer axis: Convergent networks of endocrine signaling, genomic instability, and epigenetic reprogramming.",
-        "journal": "Pathol Res Pract",
-        "year": "2026",
-        "first_pub_date": "2026-12-05",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43166222/"
       }
     ],
     "wetlab_checklist": [
@@ -1917,7 +1918,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 1372,
+    "papers_total": 1373,
     "papers": [
       {
         "pmid": "43169076",
@@ -1956,13 +1957,13 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42590834/"
       },
       {
-        "pmid": "43176195",
-        "doi": "10.3390/ijms272310757",
-        "title": "PAC1 Receptor Deficiency Reduces Itching in MC903-Induced Atopic Dermatitis: A Comprehensive Gene Expression Analysis Approach.",
-        "journal": "Int J Mol Sci",
+        "pmid": "",
+        "doi": "",
+        "title": "Conjugates of Chemically Modified siRNAs for Therapeutic Applications",
+        "journal": "Pharmaceutics",
         "year": "2026",
-        "first_pub_date": "2026-11-26",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43176195/"
+        "first_pub_date": "2026-11-27",
+        "url": "https://europepmc.org/article/PMC/PMC13909222"
       }
     ],
     "wetlab_checklist": [
@@ -2078,7 +2079,7 @@
         "url": "https://clinicaltrials.gov/study/NCT01695473"
       }
     ],
-    "papers_total": 9270,
+    "papers_total": 9277,
     "papers": [
       {
         "pmid": "42470264",
@@ -2088,6 +2089,24 @@
         "year": "2027",
         "first_pub_date": "2026-07-18",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42470264/"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Transcriptomic Profiling and Identification of New and Important Gene Expression Changes in Pancreatic Islets of Langerhans from Type 1 Diabetes Patients",
+        "journal": "Int J Mol Sci",
+        "year": "2026",
+        "first_pub_date": "2026-12-01",
+        "url": "https://europepmc.org/article/PMC/PMC13904936"
+      },
+      {
+        "pmid": "43238788",
+        "doi": "10.3390/jfb17120634",
+        "title": "Magnesium-Based Alloys for Osteosarcoma Therapy and Post-Resection Bone Reconstruction.",
+        "journal": "J Funct Biomater",
+        "year": "2026",
+        "first_pub_date": "2026-12-04",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43238788/"
       },
       {
         "pmid": "43210203",
@@ -2106,24 +2125,6 @@
         "year": "2026",
         "first_pub_date": "2026-12-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43202933/"
-      },
-      {
-        "pmid": "43202839",
-        "doi": "10.1002/cam4.72587",
-        "title": "A Review of Rapidly Expanding Molecular and Biological Knowledge of Meningioma.",
-        "journal": "Cancer Med",
-        "year": "2026",
-        "first_pub_date": "2026-12-01",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43202839/"
-      },
-      {
-        "pmid": "43202033",
-        "doi": "10.1002/fsn3.72701",
-        "title": "Gastrodin Attenuates Colon Cancer Progression by Modulating PI3K/Akt Signaling Mediated by IGF-I and FGF-II: Network Pharmacology-Guided Experimental Validation.",
-        "journal": "Food Sci Nutr",
-        "year": "2026",
-        "first_pub_date": "2026-12-16",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43202033/"
       }
     ],
     "wetlab_checklist": [
@@ -2184,7 +2185,7 @@
         "phases": [
           "PHASE2"
         ],
-        "last_update": "2026-11-25",
+        "last_update": "2026-12-29",
         "url": "https://clinicaltrials.gov/study/NCT02465060"
       },
       {
@@ -2240,7 +2241,7 @@
         "url": "https://clinicaltrials.gov/study/NCT02913131"
       }
     ],
-    "papers_total": 38260,
+    "papers_total": 38288,
     "papers": [
       {
         "pmid": "43219583",
@@ -2279,13 +2280,13 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42775996/"
       },
       {
-        "pmid": "43169771",
-        "doi": "10.1016/j.jbo.2026.100819",
-        "title": "Hypoxia pathway proteins in bone and blood: From erythropoiesis to osteoimmunology and the metastatic bone marrow niche.",
-        "journal": "J Bone Oncol",
+        "pmid": "43249394",
+        "doi": "10.1016/j.ncrna.2026.11.003",
+        "title": "Circular RNAs at the crossroads of cancer programmed cell death: Mechanistic networks and therapeutic opportunities. ",
+        "journal": "Noncoding RNA Res",
         "year": "2027",
-        "first_pub_date": "2026-11-28",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43169771/"
+        "first_pub_date": "2026-12-17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249394/"
       }
     ],
     "wetlab_checklist": [
@@ -2590,7 +2591,7 @@
         "url": "https://clinicaltrials.gov/study/NCT01118741"
       }
     ],
-    "papers_total": 5398,
+    "papers_total": 5405,
     "papers": [
       {
         "pmid": "43141733",
@@ -2611,6 +2612,24 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/43041594/"
       },
       {
+        "pmid": "43249394",
+        "doi": "10.1016/j.ncrna.2026.11.003",
+        "title": "Circular RNAs at the crossroads of cancer programmed cell death: Mechanistic networks and therapeutic opportunities. ",
+        "journal": "Noncoding RNA Res",
+        "year": "2027",
+        "first_pub_date": "2026-12-17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249394/"
+      },
+      {
+        "pmid": "43249820",
+        "doi": "10.1093/pnasnexus/pgag435",
+        "title": "Multi-omics investigation reveals molecular determinants of cancer cell evolution on soft extracellular matrix. ",
+        "journal": "PNAS Nexus",
+        "year": "2027",
+        "first_pub_date": "2026-12-14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249820/"
+      },
+      {
         "pmid": "43217055",
         "doi": "10.1016/j.cpt.2026.08.002",
         "title": "MicroRNA (miRNA) dysregulation in virus-associated cancers: From molecular mechanisms to therapeutic breakthroughs.",
@@ -2618,24 +2637,6 @@
         "year": "2027",
         "first_pub_date": "2026-08-14",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43217055/"
-      },
-      {
-        "pmid": "43170031",
-        "doi": "10.1080/19768354.2026.2773244",
-        "title": "Transcriptional repression of autophagy and lysosome biogenesis: mechanisms and biological implications.",
-        "journal": "Anim Cells Syst (Seoul)",
-        "year": "2027",
-        "first_pub_date": "2026-12-08",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43170031/"
-      },
-      {
-        "pmid": "43135983",
-        "doi": "10.3892/mmr.2026.14090",
-        "title": "Calpain\u20112: A potential therapeutic target across neurological, oncological, cardiovascular and ophthalmic diseases (Review).",
-        "journal": "Mol Med Rep",
-        "year": "2027",
-        "first_pub_date": "2026-12-04",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43135983/"
       }
     ],
     "wetlab_checklist": [
@@ -3129,7 +3130,7 @@
         "url": "https://clinicaltrials.gov/study/NCT02208583"
       }
     ],
-    "papers_total": 2344,
+    "papers_total": 2345,
     "papers": [
       {
         "pmid": "42899482",
@@ -3150,6 +3151,15 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42871460/"
       },
       {
+        "pmid": "43249820",
+        "doi": "10.1093/pnasnexus/pgag435",
+        "title": "Multi-omics investigation reveals molecular determinants of cancer cell evolution on soft extracellular matrix. ",
+        "journal": "PNAS Nexus",
+        "year": "2027",
+        "first_pub_date": "2026-12-14",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249820/"
+      },
+      {
         "pmid": "42751065",
         "doi": "10.1016/j.gendis.2026.102060",
         "title": "Necroptosis-related diseases are regulated by the unfolded protein response during endoplasmic reticulum stress.",
@@ -3166,15 +3176,6 @@
         "year": "2026",
         "first_pub_date": "2026-12-23",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43233930/"
-      },
-      {
-        "pmid": "43224146",
-        "doi": "10.1186/s43556-026-00709-9",
-        "title": "Proteogenomic analyses uncover the role of RBM22-PNKD axis in hepatocellular carcinoma stemness and mitochondrial respiration.",
-        "journal": "Mol Biomed",
-        "year": "2026",
-        "first_pub_date": "2026-12-22",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43224146/"
       }
     ],
     "wetlab_checklist": [
@@ -3250,8 +3251,17 @@
         "url": "https://clinicaltrials.gov/study/NCT02219711"
       }
     ],
-    "papers_total": 5109,
+    "papers_total": 5114,
     "papers": [
+      {
+        "pmid": "43244055",
+        "doi": "10.1002/cam4.72293",
+        "title": "NSUN7 Alters the Expression of Interleukin-Related Genes, Interferon-Induced Genes, and MHC Class I Molecules in a Cancer Cell-Intrinsic Manner.",
+        "journal": "Cancer Med",
+        "year": "2027",
+        "first_pub_date": "2027-01-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244055/"
+      },
       {
         "pmid": "43201822",
         "doi": "10.1210/jcemcr/luag398",
@@ -3280,22 +3290,13 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42696936/"
       },
       {
-        "pmid": "43229471",
-        "doi": "10.1177/15578100261516202",
-        "title": "Genome-Wide DNA Methylation Profiling Identifies Epigenetic Features Associated with Aggressive Prostate Cancer in a Ghanaian Cohort.",
-        "journal": "OMICS",
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
         "year": "2026",
-        "first_pub_date": "2026-12-22",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43229471/"
-      },
-      {
-        "pmid": "43228735",
-        "doi": "10.1038/s41413-026-00594-6",
-        "title": "Stem cell-mediated articular cartilage regeneration with BMP-2 and cabozantinib in a large animal model.",
-        "journal": "Bone Res",
-        "year": "2026",
-        "first_pub_date": "2026-12-23",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43228735/"
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
       }
     ],
     "wetlab_checklist": [
@@ -3866,16 +3867,6 @@
         "url": "https://clinicaltrials.gov/study/NCT03181867"
       },
       {
-        "nct_id": "NCT07569926",
-        "title": "Impact of Fluciclovine (18F) PET (Positron Emission Tomography) on the Management of Prostate Cancer Following Negative or Equivocal PSMA (Prostate-Specific Mem",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE4"
-        ],
-        "last_update": "2026-12-16",
-        "url": "https://clinicaltrials.gov/study/NCT07569926"
-      },
-      {
         "nct_id": "NCT07875881",
         "title": "A Phase 3 Study of Deutenzalutamide in Patients With High-Risk BCR Prostate Cancer",
         "status": "NOT_YET_RECRUITING",
@@ -3884,6 +3875,16 @@
         ],
         "last_update": "2026-12-16",
         "url": "https://clinicaltrials.gov/study/NCT07875881"
+      },
+      {
+        "nct_id": "NCT07569926",
+        "title": "Impact of Fluciclovine (18F) PET (Positron Emission Tomography) on the Management of Prostate Cancer Following Negative or Equivocal PSMA (Prostate-Specific Mem",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE4"
+        ],
+        "last_update": "2026-12-16",
+        "url": "https://clinicaltrials.gov/study/NCT07569926"
       },
       {
         "nct_id": "NCT05957822",
@@ -3904,7 +3905,7 @@
         "url": "https://clinicaltrials.gov/study/NCT07806591"
       }
     ],
-    "papers_total": 13743,
+    "papers_total": 13752,
     "papers": [
       {
         "pmid": "43041607",
@@ -4103,6 +4104,16 @@
     "trials_active": 7,
     "trials": [
       {
+        "nct_id": "NCT07006727",
+        "title": "Phase I Study of [225Ac]Ac-ETN029 in Patients With Advanced DLL3-expressing Solid Tumors",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE1"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT07006727"
+      },
+      {
         "nct_id": "NCT07488923",
         "title": "A First-in-human (FIH), Phase 1 Study of ML261, an Autologous Potency Enhanced Anti-DLL3 CAR T Cell Therapy, in Participants With R/R SCLC or Select NECs (SPECT",
         "status": "RECRUITING",
@@ -4131,16 +4142,6 @@
         ],
         "last_update": "2026-11-04",
         "url": "https://clinicaltrials.gov/study/NCT06941480"
-      },
-      {
-        "nct_id": "NCT07006727",
-        "title": "Phase I Study of [225Ac]Ac-ETN029 in Patients With Advanced DLL3-expressing Solid Tumors",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE1"
-        ],
-        "last_update": "2026-09-22",
-        "url": "https://clinicaltrials.gov/study/NCT07006727"
       },
       {
         "nct_id": "NCT07111507",
@@ -4285,7 +4286,7 @@
         "url": "https://clinicaltrials.gov/study/NCT03709550"
       }
     ],
-    "papers_total": 9501,
+    "papers_total": 9506,
     "papers": [
       {
         "pmid": "43219583",
@@ -4423,8 +4424,17 @@
         "url": "https://clinicaltrials.gov/study/NCT00003439"
       }
     ],
-    "papers_total": 370,
+    "papers_total": 372,
     "papers": [
+      {
+        "pmid": "43244055",
+        "doi": "10.1002/cam4.72293",
+        "title": "NSUN7 Alters the Expression of Interleukin-Related Genes, Interferon-Induced Genes, and MHC Class I Molecules in a Cancer Cell-Intrinsic Manner.",
+        "journal": "Cancer Med",
+        "year": "2027",
+        "first_pub_date": "2027-01-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244055/"
+      },
       {
         "pmid": "43212288",
         "doi": "10.1038/s41467-026-80072-z",
@@ -4460,15 +4470,6 @@
         "year": "2026",
         "first_pub_date": "2026-04-10",
         "url": "https://pubmed.ncbi.nlm.nih.gov/41963781/"
-      },
-      {
-        "pmid": "",
-        "doi": "",
-        "title": "Letter of Thanks for UEG Week 2026 Reviewers",
-        "journal": "United European Gastroenterol J",
-        "year": "2026",
-        "first_pub_date": "2026-11-01",
-        "url": "https://europepmc.org/article/PMC/PMC13817277"
       }
     ],
     "wetlab_checklist": [
@@ -4621,7 +4622,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 510,
+    "papers_total": 511,
     "papers": [
       {
         "pmid": "42988883",
@@ -4631,6 +4632,15 @@
         "year": "2026",
         "first_pub_date": "2026-11-05",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42988883/"
+      },
+      {
+        "pmid": "42951962",
+        "doi": "10.1038/s41586-026-11197-w",
+        "title": "SWI/SNF complexes shape 3D chromatin architecture through CTCF and cohesin.",
+        "journal": "Nature",
+        "year": "2026",
+        "first_pub_date": "2026-10-28",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42951962/"
       },
       {
         "pmid": "43089433",
@@ -4658,15 +4668,6 @@
         "year": "2026",
         "first_pub_date": "2026-09-22",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42771913/"
-      },
-      {
-        "pmid": "42942146",
-        "doi": "10.3390/ijms27209381",
-        "title": "Beyond Homologous Recombination: Functional Modules of Olaparib Resistance Revealed by CRISPR Screens.",
-        "journal": "Int J Mol Sci",
-        "year": "2026",
-        "first_pub_date": "2026-10-21",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42942146/"
       }
     ],
     "wetlab_checklist": [
@@ -4771,7 +4772,7 @@
         "url": "https://clinicaltrials.gov/study/NCT06659614"
       }
     ],
-    "papers_total": 1950,
+    "papers_total": 1952,
     "papers": [
       {
         "pmid": "43106789",
@@ -4781,6 +4782,15 @@
         "year": "2027",
         "first_pub_date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43106789/"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
+        "year": "2026",
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
       },
       {
         "pmid": "",
@@ -4808,15 +4818,6 @@
         "year": "2026",
         "first_pub_date": "2026-12-02",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43127563/"
-      },
-      {
-        "pmid": "42963536",
-        "doi": "10.1007/s40265-026-02402-1",
-        "title": "PSMA Biology Through the Clinical Lens: Implications for Radioligand Therapy of Prostate Cancer with [&lt;sup&gt;177&lt;/sup&gt;Lu]Lu-PSMA-617.",
-        "journal": "Drugs",
-        "year": "2026",
-        "first_pub_date": "2026-10-31",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42963536/"
       }
     ],
     "wetlab_checklist": [
@@ -4991,7 +4992,7 @@
         "url": "https://clinicaltrials.gov/study/NCT04601441"
       }
     ],
-    "papers_total": 9744,
+    "papers_total": 9746,
     "papers": [
       {
         "pmid": "43219583",
@@ -5001,6 +5002,15 @@
         "year": "2027",
         "first_pub_date": "2025-12-22",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43219583/"
+      },
+      {
+        "pmid": "43249394",
+        "doi": "10.1016/j.ncrna.2026.11.003",
+        "title": "Circular RNAs at the crossroads of cancer programmed cell death: Mechanistic networks and therapeutic opportunities. ",
+        "journal": "Noncoding RNA Res",
+        "year": "2027",
+        "first_pub_date": "2026-12-17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43249394/"
       },
       {
         "pmid": "42871460",
@@ -5028,15 +5038,6 @@
         "year": "2027",
         "first_pub_date": "2026-11-11",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43014070/"
-      },
-      {
-        "pmid": "42751151",
-        "doi": "10.1016/j.gendis.2026.102264",
-        "title": "VCP at the crossroads of UPS and autophagy in cancer.",
-        "journal": "Genes Dis",
-        "year": "2027",
-        "first_pub_date": "2026-05-28",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42751151/"
       }
     ],
     "wetlab_checklist": [
@@ -5406,7 +5407,7 @@
         "url": "https://clinicaltrials.gov/study/NCT04601441"
       }
     ],
-    "papers_total": 1309,
+    "papers_total": 1310,
     "papers": [
       {
         "pmid": "43050942",
@@ -5416,6 +5417,15 @@
         "year": "2027",
         "first_pub_date": "2026-11-18",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43050942/"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
+        "year": "2026",
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
       },
       {
         "pmid": "",
@@ -5443,15 +5453,6 @@
         "year": "2026",
         "first_pub_date": "2026-12-10",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43165685/"
-      },
-      {
-        "pmid": "43138529",
-        "doi": "10.1200/po-26-00698",
-        "title": "Copy Number Alteration Fingerprint Predicts the Biochemical Recurrence in Prostate Cancer.",
-        "journal": "JCO Precis Oncol",
-        "year": "2026",
-        "first_pub_date": "2026-12-04",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43138529/"
       }
     ],
     "wetlab_checklist": [
@@ -5516,7 +5517,7 @@
         "url": "https://clinicaltrials.gov/study/NCT01992042"
       }
     ],
-    "papers_total": 333,
+    "papers_total": 334,
     "papers": [
       {
         "pmid": "42874220",
@@ -5615,7 +5616,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 434,
+    "papers_total": 436,
     "papers": [
       {
         "pmid": "42871768",
@@ -5638,6 +5639,15 @@
       {
         "pmid": "",
         "doi": "",
+        "title": "Glutamatergic and GABAergic Targets as Candidate Mediators of the Antidepressant Effects of Creatine: A Hypothesis-Generating Network Pharmacology and Bioinformatics Study",
+        "journal": "Int J Mol Sci",
+        "year": "2026",
+        "first_pub_date": "2026-12-01",
+        "url": "https://europepmc.org/article/PMC/PMC13906234"
+      },
+      {
+        "pmid": "",
+        "doi": "",
         "title": "Targeting Metabolism for Cancer Therapy: Mechanisms and Clinical Studies",
         "journal": "MedComm (2020)",
         "year": "2026",
@@ -5652,15 +5662,6 @@
         "year": "2026",
         "first_pub_date": "2026-11-13",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43023236/"
-      },
-      {
-        "pmid": "42668024",
-        "doi": "10.1016/j.pharmthera.2026.109109",
-        "title": "Targeting metabolic reprogramming in cancer: Past, present, and future.",
-        "journal": "Pharmacol Ther",
-        "year": "2026",
-        "first_pub_date": "2026-08-29",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42668024/"
       }
     ],
     "wetlab_checklist": [
@@ -5715,6 +5716,27 @@
     "trials_active": 8,
     "trials": [
       {
+        "nct_id": "NCT03972657",
+        "title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castra",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT03972657"
+      },
+      {
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
+      },
+      {
         "nct_id": "NCT01946204",
         "title": "A Study of Apalutamide (ARN-509) in Men With Non-Metastatic Castration-Resistant Prostate Cancer",
         "status": "ACTIVE_NOT_RECRUITING",
@@ -5736,27 +5758,6 @@
         "url": "https://clinicaltrials.gov/study/NCT05914116"
       },
       {
-        "nct_id": "NCT03972657",
-        "title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castra",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE1",
-          "PHASE2"
-        ],
-        "last_update": "2026-12-18",
-        "url": "https://clinicaltrials.gov/study/NCT03972657"
-      },
-      {
-        "nct_id": "NCT07028853",
-        "title": "This Study Will Explore Whether a Combination of the Investigational Drug Mevrometostat (PF-06821497) and Enzalutamide Will Work Better Than Taking Enzalutamide",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE3"
-        ],
-        "last_update": "2026-12-08",
-        "url": "https://clinicaltrials.gov/study/NCT07028853"
-      },
-      {
         "nct_id": "NCT05803941",
         "title": "Long-Term Safety of Lutetium (177Lu) Vipivotide Tetraxetan in Participants With Prostate Cancer",
         "status": "RECRUITING",
@@ -5767,14 +5768,14 @@
         "url": "https://clinicaltrials.gov/study/NCT05803941"
       },
       {
-        "nct_id": "NCT07047118",
-        "title": "A Study of JSB462 (Luxdegalutamide) Plus Lutetium (177Lu) Vipivotide Tetraxetan in Patients With Metastatic Castration Resistant Prostate Cancer (mCRPC)",
-        "status": "ACTIVE_NOT_RECRUITING",
+        "nct_id": "NCT07028853",
+        "title": "This Study Will Explore Whether a Combination of the Investigational Drug Mevrometostat (PF-06821497) and Enzalutamide Will Work Better Than Taking Enzalutamide",
+        "status": "RECRUITING",
         "phases": [
-          "PHASE2"
+          "PHASE3"
         ],
-        "last_update": "2026-12-07",
-        "url": "https://clinicaltrials.gov/study/NCT07047118"
+        "last_update": "2026-12-08",
+        "url": "https://clinicaltrials.gov/study/NCT07028853"
       }
     ],
     "papers_total": 2395,
@@ -6138,7 +6139,7 @@
         "url": "https://clinicaltrials.gov/study/NCT06458712"
       }
     ],
-    "papers_total": 6271,
+    "papers_total": 6274,
     "papers": [
       {
         "pmid": "43041594",
@@ -6498,7 +6499,7 @@
         "url": "https://clinicaltrials.gov/study/NCT06659614"
       }
     ],
-    "papers_total": 1950,
+    "papers_total": 1952,
     "papers": [
       {
         "pmid": "43106789",
@@ -6508,6 +6509,15 @@
         "year": "2027",
         "first_pub_date": "2027-01-01",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43106789/"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
+        "year": "2026",
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
       },
       {
         "pmid": "",
@@ -6535,15 +6545,6 @@
         "year": "2026",
         "first_pub_date": "2026-12-02",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43127563/"
-      },
-      {
-        "pmid": "42963536",
-        "doi": "10.1007/s40265-026-02402-1",
-        "title": "PSMA Biology Through the Clinical Lens: Implications for Radioligand Therapy of Prostate Cancer with [&lt;sup&gt;177&lt;/sup&gt;Lu]Lu-PSMA-617.",
-        "journal": "Drugs",
-        "year": "2026",
-        "first_pub_date": "2026-10-31",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42963536/"
       }
     ],
     "wetlab_checklist": [
@@ -6598,34 +6599,14 @@
     "trials_active": 8,
     "trials": [
       {
-        "nct_id": "NCT07745361",
-        "title": "Study of Oral MRT-2359 With Apalutamide in Prostate Cancer",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE2"
-        ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT07745361"
-      },
-      {
-        "nct_id": "NCT03866382",
-        "title": "Testing the Effectiveness of Two Immunotherapy Drugs (Nivolumab and Ipilimumab) With One Anti-cancer Targeted Drug (Cabozantinib) for Rare Genitourinary Tumors",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE2"
-        ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT03866382"
-      },
-      {
-        "nct_id": "NCT03143322",
-        "title": "Standard Treatment +/- SBRT in Solid Tumors Patients With Between 1 and 5 Bone-only Metastases",
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
         "status": "ACTIVE_NOT_RECRUITING",
         "phases": [
-          "NA"
+          "PHASE2"
         ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT03143322"
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
       },
       {
         "nct_id": "NCT06136624",
@@ -6638,6 +6619,36 @@
         "url": "https://clinicaltrials.gov/study/NCT06136624"
       },
       {
+        "nct_id": "NCT03143322",
+        "title": "Standard Treatment +/- SBRT in Solid Tumors Patients With Between 1 and 5 Bone-only Metastases",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "NA"
+        ],
+        "last_update": "2026-12-28",
+        "url": "https://clinicaltrials.gov/study/NCT03143322"
+      },
+      {
+        "nct_id": "NCT03866382",
+        "title": "Testing the Effectiveness of Two Immunotherapy Drugs (Nivolumab and Ipilimumab) With One Anti-cancer Targeted Drug (Cabozantinib) for Rare Genitourinary Tumors",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-28",
+        "url": "https://clinicaltrials.gov/study/NCT03866382"
+      },
+      {
+        "nct_id": "NCT07745361",
+        "title": "Study of Oral MRT-2359 With Apalutamide in Prostate Cancer",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-28",
+        "url": "https://clinicaltrials.gov/study/NCT07745361"
+      },
+      {
         "nct_id": "NCT06136650",
         "title": "A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Post One NHA",
         "status": "RECRUITING",
@@ -6646,19 +6657,9 @@
         ],
         "last_update": "2026-12-28",
         "url": "https://clinicaltrials.gov/study/NCT06136650"
-      },
-      {
-        "nct_id": "NCT04423211",
-        "title": "Treating Prostate Cancer That Has Come Back After Surgery With Apalutamide and Targeted Radiation Based on PET Imaging, INDICATE Trial",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE3"
-        ],
-        "last_update": "2026-12-22",
-        "url": "https://clinicaltrials.gov/study/NCT04423211"
       }
     ],
-    "papers_total": 44345,
+    "papers_total": 44376,
     "papers": [
       {
         "pmid": "43105712",
@@ -6679,6 +6680,15 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42960302/"
       },
       {
+        "pmid": "43248940",
+        "doi": "10.1016/j.jbo.2026.100823",
+        "title": "Matrix metalloproteinases in prostate cancer radiation resistance and bone metastases formation. ",
+        "journal": "J Bone Oncol",
+        "year": "2027",
+        "first_pub_date": "2026-12-12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43248940/"
+      },
+      {
         "pmid": "43035144",
         "doi": "10.1016/j.mce.2026.112951",
         "title": "FTO/ZNF334 suppresses prostate cancer enzalutamide resistance through androgen receptor ubiquitination.",
@@ -6695,15 +6705,6 @@
         "year": "2027",
         "first_pub_date": "2026-11-05",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43032513/"
-      },
-      {
-        "pmid": "42871460",
-        "doi": "10.1016/j.gendis.2026.102189",
-        "title": "Not only as a Cullin3 ligase adaptor, SPOP may also act as a molecular bridge.",
-        "journal": "Genes Dis",
-        "year": "2027",
-        "first_pub_date": "2026-04-14",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42871460/"
       }
     ],
     "wetlab_checklist": [
@@ -6786,7 +6787,7 @@
         "url": "https://clinicaltrials.gov/study/NCT03677414"
       }
     ],
-    "papers_total": 4215,
+    "papers_total": 4220,
     "papers": [
       {
         "pmid": "43103183",
@@ -6796,6 +6797,24 @@
         "year": "2027",
         "first_pub_date": "2026-11-16",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43103183/"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Structure-Based Screening Identifies Mulberrofuran G with Antitumor Activity in Prostate Cancer",
+        "journal": "Pharmaceuticals (Basel)",
+        "year": "2026",
+        "first_pub_date": "2026-12-01",
+        "url": "https://europepmc.org/article/PMC/PMC13909469"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
+        "year": "2026",
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
       },
       {
         "pmid": "43204699",
@@ -6814,24 +6833,6 @@
         "year": "2026",
         "first_pub_date": "2026-12-15",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43191623/"
-      },
-      {
-        "pmid": "43174427",
-        "doi": "10.3390/diagnostics16234032",
-        "title": "Targeting the Neuregulin-ErbB Axis in Solid Tumors: Histological Tropism, and Diagnostic Strategies for &lt;i&gt;NRG1&lt;/i&gt; Fusion Detection in Precision Oncology.",
-        "journal": "Diagnostics (Basel)",
-        "year": "2026",
-        "first_pub_date": "2026-12-01",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43174427/"
-      },
-      {
-        "pmid": "43166222",
-        "doi": "10.1016/j.prp.2026.156780",
-        "title": "Integrative genomic and epigenomic analysis of the prostate-breast cancer axis: Convergent networks of endocrine signaling, genomic instability, and epigenetic reprogramming.",
-        "journal": "Pathol Res Pract",
-        "year": "2026",
-        "first_pub_date": "2026-12-05",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43166222/"
       }
     ],
     "wetlab_checklist": [
@@ -6883,27 +6884,38 @@
       "clinvar_pathogenic_alleles": 0
     },
     "trials_total": 1782,
-    "trials_active": 6,
+    "trials_active": 8,
     "trials": [
       {
-        "nct_id": "NCT06029998",
-        "title": "Bortezomib in Patients With Metastatic Castration-Resistant Prostate Cancer With PTEN Deletion",
-        "status": "WITHDRAWN",
-        "phases": [
-          "PHASE2"
-        ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT06029998"
-      },
-      {
-        "nct_id": "NCT07745361",
-        "title": "Study of Oral MRT-2359 With Apalutamide in Prostate Cancer",
+        "nct_id": "NCT03972657",
+        "title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castra",
         "status": "RECRUITING",
         "phases": [
+          "PHASE1",
           "PHASE2"
         ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT03972657"
+      },
+      {
+        "nct_id": "NCT04821622",
+        "title": "Study of Talazoparib With Enzalutamide in Men With DDR Gene Mutated mCSPC",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT04821622"
+      },
+      {
+        "nct_id": "NCT06136624",
+        "title": "Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003)",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
         "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT07745361"
+        "url": "https://clinicaltrials.gov/study/NCT06136624"
       },
       {
         "nct_id": "NCT08010158",
@@ -6914,16 +6926,6 @@
         ],
         "last_update": "2026-12-28",
         "url": "https://clinicaltrials.gov/study/NCT08010158"
-      },
-      {
-        "nct_id": "NCT05849298",
-        "title": "A Phase II Study of AAA617 Alone and AAA617 in Combination With ARPI in Patients With PSMA PET Scan Positive CRPC",
-        "status": "TERMINATED",
-        "phases": [
-          "PHASE2"
-        ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT05849298"
       },
       {
         "nct_id": "NCT04706663",
@@ -6944,7 +6946,7 @@
         "url": "https://clinicaltrials.gov/study/NCT06925737"
       }
     ],
-    "papers_total": 4127,
+    "papers_total": 4128,
     "papers": [
       {
         "pmid": "43105712",
@@ -7055,8 +7057,17 @@
         "url": "https://clinicaltrials.gov/study/NCT04097002"
       }
     ],
-    "papers_total": 572,
+    "papers_total": 573,
     "papers": [
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
+        "year": "2026",
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
+      },
       {
         "pmid": "43166679",
         "doi": "10.1016/j.labinv.2026.106188",
@@ -7092,15 +7103,6 @@
         "year": "2026",
         "first_pub_date": "2026-11-06",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43032235/"
-      },
-      {
-        "pmid": "43216931",
-        "doi": "10.1186/s12964-026-03276-2",
-        "title": "A machine learning-derived E2F-G2M signature for prognostic stratification and therapeutic targeting in aggressive prostate cancer.",
-        "journal": "Cell Commun Signal",
-        "year": "2026",
-        "first_pub_date": "2026-10-09",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43216931/"
       }
     ],
     "wetlab_checklist": [
@@ -7165,16 +7167,6 @@
         "url": "https://clinicaltrials.gov/study/NCT07319871"
       },
       {
-        "nct_id": "NCT04898634",
-        "title": "A Study of JNJ-78278343, a T-Cell-Redirecting Agent Targeting Human Kallikrein 2 (KLK2), for Advanced Prostate Cancer",
-        "status": "ACTIVE_NOT_RECRUITING",
-        "phases": [
-          "PHASE1"
-        ],
-        "last_update": "2026-12-18",
-        "url": "https://clinicaltrials.gov/study/NCT04898634"
-      },
-      {
         "nct_id": "NCT04644770",
         "title": "A Study of JNJ-69086420, an Actinium-225-Labeled Antibody Targeting Human Kallikrein-2 (hK2) for Advanced Prostate Cancer",
         "status": "ACTIVE_NOT_RECRUITING",
@@ -7213,6 +7205,16 @@
         ],
         "last_update": "2026-12-18",
         "url": "https://clinicaltrials.gov/study/NCT07082920"
+      },
+      {
+        "nct_id": "NCT04898634",
+        "title": "A Study of JNJ-78278343, a T-Cell-Redirecting Agent Targeting Human Kallikrein 2 (KLK2), for Advanced Prostate Cancer",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE1"
+        ],
+        "last_update": "2026-12-18",
+        "url": "https://clinicaltrials.gov/study/NCT04898634"
       }
     ],
     "papers_total": 1504,
@@ -7663,7 +7665,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 512,
+    "papers_total": 513,
     "papers": [
       {
         "pmid": "40167526",
@@ -7861,7 +7863,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 1448,
+    "papers_total": 1451,
     "papers": [
       {
         "pmid": "43168773",
@@ -8059,7 +8061,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 434,
+    "papers_total": 436,
     "papers": [
       {
         "pmid": "42871768",
@@ -8082,6 +8084,15 @@
       {
         "pmid": "",
         "doi": "",
+        "title": "Glutamatergic and GABAergic Targets as Candidate Mediators of the Antidepressant Effects of Creatine: A Hypothesis-Generating Network Pharmacology and Bioinformatics Study",
+        "journal": "Int J Mol Sci",
+        "year": "2026",
+        "first_pub_date": "2026-12-01",
+        "url": "https://europepmc.org/article/PMC/PMC13906234"
+      },
+      {
+        "pmid": "",
+        "doi": "",
         "title": "Targeting Metabolism for Cancer Therapy: Mechanisms and Clinical Studies",
         "journal": "MedComm (2020)",
         "year": "2026",
@@ -8096,15 +8107,6 @@
         "year": "2026",
         "first_pub_date": "2026-11-13",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43023236/"
-      },
-      {
-        "pmid": "42668024",
-        "doi": "10.1016/j.pharmthera.2026.109109",
-        "title": "Targeting metabolic reprogramming in cancer: Past, present, and future.",
-        "journal": "Pharmacol Ther",
-        "year": "2026",
-        "first_pub_date": "2026-08-29",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42668024/"
       }
     ],
     "wetlab_checklist": [
@@ -8357,6 +8359,27 @@
     "trials_active": 8,
     "trials": [
       {
+        "nct_id": "NCT03972657",
+        "title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castra",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT03972657"
+      },
+      {
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
+      },
+      {
         "nct_id": "NCT01946204",
         "title": "A Study of Apalutamide (ARN-509) in Men With Non-Metastatic Castration-Resistant Prostate Cancer",
         "status": "ACTIVE_NOT_RECRUITING",
@@ -8378,27 +8401,6 @@
         "url": "https://clinicaltrials.gov/study/NCT05914116"
       },
       {
-        "nct_id": "NCT03972657",
-        "title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castra",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE1",
-          "PHASE2"
-        ],
-        "last_update": "2026-12-18",
-        "url": "https://clinicaltrials.gov/study/NCT03972657"
-      },
-      {
-        "nct_id": "NCT07028853",
-        "title": "This Study Will Explore Whether a Combination of the Investigational Drug Mevrometostat (PF-06821497) and Enzalutamide Will Work Better Than Taking Enzalutamide",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE3"
-        ],
-        "last_update": "2026-12-08",
-        "url": "https://clinicaltrials.gov/study/NCT07028853"
-      },
-      {
         "nct_id": "NCT05803941",
         "title": "Long-Term Safety of Lutetium (177Lu) Vipivotide Tetraxetan in Participants With Prostate Cancer",
         "status": "RECRUITING",
@@ -8409,14 +8411,14 @@
         "url": "https://clinicaltrials.gov/study/NCT05803941"
       },
       {
-        "nct_id": "NCT07047118",
-        "title": "A Study of JSB462 (Luxdegalutamide) Plus Lutetium (177Lu) Vipivotide Tetraxetan in Patients With Metastatic Castration Resistant Prostate Cancer (mCRPC)",
-        "status": "ACTIVE_NOT_RECRUITING",
+        "nct_id": "NCT07028853",
+        "title": "This Study Will Explore Whether a Combination of the Investigational Drug Mevrometostat (PF-06821497) and Enzalutamide Will Work Better Than Taking Enzalutamide",
+        "status": "RECRUITING",
         "phases": [
-          "PHASE2"
+          "PHASE3"
         ],
-        "last_update": "2026-12-07",
-        "url": "https://clinicaltrials.gov/study/NCT07047118"
+        "last_update": "2026-12-08",
+        "url": "https://clinicaltrials.gov/study/NCT07028853"
       }
     ],
     "papers_total": 2395,
@@ -8518,7 +8520,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 5199,
+    "papers_total": 5204,
     "papers": [
       {
         "pmid": "43141733",
@@ -8557,13 +8559,13 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/43170031/"
       },
       {
-        "pmid": "43222164",
-        "doi": "10.1186/s43556-026-00705-z",
-        "title": "Protein kinase CK2 (casein kinase-2): structure, mechanism of action, biology, diseases and therapeutic targets.",
-        "journal": "Mol Biomed",
+        "pmid": "",
+        "doi": "",
+        "title": "Targeted Protein Degradation in Cancer Therapy: Proteasomal and Lysosomal Strategies, Clinical Advances, and Combination Approaches",
+        "journal": "Pharmaceutics",
         "year": "2026",
-        "first_pub_date": "2026-12-21",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43222164/"
+        "first_pub_date": "2026-12-01",
+        "url": "https://europepmc.org/article/PMC/PMC13909246"
       }
     ],
     "wetlab_checklist": [
@@ -8716,8 +8718,17 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 103,
+    "papers_total": 104,
     "papers": [
+      {
+        "pmid": "43244055",
+        "doi": "10.1002/cam4.72293",
+        "title": "NSUN7 Alters the Expression of Interleukin-Related Genes, Interferon-Induced Genes, and MHC Class I Molecules in a Cancer Cell-Intrinsic Manner.",
+        "journal": "Cancer Med",
+        "year": "2027",
+        "first_pub_date": "2027-01-01",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244055/"
+      },
       {
         "pmid": "42793141",
         "doi": "10.3390/biom16091309",
@@ -8753,15 +8764,6 @@
         "year": "2026",
         "first_pub_date": "2022-12-08",
         "url": "https://pubmed.ncbi.nlm.nih.gov/36482003/"
-      },
-      {
-        "pmid": "42922809",
-        "doi": "10.3389/fmed.2026.1919109",
-        "title": "An osteogenic microenvironment improves response during denosumab treatment in giant cell tumors of bone in the spine.",
-        "journal": "Front Med (Lausanne)",
-        "year": "2026",
-        "first_pub_date": "2026-10-08",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42922809/"
       }
     ],
     "wetlab_checklist": [
@@ -8822,7 +8824,7 @@
         "phases": [
           "PHASE2"
         ],
-        "last_update": "2026-11-25",
+        "last_update": "2026-12-29",
         "url": "https://clinicaltrials.gov/study/NCT02465060"
       },
       {
@@ -9284,8 +9286,17 @@
         "url": "https://clinicaltrials.gov/study/NCT04097002"
       }
     ],
-    "papers_total": 572,
+    "papers_total": 573,
     "papers": [
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Use of a Navigable Interface for Integrated Whole Genome and Transcriptome Sequencing as a Platform for Pursuit of Therapeutic Targets in Advanced Prostate Cancers",
+        "journal": "Res Sq",
+        "year": "2026",
+        "first_pub_date": "2026-12-14",
+        "url": "https://europepmc.org/article/PMC/PMC13916807"
+      },
       {
         "pmid": "43166679",
         "doi": "10.1016/j.labinv.2026.106188",
@@ -9321,15 +9332,6 @@
         "year": "2026",
         "first_pub_date": "2026-11-06",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43032235/"
-      },
-      {
-        "pmid": "43216931",
-        "doi": "10.1186/s12964-026-03276-2",
-        "title": "A machine learning-derived E2F-G2M signature for prognostic stratification and therapeutic targeting in aggressive prostate cancer.",
-        "journal": "Cell Commun Signal",
-        "year": "2026",
-        "first_pub_date": "2026-10-09",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43216931/"
       }
     ],
     "wetlab_checklist": [
@@ -9581,8 +9583,17 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 56,
+    "papers_total": 57,
     "papers": [
+      {
+        "pmid": "43234955",
+        "doi": "10.1038/s42003-026-10900-x",
+        "title": "Reverse transcriptase inhibitors induce autophagy in a LINE-1 ORF1p-dependent manner.",
+        "journal": "Commun Biol",
+        "year": "2026",
+        "first_pub_date": "2026-09-17",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43234955/"
+      },
       {
         "pmid": "43193505",
         "doi": "10.1038/s41419-026-09286-9",
@@ -9618,15 +9629,6 @@
         "year": "2026",
         "first_pub_date": "2026-11-10",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43080784/"
-      },
-      {
-        "pmid": "41516242",
-        "doi": "10.3390/ijms27010366",
-        "title": "Autophagy-Lysosome Pathway Dysfunction in Neurodegeneration and Cancer: Mechanisms and Therapeutic Opportunities.",
-        "journal": "Int J Mol Sci",
-        "year": "2025",
-        "first_pub_date": "2025-12-29",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/41516242/"
       }
     ],
     "wetlab_checklist": [
@@ -9681,8 +9683,17 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 181,
+    "papers_total": 182,
     "papers": [
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Glutamatergic and GABAergic Targets as Candidate Mediators of the Antidepressant Effects of Creatine: A Hypothesis-Generating Network Pharmacology and Bioinformatics Study",
+        "journal": "Int J Mol Sci",
+        "year": "2026",
+        "first_pub_date": "2026-12-01",
+        "url": "https://europepmc.org/article/PMC/PMC13906234"
+      },
       {
         "pmid": "43073280",
         "doi": "10.1038/s41467-026-78797-y",
@@ -9718,15 +9729,6 @@
         "year": "2026",
         "first_pub_date": "2026-04-23",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42026920/"
-      },
-      {
-        "pmid": "42063127",
-        "doi": "10.1186/s12916-026-04870-4",
-        "title": "The neuroimmune axis in breast cancer: from mechanistic insights to clinical applications.",
-        "journal": "BMC Med",
-        "year": "2026",
-        "first_pub_date": "2026-04-30",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42063127/"
       }
     ],
     "wetlab_checklist": [
@@ -10187,7 +10189,7 @@
     "trials_total": 0,
     "trials_active": 0,
     "trials": [],
-    "papers_total": 595,
+    "papers_total": 596,
     "papers": [
       {
         "pmid": "42871460",
@@ -10197,6 +10199,15 @@
         "year": "2027",
         "first_pub_date": "2026-04-14",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42871460/"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Conjugates of Chemically Modified siRNAs for Therapeutic Applications",
+        "journal": "Pharmaceutics",
+        "year": "2026",
+        "first_pub_date": "2026-11-27",
+        "url": "https://europepmc.org/article/PMC/PMC13909222"
       },
       {
         "pmid": "43050551",
@@ -10224,15 +10235,6 @@
         "year": "2026",
         "first_pub_date": "2026-10-03",
         "url": "https://pubmed.ncbi.nlm.nih.gov/42828480/"
-      },
-      {
-        "pmid": "42290584",
-        "doi": "10.1002/ijc.70565",
-        "title": "TRIM24 in Human Cancers: A Dual-Function Oncoprotein, Regulatory Mechanisms, and Emerging Therapeutic Strategies.",
-        "journal": "Int J Cancer",
-        "year": "2026",
-        "first_pub_date": "2026-06-15",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42290584/"
       }
     ],
     "wetlab_checklist": [
@@ -10287,34 +10289,14 @@
     "trials_active": 8,
     "trials": [
       {
-        "nct_id": "NCT07745361",
-        "title": "Study of Oral MRT-2359 With Apalutamide in Prostate Cancer",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE2"
-        ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT07745361"
-      },
-      {
-        "nct_id": "NCT03866382",
-        "title": "Testing the Effectiveness of Two Immunotherapy Drugs (Nivolumab and Ipilimumab) With One Anti-cancer Targeted Drug (Cabozantinib) for Rare Genitourinary Tumors",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE2"
-        ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT03866382"
-      },
-      {
-        "nct_id": "NCT03143322",
-        "title": "Standard Treatment +/- SBRT in Solid Tumors Patients With Between 1 and 5 Bone-only Metastases",
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
         "status": "ACTIVE_NOT_RECRUITING",
         "phases": [
-          "NA"
+          "PHASE2"
         ],
-        "last_update": "2026-12-28",
-        "url": "https://clinicaltrials.gov/study/NCT03143322"
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
       },
       {
         "nct_id": "NCT06136624",
@@ -10327,6 +10309,36 @@
         "url": "https://clinicaltrials.gov/study/NCT06136624"
       },
       {
+        "nct_id": "NCT03143322",
+        "title": "Standard Treatment +/- SBRT in Solid Tumors Patients With Between 1 and 5 Bone-only Metastases",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "NA"
+        ],
+        "last_update": "2026-12-28",
+        "url": "https://clinicaltrials.gov/study/NCT03143322"
+      },
+      {
+        "nct_id": "NCT03866382",
+        "title": "Testing the Effectiveness of Two Immunotherapy Drugs (Nivolumab and Ipilimumab) With One Anti-cancer Targeted Drug (Cabozantinib) for Rare Genitourinary Tumors",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-28",
+        "url": "https://clinicaltrials.gov/study/NCT03866382"
+      },
+      {
+        "nct_id": "NCT07745361",
+        "title": "Study of Oral MRT-2359 With Apalutamide in Prostate Cancer",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-28",
+        "url": "https://clinicaltrials.gov/study/NCT07745361"
+      },
+      {
         "nct_id": "NCT06136650",
         "title": "A Study of Opevesostat (MK-5684) Versus Alternative Next-generation Hormonal Agent (NHA) in Metastatic Castration-resistant Prostate Cancer (mCRPC) Post One NHA",
         "status": "RECRUITING",
@@ -10335,19 +10347,9 @@
         ],
         "last_update": "2026-12-28",
         "url": "https://clinicaltrials.gov/study/NCT06136650"
-      },
-      {
-        "nct_id": "NCT04423211",
-        "title": "Treating Prostate Cancer That Has Come Back After Surgery With Apalutamide and Targeted Radiation Based on PET Imaging, INDICATE Trial",
-        "status": "RECRUITING",
-        "phases": [
-          "PHASE3"
-        ],
-        "last_update": "2026-12-22",
-        "url": "https://clinicaltrials.gov/study/NCT04423211"
       }
     ],
-    "papers_total": 44345,
+    "papers_total": 44376,
     "papers": [
       {
         "pmid": "43105712",
@@ -10368,6 +10370,15 @@
         "url": "https://pubmed.ncbi.nlm.nih.gov/42960302/"
       },
       {
+        "pmid": "43248940",
+        "doi": "10.1016/j.jbo.2026.100823",
+        "title": "Matrix metalloproteinases in prostate cancer radiation resistance and bone metastases formation. ",
+        "journal": "J Bone Oncol",
+        "year": "2027",
+        "first_pub_date": "2026-12-12",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43248940/"
+      },
+      {
         "pmid": "43035144",
         "doi": "10.1016/j.mce.2026.112951",
         "title": "FTO/ZNF334 suppresses prostate cancer enzalutamide resistance through androgen receptor ubiquitination.",
@@ -10384,15 +10395,6 @@
         "year": "2027",
         "first_pub_date": "2026-11-05",
         "url": "https://pubmed.ncbi.nlm.nih.gov/43032513/"
-      },
-      {
-        "pmid": "42871460",
-        "doi": "10.1016/j.gendis.2026.102189",
-        "title": "Not only as a Cullin3 ligase adaptor, SPOP may also act as a molecular bridge.",
-        "journal": "Genes Dis",
-        "year": "2027",
-        "first_pub_date": "2026-04-14",
-        "url": "https://pubmed.ncbi.nlm.nih.gov/42871460/"
       }
     ],
     "wetlab_checklist": [
@@ -10457,7 +10459,7 @@
         "url": "https://clinicaltrials.gov/study/NCT03205176"
       }
     ],
-    "papers_total": 3726,
+    "papers_total": 3730,
     "papers": [
       {
         "pmid": "42871460",

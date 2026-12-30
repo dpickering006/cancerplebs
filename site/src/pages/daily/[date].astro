@@ -35,6 +35,28 @@ const { entry } = Astro.props;
       ))}
     </ul>
 
+    {entry.network_pulse && entry.network_pulse.recent_investigations && entry.network_pulse.recent_investigations.length > 0 && (
+      <div>
+        <h3 style="font-size:14px;">Frontier-LLM Hypothesis Investigations &amp; Audits (Live Network)</h3>
+        <table class="cl-table">
+          <thead>
+            <tr><th>ID</th><th>status</th><th>subtype</th><th>model</th><th>hypothesis</th></tr>
+          </thead>
+          <tbody>
+            {entry.network_pulse.recent_investigations.map((inv) => (
+              <tr>
+                <td class="mono"><a href={`/hypotheses/${inv.id}/`}><strong>{inv.id}</strong></a></td>
+                <td><span class="tag tag-info">S{inv.stage} {inv.status}</span></td>
+                <td class="mono">{inv.subtype}</td>
+                <td class="mono">{inv.winning_model_id || "n/a"}</td>
+                <td><a href={`/hypotheses/${inv.id}/`}>{inv.title}</a></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    )}
+
     <h3 style="font-size:14px;">ClinicalTrials.gov 24h Diff</h3>
     {entry.trial_updates_24h.length > 0 ? (
       <ul>

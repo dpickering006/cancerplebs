@@ -1,9 +1,30 @@
 {
   "release_version": "v2026.12.29",
-  "generated_at_utc": "2026-12-29T06:34:09+00:00",
-  "fingerprint_sha256": "700c446c6171668313b060499aed4dee03aa1543af421dfbd8900b1d9a9ca320",
-  "git_sha": "4864a1fdf9fb",
+  "generated_at_utc": "2026-12-29T19:47:13+00:00",
+  "fingerprint_sha256": "2e42142af161ffe70ddddf65ada67971941af46d65e98021fee9c65d62ea9aa3",
+  "git_sha": "0b69bffa77ca",
   "sources": [
+    {
+      "name": "cbioportal_dna_prad_cpcg_2017",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:477",
+      "url": "https://www.cbioportal.org/api/studies/prad_cpcg_2017"
+    },
+    {
+      "name": "cbioportal_dna_prad_mcspc_mskcc_2020",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:424",
+      "url": "https://www.cbioportal.org/api/studies/prad_mcspc_mskcc_2020"
+    },
+    {
+      "name": "cbioportal_dna_prostate_msk_2024",
+      "status": "INGESTED",
+      "license": "Open",
+      "sha256": "records:2260",
+      "url": "https://www.cbioportal.org/api/studies/prostate_msk_2024"
+    },
     {
       "name": "cbioportal_nepc_wcm_2016",
       "status": "INGESTED",

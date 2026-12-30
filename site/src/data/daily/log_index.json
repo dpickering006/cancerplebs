@@ -1,20 +1,443 @@
 [
   {
     "date": "2026-12-30",
-    "published_at_utc": "2026-12-30T00:07:59+00:00",
+    "published_at_utc": "2026-12-30T00:49:08+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Daily 24h update: 0 trial diffs, 0 recent prostate papers, QC PASS",
-    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-30). Tracked 0 ClinicalTrials.gov updates and 0 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
-    "trial_updates_24h": [],
-    "paper_updates_24h": [],
+    "headline": "Daily 24h update: 3 verified bundles, 15 trial diffs, 15 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-30). Live network: 3 reproducible frontier-LLM Evidence Bundles (3 hypotheses advanced beyond Stage 0). Tracked 15 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "trial_updates_24h": [
+      {
+        "term": "ABIRATERONE",
+        "change": "new_trial",
+        "nct_id": "NCT05914116",
+        "title": "A Phase 1/2a Study of DB-1311/BNT324 in Advanced/Metastatic Solid Tumors",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "last_update": "2026-12-21",
+        "url": "https://clinicaltrials.gov/study/NCT05914116"
+      },
+      {
+        "term": "AR",
+        "change": "new_trial",
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
+      },
+      {
+        "term": "CAPIVASERTIB",
+        "change": "status:ACTIVE_NOT_RECRUITING->ACTIVE_NOT_RECRUITING",
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
+      },
+      {
+        "term": "DLL3",
+        "change": "status:RECRUITING->RECRUITING",
+        "nct_id": "NCT07006727",
+        "title": "Phase I Study of [225Ac]Ac-ETN029 in Patients With Advanced DLL3-expressing Solid Tumors",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE1"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT07006727"
+      },
+      {
+        "term": "ENZALUTAMIDE",
+        "change": "new_trial",
+        "nct_id": "NCT04821622",
+        "title": "Study of Talazoparib With Enzalutamide in Men With DDR Gene Mutated mCSPC",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT04821622"
+      },
+      {
+        "term": "IPATASERTIB",
+        "change": "status:ACTIVE_NOT_RECRUITING->ACTIVE_NOT_RECRUITING",
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
+      },
+      {
+        "term": "KLK3",
+        "change": "new_trial",
+        "nct_id": "NCT03972657",
+        "title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castra",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT03972657"
+      },
+      {
+        "term": "KLK3",
+        "change": "new_trial",
+        "nct_id": "NCT04821622",
+        "title": "Study of Talazoparib With Enzalutamide in Men With DDR Gene Mutated mCSPC",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT04821622"
+      },
+      {
+        "term": "KLK3",
+        "change": "new_trial",
+        "nct_id": "NCT06136624",
+        "title": "Study of Opevesostat (MK-5684) Versus Alternative NHA in mCRPC (MK-5684-003)",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
+        "last_update": "2026-12-28",
+        "url": "https://clinicaltrials.gov/study/NCT06136624"
+      },
+      {
+        "term": "MTOR",
+        "change": "status:ACTIVE_NOT_RECRUITING->ACTIVE_NOT_RECRUITING",
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
+      },
+      {
+        "term": "PALBOCICLIB",
+        "change": "status:ACTIVE_NOT_RECRUITING->ACTIVE_NOT_RECRUITING",
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
+      },
+      {
+        "term": "PIK3CB",
+        "change": "status:ACTIVE_NOT_RECRUITING->ACTIVE_NOT_RECRUITING",
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
+      },
+      {
+        "term": "SMO",
+        "change": "status:RECRUITING->RECRUITING",
+        "nct_id": "NCT03972657",
+        "title": "A Trial to Find Out if REGN5678 (Nezastomig) is Safe and How Well it Works Alone or in Combination With Cemiplimab for Adult Participants With Metastatic Castra",
+        "status": "RECRUITING",
+        "phases": [
+          "PHASE1",
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT03972657"
+      },
+      {
+        "term": "SMO",
+        "change": "new_trial",
+        "nct_id": "NCT02465060",
+        "title": "Targeted Therapy Directed by Genetic Testing in Treating Patients With Advanced Refractory Solid Tumors, Lymphomas, or Multiple Myeloma (The MATCH Screening Tri",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE2"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT02465060"
+      },
+      {
+        "term": "TALAZOPARIB",
+        "change": "status:ACTIVE_NOT_RECRUITING->ACTIVE_NOT_RECRUITING",
+        "nct_id": "NCT04821622",
+        "title": "Study of Talazoparib With Enzalutamide in Men With DDR Gene Mutated mCSPC",
+        "status": "ACTIVE_NOT_RECRUITING",
+        "phases": [
+          "PHASE3"
+        ],
+        "last_update": "2026-12-29",
+        "url": "https://clinicaltrials.gov/study/NCT04821622"
+      }
+    ],
+    "paper_updates_24h": [
+      {
+        "pmid": "43244430",
+        "doi": "10.1111/bju.70592",
+        "title": "Psychosocial outcomes of polygenic risk scores for targeted prostate cancer screening.",
+        "journal": "BJU Int",
+        "year": "2026",
+        "first_pub_date": "2026-12-27",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244430/"
+      },
+      {
+        "pmid": "43250110",
+        "doi": "10.1002/pros.70298",
+        "title": "Assessment of the Predictive Value of <sup>68</sup>Ga-PSMA PET and mpMRI in Guiding Radical Prostatectomy Without Biopsy for Clinically Significant Prostate Cancer. ",
+        "journal": "Prostate",
+        "year": "2026",
+        "first_pub_date": "2026-12-28",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43250110/"
+      },
+      {
+        "pmid": "43244413",
+        "doi": "10.4274/ejbh.galenos.2026.2026-9-5",
+        "title": "Genetic Susceptibility in Breast Cancer Management: From Risk Stratification, Prevention to Clinical Translation.",
+        "journal": "Eur J Breast Health",
+        "year": "2026",
+        "first_pub_date": "2026-12-28",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244413/"
+      },
+      {
+        "pmid": "43244399",
+        "doi": "10.4274/ejbh.galenos.2026.2026-9-12",
+        "title": "Sequential Prostate and Male Breast Cancers in a Carrier of a Germline Pathogenic &lt;i&gt;BRCA2&lt;/i&gt; Variant: A Case Report.",
+        "journal": "Eur J Breast Health",
+        "year": "2026",
+        "first_pub_date": "2026-12-28",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43244399/"
+      },
+      {
+        "pmid": "",
+        "doi": "10.21203/rs.3.rs-11722341/v1",
+        "title": "MRI-Based Radiomics Deep Learning Model and Nomogram for Predicting Bone Metastasis in Prostate Cancer Patients",
+        "journal": "Preprint",
+        "year": "2026",
+        "first_pub_date": "2026-12-28",
+        "matched_terms": [],
+        "url": "https://doi.org/10.21203/rs.3.rs-11722341/v1"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "From high ROC AUCs to clinical evaluation of imaging AI with examples from prostate PSMA PET and brain metastasis MRI",
+        "journal": "Front Oncol",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13916267"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Neutrophil states in cancer immunity: biomarkers, therapeutic resistance, and clinical translation",
+        "journal": "Front Immunol",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13916247"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Diagnosis, management, and treatment of type 1 diabetes mellitus in adults: position statement of the Society of Endocrinology and Metabolism of T\u00fcrkiye",
+        "journal": "Turk J Med Sci",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13917067"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Case Report: Durable response observed in previously pembrolizumab-resistant desmoplastic melanoma patient following autologous double-loaded dendritic cell therapy, PEGylated interferon-alpha, and pe",
+        "journal": "Front Oncol",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13916348"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Diabetes and the bone metastatic niche: osteoimmune\u2013endocrine mechanisms and evidence gaps",
+        "journal": "Front Endocrinol (Lausanne)",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13916862"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Transporter-mediated resistance to antibody-drug conjugates in genitourinary oncology",
+        "journal": "Front Oncol",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13916265"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Bowel Symptoms Following Short-Course Oral Gonadotropin-Releasing Hormone Receptor Antagonist Relugolix and Stereotactic Body Radiotherapy for Localized Prostate Cancer",
+        "journal": "Cureus",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13916870"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Adaptive radiation therapy and the role of artificial intelligence in modern radiation oncology workflows",
+        "journal": "Front Oncol",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13916353"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Tim-3\u2013targeted vaccination broadens tumor antigen cross-priming beyond cDC1s",
+        "journal": "Front Immunol",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13916248"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Filamin A and HSP90 as a combination biomarker framework for prostate cancer in Nigerian men: an adjunct to PSA",
+        "journal": "Front Oncol",
+        "year": "",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13916271"
+      }
+    ],
+    "network_pulse": {
+      "stats": {
+        "total_contributors": 1,
+        "verified_wetlabs": 0,
+        "total_hypotheses": 123,
+        "open_hypotheses": 120,
+        "audit_needed": 3,
+        "wetlab_ready": 0,
+        "wetlab_confirmed": 0,
+        "falsified_negative_results": 0,
+        "total_submissions": 3
+      },
+      "top_contributors": [
+        {
+          "handle": "dpickering006",
+          "display_name": "dpickering006",
+          "institution": null,
+          "orcid": null,
+          "is_verified_wetlab": 0,
+          "total_points": 600,
+          "investigator_points": 600,
+          "falsifier_points": 0,
+          "drylab_points": 0,
+          "wetlab_points": 0,
+          "verified_submissions": 3
+        }
+      ],
+      "model_benchmark": [
+        {
+          "model_family": "google",
+          "total_submissions": 3,
+          "verified_gateway_runs": 0,
+          "investigations": 3,
+          "surviving_investigations": 3,
+          "adversarial_catches": 0,
+          "wetlab_confirmations": 0
+        }
+      ],
+      "recent_investigations": [
+        {
+          "id": "HYP-2026-0092",
+          "title": "Drug Repurposing: BEXAROTENE (Phase 4) in RB1/TP53 Co-Loss & Neuroendocrine (NEPC) (score 55.66/100)",
+          "subtype": "rb1-tp53-nepc",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-30T00:48:38.996Z"
+        },
+        {
+          "id": "HYP-2026-0003",
+          "title": "DNA Synthetic Lethality: TP53 <-> CDK12 mutual exclusivity across 5,678 prostate tumors (OR=0.4693)",
+          "subtype": "pan-prostate-dna",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-30T00:48:35.950Z"
+        },
+        {
+          "id": "HYP-2026-0001",
+          "title": "DNA Synthetic Lethality: PTEN <-> SPOP mutual exclusivity across 5,678 prostate tumors (OR=0.3884)",
+          "subtype": "spop-mutant",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-30T00:48:30.638Z"
+        }
+      ]
+    },
     "robustness_spotlight": {
-      "status": "pending_v1_data",
-      "note": "Daily 500x bootstrap stability spotlight requires completed v1 multi-omic ingest."
+      "status": "completed",
+      "gene": "CDH1",
+      "subtype": "pten-deficient",
+      "cohort": "prad_su2c_2019",
+      "n_alt": 95,
+      "n_wt": 171,
+      "n_boot": 500,
+      "direction_concordance": 1.0,
+      "ci_low": 0.4101,
+      "ci_high": 0.8515,
+      "note": "500x patient-cohort bootstrap on CDH1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.4101, 0.8515])."
     },
     "activity_24h": [
       "QC Gate status verified: PASS.",
-      "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (0 recent prostate publications).",
-      "Daily 500x bootstrap stability spotlight requires completed v1 multi-omic ingest.",
+      "Live 50k network pulse: 3 verified Evidence Bundles submitted across 3 active/investigated hypotheses.",
+      "Queried ClinicalTrials.gov v2 (15 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
+      "500x patient-cohort bootstrap on CDH1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.4101, 0.8515]).",
+      "Frontier-LLM investigation HYP-2026-0092 (rb1-tp53-nepc, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: BEXAROTENE (Phase 4) in RB1/TP53 Co-Loss & Neuroendocrine (NEPC) (score 55.66/100)",
+      "Frontier-LLM investigation HYP-2026-0003 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): DNA Synthetic Lethality: TP53 <-> CDK12 mutual exclusivity across 5,678 prostate tumors (OR=0.4693)",
+      "Frontier-LLM investigation HYP-2026-0001 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): DNA Synthetic Lethality: PTEN <-> SPOP mutual exclusivity across 5,678 prostate tumors (OR=0.3884)",
+      "Git commit (last 24h): 4f175f3 chore(daily): publish 24h prostate lab log 2026-12-30",
       "Git commit (last 24h): 9a62751 fix(ci): use uv run python in daily-refresh workflow fallback",
       "Git commit (last 24h): ca819de feat(v2): 50k-contributor Cloudflare Edge API (D1/R2/KV), 5,678-tumor DNA engine, 123 seeded hypotheses, MCP server, CLI worker, and leaderboard",
       "Git commit (last 24h): 0b69bff feat: full v1 prostate cancer multi-omic pipeline, 6/6 QC pass, 180 dossiers, and 05:45 AEST daily publish",

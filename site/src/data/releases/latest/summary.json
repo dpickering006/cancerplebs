@@ -1,9 +1,9 @@
 {
   "release_version": "v2026.12.29",
   "status": "live",
-  "generated_at_utc": "2026-12-29T06:34:09+00:00",
+  "generated_at_utc": "2026-12-29T19:47:13+00:00",
   "next_daily_publish_aest": "05:45 AEST (19:45 UTC)",
-  "fingerprint_sha256": "700c446c6171668313b060499aed4dee03aa1543af421dfbd8900b1d9a9ca320",
+  "fingerprint_sha256": "2e42142af161ffe70ddddf65ada67971941af46d65e98021fee9c65d62ea9aa3",
   "qc_summary": {
     "status": "PASS",
     "passed": 6,
@@ -14,7 +14,7 @@
     "subtypes": 5,
     "target_dossiers": 90,
     "drug_dossiers": 90,
-    "datasets_verified": 19
+    "datasets_verified": 22
   },
   "subtypes": [
     {
