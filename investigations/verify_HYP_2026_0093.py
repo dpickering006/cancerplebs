@@ -294,8 +294,18 @@ def main() -> None:
     no_gdsc_evidence = len(gdsc_ppi) == 0
     pk_exceeds_10x = pk_audit["ic50_to_unbound_cmax_ratio_min"] > pk_audit["falsification_threshold_ratio"]
 
+    primary = cohort_expr["nepc_wcm_2016:ATP4A"]
+    neg_ok = all(p > 0.05 for p in neg_ctrl_p.values()) if neg_ctrl_p else False
+
     out = {
         "hypothesis_id": "HYP-2026-0093",
+        "primary_metric_basis": "nepc_wcm_2016:ATP4A (catalytic subunit of rabeprazole target H+/K+-ATPase)",
+        "n_altered": primary["n_alt"],
+        "n_control": primary["n_wt"],
+        "effect_size": primary["hedges_g"],
+        "p_value": primary["welch_p"],
+        "fdr": float(min(1.0, primary["welch_p"] * 3)),
+        "negative_control_passed": neg_ok,
         "drug": "RABEPRAZOLE SODIUM",
         "chembl_id": "CHEMBL1200930",
         "targets": list(TARGETS),
