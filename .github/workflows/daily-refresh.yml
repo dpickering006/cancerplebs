@@ -25,7 +25,7 @@ jobs:
           if [ -f data/processed/qc_report.json ]; then
             uv run opa daily-update
           else
-            python3 -c "from pipeline.enrich.daily_log import write_daily_log; write_daily_log()"
+            uv run python -c "from pipeline.enrich.daily_log import write_daily_log; write_daily_log()"
           fi
       - name: Setup Node 22 & verify Astro build
         uses: actions/setup-node@v4
