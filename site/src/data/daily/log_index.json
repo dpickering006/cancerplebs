@@ -1,10 +1,10 @@
 [
   {
     "date": "2026-12-30",
-    "published_at_utc": "2026-12-30T11:17:34+00:00",
+    "published_at_utc": "2026-12-30T12:17:03+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Daily 24h update: 14 verified bundles, 15 trial diffs, 15 prostate papers, QC PASS",
-    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-30). Live network: 14 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 15 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "headline": "Daily 24h update: 15 verified bundles, 15 trial diffs, 15 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-30). Live network: 15 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 15 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
     "trial_updates_24h": [
       {
         "term": "ABIRATERONE",
@@ -347,12 +347,12 @@
         "total_contributors": 1,
         "verified_wetlabs": 0,
         "total_hypotheses": 123,
-        "open_hypotheses": 109,
-        "audit_needed": 14,
+        "open_hypotheses": 108,
+        "audit_needed": 15,
         "wetlab_ready": 0,
         "wetlab_confirmed": 0,
         "falsified_negative_results": 0,
-        "total_submissions": 14
+        "total_submissions": 15
       },
       "top_contributors": [
         {
@@ -361,26 +361,37 @@
           "institution": null,
           "orcid": null,
           "is_verified_wetlab": 0,
-          "total_points": 3200,
-          "investigator_points": 3200,
+          "total_points": 3400,
+          "investigator_points": 3400,
           "falsifier_points": 0,
           "drylab_points": 0,
           "wetlab_points": 0,
-          "verified_submissions": 14
+          "verified_submissions": 15
         }
       ],
       "model_benchmark": [
         {
           "model_family": "google",
-          "total_submissions": 14,
+          "total_submissions": 15,
           "verified_gateway_runs": 0,
-          "investigations": 14,
-          "surviving_investigations": 14,
+          "investigations": 15,
+          "surviving_investigations": 15,
           "adversarial_catches": 0,
           "wetlab_confirmations": 0
         }
       ],
       "recent_investigations": [
+        {
+          "id": "HYP-2026-0117",
+          "title": "Drug Repurposing: FLUDARABINE PHOSPHATE (Phase 4) in SPOP-Mutant Prostate Cancer (score 72.86/100)",
+          "subtype": "spop-mutant",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-30T12:17:01.154Z"
+        },
         {
           "id": "HYP-2026-0078",
           "title": "Novel Target Replication: PIK3CB in SPOP-Mutant Prostate Cancer (v1 score 65.77/100)",
@@ -479,17 +490,6 @@
           "replications_count": 1,
           "audits_count": 0,
           "updated_at": "2026-12-30T03:16:40.211Z"
-        },
-        {
-          "id": "HYP-2026-0059",
-          "title": "Novel Target Replication: RET in RB1/TP53 Co-Loss & Neuroendocrine (NEPC) (v1 score 47.68/100)",
-          "subtype": "rb1-tp53-nepc",
-          "stage": 2,
-          "status": "AUDIT_NEEDED",
-          "winning_model_id": "gemini-neon-high",
-          "replications_count": 1,
-          "audits_count": 0,
-          "updated_at": "2026-12-30T02:16:47.106Z"
         }
       ]
     },
@@ -508,14 +508,15 @@
     },
     "activity_24h": [
       "QC Gate status verified: PASS.",
-      "Live 50k network pulse: 14 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
+      "Live 50k network pulse: 15 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
       "Queried ClinicalTrials.gov v2 (15 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
       "500x patient-cohort bootstrap on CDH1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.4101, 0.8515]).",
+      "Frontier-LLM investigation HYP-2026-0117 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: FLUDARABINE PHOSPHATE (Phase 4) in SPOP-Mutant Prostate Cancer (score 72.86/100)",
       "Frontier-LLM investigation HYP-2026-0078 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: PIK3CB in SPOP-Mutant Prostate Cancer (v1 score 65.77/100)",
       "Frontier-LLM investigation HYP-2026-0076 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: MAPK11 in SPOP-Mutant Prostate Cancer (v1 score 73.84/100)",
       "Frontier-LLM investigation HYP-2026-0116 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: REGORAFENIB (Phase 4) in SPOP-Mutant Prostate Cancer (score 76.19/100)",
       "Frontier-LLM investigation HYP-2026-0058 (rb1-tp53-nepc, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: CNOT3 in RB1/TP53 Co-Loss & Neuroendocrine (NEPC) (v1 score 48.2/100)",
-      "Frontier-LLM investigation HYP-2026-0056 (rb1-tp53-nepc, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: NDUFA6 in RB1/TP53 Co-Loss & Neuroendocrine (NEPC) (v1 score 48.79/100)",
+      "Git commit (last 24h): ce6cb5b investigate(HYP-2026-0078): audit PIK3CB across SPOP/PTEN/ERG strata, TCGA RPPA, and SU2C reversal",
       "Git commit (last 24h): ab2a92c investigate(HYP-2026-0076): verify MAPK11 across SPOP/ERG/PTEN strata and multivariate PFS",
       "Git commit (last 24h): f7caddb investigate(HYP-2026-0116): dissect 16 Regorafenib targets in SPOP-mutant prostate cancer (ERG-stratified)",
       "Git commit (last 24h): b32af9d investigate(HYP-2026-0058): audit CNOT3 pan-essentiality, SU2C replication failure, and safety",
@@ -526,8 +527,7 @@
       "Git commit (last 24h): 665fc2a research(HYP-2026-0052): SCN9A marks AR-negative DNPC (rho=-0.39 vs AR, p=3.7e-11) rather than 2D cytotoxicity",
       "Git commit (last 24h): a18793d research(HYP-2026-0053): SLC29A1 fails SU2C RB1/TP53 replication & CRISPR essentiality (recommended for falsification)",
       "Git commit (last 24h): 9c139e3 research(HYP-2026-0059): replicate RET kinase in ASCL1+/DLL3+ NEPC (zero pan-essentiality, 1.2 nTPM vital-organ safety)",
-      "Git commit (last 24h): 8767f7b research(HYP-2026-0054): replicate DNMT1 in lethal RB1/TP53 & NEPC (CNA-neutral, survival, safety)",
-      "Git commit (last 24h): 97d109e feat(research): first 3 live DNA/NEPC Evidence Bundles (600 pts), live daily-log API feed, and hourly autonomous schedule"
+      "Git commit (last 24h): 8767f7b research(HYP-2026-0054): replicate DNMT1 in lethal RB1/TP53 & NEPC (CNA-neutral, survival, safety)"
     ]
   },
   {
