@@ -1,166 +1,12 @@
 [
   {
     "date": "2026-12-31",
-    "published_at_utc": "2026-12-31T19:19:08+00:00",
+    "published_at_utc": "2026-12-31T19:46:22+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Daily 24h update: 46 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
-    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-31). Live network: 46 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "headline": "Daily 24h update: 46 verified bundles, 0 trial diffs, 0 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-31). Live network: 46 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 0 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
     "trial_updates_24h": [],
-    "paper_updates_24h": [
-      {
-        "pmid": "43253486",
-        "doi": "10.1002/advs.79401",
-        "title": "TRIM28 Modulates FOXA1 SUMOylation and Metabolic Adaptation Associated with Enzalutamide Resistance in Castration-Resistant Prostate Cancer. ",
-        "journal": "Adv Sci (Weinh)",
-        "year": "2026",
-        "first_pub_date": "2026-12-29",
-        "matched_terms": [
-          "ENZALUTAMIDE",
-          "FOXA1"
-        ],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43253486/"
-      },
-      {
-        "pmid": "",
-        "doi": "",
-        "title": "Artificial intelligence-assisted prostate multiparametric magnetic resonance imaging: A retrospective multi-reader study using outpatient imaging data",
-        "journal": "World J Radiol",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://europepmc.org/article/PMC/PMC13918390"
-      },
-      {
-        "pmid": "43253994",
-        "doi": "10.1016/j.yhbeh.2026.106026",
-        "title": "Physiological and behavioral effects of leuprolide, estrogen and progesterone in male rats. ",
-        "journal": "Horm Behav",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43253994/"
-      },
-      {
-        "pmid": "43251742",
-        "doi": "10.1080/08820139.2026.2778624",
-        "title": "Overcoming Immune Tolerance in Prostate Cancer: Reprogramming the Tumor-Immune Axis with PD-1/PD-L1 Checkpoint Inhibitors and Immunogenic Modulators.",
-        "journal": "Immunol Invest",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43251742/"
-      },
-      {
-        "pmid": "43251730",
-        "doi": "10.1111/bju.70587",
-        "title": "Active Surveillance Plus (AS+): AS and focal high-intensity focused ultrasound in intermediate-risk prostate cancer-1-year biopsy outcomes and intermediate-term follow-up.",
-        "journal": "BJU Int",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43251730/"
-      },
-      {
-        "pmid": "43251578",
-        "doi": "10.1177/08927790261518168",
-        "title": "Transvesical Versus Extraperitoneal Single Port Robotic Radical Prostatectomy: A Propensity-Matched Comparison of Perioperative, Oncological, and Functional Outcomes.",
-        "journal": "J Endourol",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43251578/"
-      },
-      {
-        "pmid": "43251362",
-        "doi": "10.1016/j.eururo.2026.11.023",
-        "title": "Tracking Changes in PSMA PET During Initial Therapy for Metastatic Hormone-sensitive Prostate Cancer: Results from PSMATrack.",
-        "journal": "Eur Urol",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43251362/"
-      },
-      {
-        "pmid": "43250581",
-        "doi": "10.1016/j.molimm.2026.12.012",
-        "title": "PCAT1 promotes stemness-related phenotypes via ELAVL1-mediated POU5F1B mRNA stabilization and is associated with a reduced anti-PD-1 response in prostate cancer.",
-        "journal": "Mol Immunol",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43250581/"
-      },
-      {
-        "pmid": "43250163",
-        "doi": "10.1097/upj.0000000000001129",
-        "title": "A Contemporary Health Services Analysis of Post-Radiotherapy Genitourinary Diagnoses and Interventions Following Prostate Cancer Treatment.",
-        "journal": "Urol Pract",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43250163/"
-      },
-      {
-        "pmid": "43250110",
-        "doi": "10.1002/pros.70298",
-        "title": "Assessment of the Predictive Value of &lt;sup&gt;68&lt;/sup&gt;Ga-PSMA PET and mpMRI in Guiding Radical Prostatectomy Without Biopsy for Clinically Significant Prostate Cancer.",
-        "journal": "Prostate",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43250110/"
-      },
-      {
-        "pmid": "43244413",
-        "doi": "10.4274/ejbh.galenos.2026.2026-9-5",
-        "title": "Genetic Susceptibility in Breast Cancer Management: From Risk Stratification, Prevention to Clinical Translation.",
-        "journal": "Eur J Breast Health",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43244413/"
-      },
-      {
-        "pmid": "43244399",
-        "doi": "10.4274/ejbh.galenos.2026.2026-9-12",
-        "title": "Sequential Prostate and Male Breast Cancers in a Carrier of a Germline Pathogenic &lt;i&gt;BRCA2&lt;/i&gt; Variant: A Case Report.",
-        "journal": "Eur J Breast Health",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43244399/"
-      },
-      {
-        "pmid": "43251920",
-        "doi": "10.1155/ije/2817332",
-        "title": "Causal Relationship Between Mitochondrial Biological Function and THCA: Evidence From Mendelian Randomization and Functional Validation.",
-        "journal": "Int J Endocrinol",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://pubmed.ncbi.nlm.nih.gov/43251920/"
-      },
-      {
-        "pmid": "",
-        "doi": "10.20944/preprints202612.2896.v1",
-        "title": "Extracellular Vesicle-Associated Molecular Biomarkers: miRNAs, lncRNAs, and Proteins as Potential Indicators of Disease Progression in Localized Prostate Cancer",
-        "journal": "Preprint",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://doi.org/10.20944/preprints202612.2896.v1"
-      },
-      {
-        "pmid": "",
-        "doi": "10.21203/rs.3.rs-11722341/v1",
-        "title": "MRI-Based Radiomics Deep Learning Model and Nomogram for Predicting Bone Metastasis in Prostate Cancer Patients",
-        "journal": "Preprint",
-        "year": "2026",
-        "first_pub_date": "2026-12-28",
-        "matched_terms": [],
-        "url": "https://doi.org/10.21203/rs.3.rs-11722341/v1"
-      }
-    ],
+    "paper_updates_24h": [],
     "network_pulse": {
       "stats": {
         "total_contributors": 1,
@@ -313,28 +159,20 @@
       ]
     },
     "robustness_spotlight": {
-      "status": "completed",
-      "gene": "ATP1B1",
-      "subtype": "pten-deficient",
-      "cohort": "prad_su2c_2019",
-      "n_alt": 95,
-      "n_wt": 171,
-      "n_boot": 500,
-      "direction_concordance": 1.0,
-      "ci_low": 0.3859,
-      "ci_high": 0.8468,
-      "note": "500x patient-cohort bootstrap on ATP1B1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.3859, 0.8468])."
+      "status": "pending_v1_data",
+      "note": "Daily 500x bootstrap stability spotlight requires completed v1 multi-omic ingest."
     },
     "activity_24h": [
       "QC Gate status verified: PASS.",
       "Live 50k network pulse: 46 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
-      "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
-      "500x patient-cohort bootstrap on ATP1B1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.3859, 0.8468]).",
+      "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (0 recent prostate publications).",
+      "Daily 500x bootstrap stability spotlight requires completed v1 multi-omic ingest.",
       "Frontier-LLM investigation HYP-2026-0050 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: CA9 in PTEN-Deficient mCRPC (v1 score 49.99/100)",
       "Frontier-LLM investigation HYP-2026-0080 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: NDUFB10 in SPOP-Mutant Prostate Cancer (v1 score 63.87/100)",
       "Frontier-LLM investigation HYP-2026-0021 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Structural Variant Vulnerability: ETV4-TMPRSS2 rearrangement (8 SV events in MSK-2024/mCSPC)",
       "Frontier-LLM investigation HYP-2026-0066 (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: TUBB8 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 48.04/100)",
       "Frontier-LLM investigation HYP-2026-0032 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: TP53 p.R273C (67 patients across 7 cohorts)",
+      "Git commit (last 24h): acbe8c5 Investigate HYP-2026-0050 (CA9 in PTEN-deficient): falsify benign-only ProCan artifact & liver/hypoxia/NEPC confounding in SU2C",
       "Git commit (last 24h): 4a3bb0f Investigate HYP-2026-0080 (NDUFB10 in SPOP-mutant): falsify held-out mCRPC sign flip, OXPHOS vital-organ toxicity, metformin artifact & 5 sibling Complex I tickets",
       "Git commit (last 24h): 2dbb412 Investigate HYP-2026-0021 (ETV4-TMPRSS2 SV): forensic enhancer-hijacking audit, PTEN-intact contrast, diploid PRMT5/EPHB4/ENPP3 axis & sibling ETS cross-audit",
       "Git commit (last 24h): fa81dc3 Investigate HYP-2026-0066 (TUBB8 in HRD): falsify unexpressed oocyte beta-tubulin & pan-tubulin ChEMBL safety-masking artifact",
@@ -343,10 +181,7 @@
       "Git commit (last 24h): 81bab13 investigation(HYP-2026-0019): TMPRSS2-ERG druggable targets, VCaP BET/EP300 & falsification of 4 corrupted ERG SV tickets",
       "Git commit (last 24h): cf02f3d investigation(HYP-2026-0042): PIK3CA p.E542K/E545K de novo HLA-A03/A11 neoantigen, pseudogene hazard & PI3Ka/PTEN stratification",
       "Git commit (last 24h): 56b0c6b investigation(HYP-2026-0062): ARID2 HRD falsification, ARID1A/1B cBAF-PBAF confounder & SMARCA2/4 pivot",
-      "Git commit (last 24h): 2c407a1 investigation(HYP-2026-0033): TP53 p.R175H bystander-free SpG-ABE8e, HMTEVVRHC TCR-T & AR-amp OS risk",
-      "Git commit (last 24h): 2d71fa6 investigation(HYP-2026-0060): falsify IL12A/Ustekinumab via unexpressed-locus CRISPR artifact & IO polarity trap",
-      "Git commit (last 24h): 6c2b788 investigation(HYP-2026-0040): AKT1 p.E17K PTEN-exclusive subtype, ABE bystander trap & capivasertib/PE/TCR-T analysis",
-      "Git commit (last 24h): 80ef030 investigation(HYP-2026-0100): falsify Temsirolimus/Dactolisib in HRD via PIK3CA Q546R/PTEN confounder & rapalog feedback"
+      "Git commit (last 24h): 2c407a1 investigation(HYP-2026-0033): TP53 p.R175H bystander-free SpG-ABE8e, HMTEVVRHC TCR-T & AR-amp OS risk"
     ]
   },
   {
