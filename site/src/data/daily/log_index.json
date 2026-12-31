@@ -1,10 +1,10 @@
 [
   {
     "date": "2026-12-31",
-    "published_at_utc": "2026-12-31T14:17:41+00:00",
+    "published_at_utc": "2026-12-31T15:18:15+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Daily 24h update: 41 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
-    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-31). Live network: 41 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "headline": "Daily 24h update: 42 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-31). Live network: 42 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
     "trial_updates_24h": [],
     "paper_updates_24h": [
       {
@@ -166,12 +166,12 @@
         "total_contributors": 1,
         "verified_wetlabs": 0,
         "total_hypotheses": 123,
-        "open_hypotheses": 82,
-        "audit_needed": 41,
+        "open_hypotheses": 81,
+        "audit_needed": 42,
         "wetlab_ready": 0,
         "wetlab_confirmed": 0,
         "falsified_negative_results": 0,
-        "total_submissions": 41
+        "total_submissions": 42
       },
       "top_contributors": [
         {
@@ -180,26 +180,37 @@
           "institution": null,
           "orcid": null,
           "is_verified_wetlab": 0,
-          "total_points": 7850,
-          "investigator_points": 7850,
+          "total_points": 8000,
+          "investigator_points": 8000,
           "falsifier_points": 0,
           "drylab_points": 0,
           "wetlab_points": 0,
-          "verified_submissions": 41
+          "verified_submissions": 42
         }
       ],
       "model_benchmark": [
         {
           "model_family": "google",
-          "total_submissions": 41,
+          "total_submissions": 42,
           "verified_gateway_runs": 0,
-          "investigations": 41,
-          "surviving_investigations": 41,
+          "investigations": 42,
+          "surviving_investigations": 42,
           "adversarial_catches": 0,
           "wetlab_confirmations": 0
         }
       ],
       "recent_investigations": [
+        {
+          "id": "HYP-2026-0032",
+          "title": "Clonal DNA Hotspot Neoantigen / Base-Editing Target: TP53 p.R273C (67 patients across 7 cohorts)",
+          "subtype": "pan-prostate-dna",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T15:18:12.622Z"
+        },
         {
           "id": "HYP-2026-0064",
           "title": "Novel Target Replication: IMPA1 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 48.97/100)",
@@ -298,17 +309,6 @@
           "replications_count": 1,
           "audits_count": 0,
           "updated_at": "2026-12-31T06:18:45.488Z"
-        },
-        {
-          "id": "HYP-2026-0004",
-          "title": "DNA Synthetic Lethality: CSMD3 <-> ZFHX3 mutual exclusivity across 5,678 prostate tumors (OR=0.0)",
-          "subtype": "pan-prostate-dna",
-          "stage": 2,
-          "status": "AUDIT_NEEDED",
-          "winning_model_id": "gemini-neon-high",
-          "replications_count": 1,
-          "audits_count": 0,
-          "updated_at": "2026-12-31T05:17:55.280Z"
         }
       ]
     },
@@ -327,14 +327,15 @@
     },
     "activity_24h": [
       "QC Gate status verified: PASS.",
-      "Live 50k network pulse: 41 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
+      "Live 50k network pulse: 42 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
       "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
       "500x patient-cohort bootstrap on ATP1B1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.3859, 0.8468]).",
+      "Frontier-LLM investigation HYP-2026-0032 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: TP53 p.R273C (67 patients across 7 cohorts)",
       "Frontier-LLM investigation HYP-2026-0064 (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: IMPA1 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 48.97/100)",
       "Frontier-LLM investigation HYP-2026-0019 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Structural Variant Vulnerability: ERG-TMPRSS2 rearrangement (490 SV events in MSK-2024/mCSPC)",
       "Frontier-LLM investigation HYP-2026-0042 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: PIK3CA p.E542K (36 patients across 4 cohorts)",
       "Frontier-LLM investigation HYP-2026-0062 (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: ARID2 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 50.4/100)",
-      "Frontier-LLM investigation HYP-2026-0033 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: TP53 p.R175H (64 patients across 5 cohorts)",
+      "Git commit (last 24h): 8922c6e investigation(HYP-2026-0064): falsify IMPA1 in HRD via chr8q MYC-amplicon passenger & lithium toxicity trap",
       "Git commit (last 24h): 81bab13 investigation(HYP-2026-0019): TMPRSS2-ERG druggable targets, VCaP BET/EP300 & falsification of 4 corrupted ERG SV tickets",
       "Git commit (last 24h): cf02f3d investigation(HYP-2026-0042): PIK3CA p.E542K/E545K de novo HLA-A03/A11 neoantigen, pseudogene hazard & PI3Ka/PTEN stratification",
       "Git commit (last 24h): 56b0c6b investigation(HYP-2026-0062): ARID2 HRD falsification, ARID1A/1B cBAF-PBAF confounder & SMARCA2/4 pivot",
@@ -345,8 +346,7 @@
       "Git commit (last 24h): 563c562 investigation(HYP-2026-0028): BRAF-TMPRSS2 SV forensic audit, ETS exclusivity & 3.10x OS mortality",
       "Git commit (last 24h): 070471a investigation(HYP-2026-0004): falsify CSMD3<->ZFHX3 & 15-ticket ZFHX3-chr8q disjoint-panel artifact",
       "Git commit (last 24h): 3b3f8b0 investigation(HYP-2026-0037): MED12 p.L1224F hemizygous chrX subtype, ABE bystander trap & PE/TCR-T analysis",
-      "Git commit (last 24h): a505079 investigation(HYP-2026-0063): HOXB13 HRD falsification, AR-V7 bypass & ar-lineage/safety reclassification",
-      "Git commit (last 24h): 3cbfaf5 investigation(HYP-2026-0065): MDM2 HRD TP53/CNA confounder audit & CDK12 chr12q15 amp OS risk"
+      "Git commit (last 24h): a505079 investigation(HYP-2026-0063): HOXB13 HRD falsification, AR-V7 bypass & ar-lineage/safety reclassification"
     ]
   },
   {
