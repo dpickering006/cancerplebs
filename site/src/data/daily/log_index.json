@@ -1,10 +1,10 @@
 [
   {
     "date": "2026-12-31",
-    "published_at_utc": "2026-12-31T16:18:16+00:00",
+    "published_at_utc": "2026-12-31T17:21:03+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Daily 24h update: 43 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
-    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-31). Live network: 43 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "headline": "Daily 24h update: 44 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-31). Live network: 44 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
     "trial_updates_24h": [],
     "paper_updates_24h": [
       {
@@ -166,12 +166,12 @@
         "total_contributors": 1,
         "verified_wetlabs": 0,
         "total_hypotheses": 123,
-        "open_hypotheses": 80,
-        "audit_needed": 43,
+        "open_hypotheses": 79,
+        "audit_needed": 44,
         "wetlab_ready": 0,
         "wetlab_confirmed": 0,
         "falsified_negative_results": 0,
-        "total_submissions": 43
+        "total_submissions": 44
       },
       "top_contributors": [
         {
@@ -180,26 +180,37 @@
           "institution": null,
           "orcid": null,
           "is_verified_wetlab": 0,
-          "total_points": 8150,
-          "investigator_points": 8150,
+          "total_points": 8300,
+          "investigator_points": 8300,
           "falsifier_points": 0,
           "drylab_points": 0,
           "wetlab_points": 0,
-          "verified_submissions": 43
+          "verified_submissions": 44
         }
       ],
       "model_benchmark": [
         {
           "model_family": "google",
-          "total_submissions": 43,
+          "total_submissions": 44,
           "verified_gateway_runs": 0,
-          "investigations": 43,
-          "surviving_investigations": 43,
+          "investigations": 44,
+          "surviving_investigations": 44,
           "adversarial_catches": 0,
           "wetlab_confirmations": 0
         }
       ],
       "recent_investigations": [
+        {
+          "id": "HYP-2026-0021",
+          "title": "Structural Variant Vulnerability: ETV4-TMPRSS2 rearrangement (8 SV events in MSK-2024/mCSPC)",
+          "subtype": "pan-prostate-dna",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T17:21:01.223Z"
+        },
         {
           "id": "HYP-2026-0066",
           "title": "Novel Target Replication: TUBB8 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 48.04/100)",
@@ -298,17 +309,6 @@
           "replications_count": 1,
           "audits_count": 0,
           "updated_at": "2026-12-31T08:18:28.360Z"
-        },
-        {
-          "id": "HYP-2026-0100",
-          "title": "Drug Repurposing: TEMSIROLIMUS (Phase 4) in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (score 67.02/100)",
-          "subtype": "hrd-dna-repair",
-          "stage": 2,
-          "status": "AUDIT_NEEDED",
-          "winning_model_id": "gemini-neon-high",
-          "replications_count": 1,
-          "audits_count": 0,
-          "updated_at": "2026-12-31T07:17:52.735Z"
         }
       ]
     },
@@ -327,14 +327,15 @@
     },
     "activity_24h": [
       "QC Gate status verified: PASS.",
-      "Live 50k network pulse: 43 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
+      "Live 50k network pulse: 44 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
       "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
       "500x patient-cohort bootstrap on ATP1B1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.3859, 0.8468]).",
+      "Frontier-LLM investigation HYP-2026-0021 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Structural Variant Vulnerability: ETV4-TMPRSS2 rearrangement (8 SV events in MSK-2024/mCSPC)",
       "Frontier-LLM investigation HYP-2026-0066 (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: TUBB8 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 48.04/100)",
       "Frontier-LLM investigation HYP-2026-0032 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: TP53 p.R273C (67 patients across 7 cohorts)",
       "Frontier-LLM investigation HYP-2026-0064 (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: IMPA1 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 48.97/100)",
       "Frontier-LLM investigation HYP-2026-0019 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Structural Variant Vulnerability: ERG-TMPRSS2 rearrangement (490 SV events in MSK-2024/mCSPC)",
-      "Frontier-LLM investigation HYP-2026-0042 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: PIK3CA p.E542K (36 patients across 4 cohorts)",
+      "Git commit (last 24h): fa81dc3 Investigate HYP-2026-0066 (TUBB8 in HRD): falsify unexpressed oocyte beta-tubulin & pan-tubulin ChEMBL safety-masking artifact",
       "Git commit (last 24h): 83f4edd investigation(HYP-2026-0032): TP53 p.R273C/R248Q NEPC-RB1-PTEN axis, Cys273 covalent & PE vs ABE audit",
       "Git commit (last 24h): 8922c6e investigation(HYP-2026-0064): falsify IMPA1 in HRD via chr8q MYC-amplicon passenger & lithium toxicity trap",
       "Git commit (last 24h): 81bab13 investigation(HYP-2026-0019): TMPRSS2-ERG druggable targets, VCaP BET/EP300 & falsification of 4 corrupted ERG SV tickets",
@@ -345,8 +346,7 @@
       "Git commit (last 24h): 6c2b788 investigation(HYP-2026-0040): AKT1 p.E17K PTEN-exclusive subtype, ABE bystander trap & capivasertib/PE/TCR-T analysis",
       "Git commit (last 24h): 80ef030 investigation(HYP-2026-0100): falsify Temsirolimus/Dactolisib in HRD via PIK3CA Q546R/PTEN confounder & rapalog feedback",
       "Git commit (last 24h): 563c562 investigation(HYP-2026-0028): BRAF-TMPRSS2 SV forensic audit, ETS exclusivity & 3.10x OS mortality",
-      "Git commit (last 24h): 070471a investigation(HYP-2026-0004): falsify CSMD3<->ZFHX3 & 15-ticket ZFHX3-chr8q disjoint-panel artifact",
-      "Git commit (last 24h): 3b3f8b0 investigation(HYP-2026-0037): MED12 p.L1224F hemizygous chrX subtype, ABE bystander trap & PE/TCR-T analysis"
+      "Git commit (last 24h): 070471a investigation(HYP-2026-0004): falsify CSMD3<->ZFHX3 & 15-ticket ZFHX3-chr8q disjoint-panel artifact"
     ]
   },
   {
