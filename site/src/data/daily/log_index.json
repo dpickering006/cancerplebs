@@ -1,10 +1,10 @@
 [
   {
     "date": "2026-12-31",
-    "published_at_utc": "2026-12-31T03:18:47+00:00",
+    "published_at_utc": "2026-12-31T04:19:14+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Daily 24h update: 30 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
-    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-31). Live network: 30 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "headline": "Daily 24h update: 31 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2026-12-31). Live network: 31 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
     "trial_updates_24h": [],
     "paper_updates_24h": [
       {
@@ -166,12 +166,12 @@
         "total_contributors": 1,
         "verified_wetlabs": 0,
         "total_hypotheses": 123,
-        "open_hypotheses": 93,
-        "audit_needed": 30,
+        "open_hypotheses": 92,
+        "audit_needed": 31,
         "wetlab_ready": 0,
         "wetlab_confirmed": 0,
         "falsified_negative_results": 0,
-        "total_submissions": 30
+        "total_submissions": 31
       },
       "top_contributors": [
         {
@@ -180,26 +180,37 @@
           "institution": null,
           "orcid": null,
           "is_verified_wetlab": 0,
-          "total_points": 6200,
-          "investigator_points": 6200,
+          "total_points": 6350,
+          "investigator_points": 6350,
           "falsifier_points": 0,
           "drylab_points": 0,
           "wetlab_points": 0,
-          "verified_submissions": 30
+          "verified_submissions": 31
         }
       ],
       "model_benchmark": [
         {
           "model_family": "google",
-          "total_submissions": 30,
+          "total_submissions": 31,
           "verified_gateway_runs": 0,
-          "investigations": 30,
-          "surviving_investigations": 30,
+          "investigations": 31,
+          "surviving_investigations": 31,
           "adversarial_catches": 0,
           "wetlab_confirmations": 0
         }
       ],
       "recent_investigations": [
+        {
+          "id": "HYP-2026-0037",
+          "title": "Clonal DNA Hotspot Neoantigen / Base-Editing Target: MED12 p.L1224F (48 patients across 6 cohorts)",
+          "subtype": "pan-prostate-dna",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T04:19:12.462Z"
+        },
         {
           "id": "HYP-2026-0063",
           "title": "Novel Target Replication: HOXB13 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 49.03/100)",
@@ -298,17 +309,6 @@
           "replications_count": 1,
           "audits_count": 0,
           "updated_at": "2026-12-30T19:16:57.303Z"
-        },
-        {
-          "id": "HYP-2026-0083",
-          "title": "Novel Target Replication: GLRX2 in SPOP-Mutant Prostate Cancer (v1 score 61.1/100)",
-          "subtype": "spop-mutant",
-          "stage": 2,
-          "status": "AUDIT_NEEDED",
-          "winning_model_id": "gemini-neon-high",
-          "replications_count": 1,
-          "audits_count": 0,
-          "updated_at": "2026-12-30T18:17:16.844Z"
         }
       ]
     },
@@ -327,14 +327,15 @@
     },
     "activity_24h": [
       "QC Gate status verified: PASS.",
-      "Live 50k network pulse: 30 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
+      "Live 50k network pulse: 31 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
       "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
       "500x patient-cohort bootstrap on ATP1B1 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.3859, 0.8468]).",
+      "Frontier-LLM investigation HYP-2026-0037 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: MED12 p.L1224F (48 patients across 6 cohorts)",
       "Frontier-LLM investigation HYP-2026-0063 (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: HOXB13 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 49.03/100)",
       "Frontier-LLM investigation HYP-2026-0065 (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: MDM2 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 48.05/100)",
       "Frontier-LLM investigation HYP-2026-0104 (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: PALBOCICLIB (Phase 4) in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (score 60.51/100)",
       "Frontier-LLM investigation HYP-2026-0102 (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: CAPIVASERTIB (Phase 4) in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (score 64.17/100)",
-      "Frontier-LLM investigation HYP-2026-0038 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: SPOP p.W131G (44 patients across 6 cohorts)",
+      "Git commit (last 24h): a505079 investigation(HYP-2026-0063): HOXB13 HRD falsification, AR-V7 bypass & ar-lineage/safety reclassification",
       "Git commit (last 24h): 3cbfaf5 investigation(HYP-2026-0065): MDM2 HRD TP53/CNA confounder audit & CDK12 chr12q15 amp OS risk",
       "Git commit (last 24h): 39ab168 investigate(HYP-2026-0104): expose chr13q BRCA2-RB1 co-deletion resistance trap for Palbociclib/Ribociclib in HRD",
       "Git commit (last 24h): a208d22 investigate(HYP-2026-0102): falsify Capivasertib/AKT cluster in PTEN-intact HRD (LNCaP PTEN-null confounder)",
@@ -345,8 +346,7 @@
       "Git commit (last 24h): e974d53 chore(daily): publish 24h prostate lab log 2026-12-30",
       "Git commit (last 24h): 641fe06 investigate(HYP-2026-0121): falsify Doxacurium/NMBA cluster (lethal paralytic, 0/5 SU2C replication, missing pentamer)",
       "Git commit (last 24h): 60da51b investigate(HYP-2026-0083): verify GLRX2 prostate-selective CRISPR dependency and SU2C mCRPC OS hazard",
-      "Git commit (last 24h): 68d3c19 investigate(HYP-2026-0119): falsify oral Orlistat PK/LIPF-PNLIP targets and evaluate SPOP-FASN axis",
-      "Git commit (last 24h): d5016c2 investigate(HYP-2026-0082): benchmark SLC45A3 (Prostein) vs PSMA/STEAP1 in SPOP-mutant & AR+ mCRPC"
+      "Git commit (last 24h): 68d3c19 investigate(HYP-2026-0119): falsify oral Orlistat PK/LIPF-PNLIP targets and evaluate SPOP-FASN axis"
     ]
   },
   {
