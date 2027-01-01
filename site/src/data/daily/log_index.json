@@ -1,5 +1,355 @@
 [
   {
+    "date": "2027-01-01",
+    "published_at_utc": "2027-01-01T00:17:15+00:00",
+    "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
+    "headline": "Daily 24h update: 51 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2027-01-01). Live network: 51 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "trial_updates_24h": [],
+    "paper_updates_24h": [
+      {
+        "pmid": "43253486",
+        "doi": "10.1002/advs.79401",
+        "title": "TRIM28 Modulates FOXA1 SUMOylation and Metabolic Adaptation Associated with Enzalutamide Resistance in Castration-Resistant Prostate Cancer.",
+        "journal": "Adv Sci (Weinh)",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [
+          "ENZALUTAMIDE",
+          "FOXA1"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43253486/"
+      },
+      {
+        "pmid": "43256131",
+        "doi": "10.1002/fsn3.72629",
+        "title": "F10 Mediates Aspartame-Induced Malignant Transformation and Metastasis of Esophageal Squamous Cell Carcinoma In\u00a0Vitro.",
+        "journal": "Food Sci Nutr",
+        "year": "2027",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43256131/"
+      },
+      {
+        "pmid": "43253365",
+        "doi": "10.1073/pnas.2627165124",
+        "title": "Respiratory supercomplex assembly factor COX7RP transcriptionally regulated by ERR\u03b1 and PGC-1\u03b1 contributes to prostate cancer growth.",
+        "journal": "Proc Natl Acad Sci U S A",
+        "year": "2027",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43253365/"
+      },
+      {
+        "pmid": "43257954",
+        "doi": "10.1097/rlu.0000000000006903",
+        "title": "Rare Symptomatic Presentation of Pituitary Metastasis From Prostate Cancer. ",
+        "journal": "Clin Nucl Med",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43257954/"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Extracellular Vesicular\u2010Derived Multi\u2010Omic Signatures During Neoadjuvant Chemotherapy for Triple Negative Breast Cancer",
+        "journal": "J Extracell Biol",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13920343"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Design principles and translational considerations for engineering smart nanoplatforms for epigenetic therapy of solid tumors",
+        "journal": "Bioeng Transl Med",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13921230"
+      },
+      {
+        "pmid": "",
+        "doi": "",
+        "title": "Liver Abscess Mimicking Prostate Cancer Liver Metastasis: PSMA PET/MR for Differential Diagnosis in Post\u2010Prostatectomy Patients With Elevated PSA and Hepatic Mass",
+        "journal": "Clin Case Rep",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://europepmc.org/article/PMC/PMC13920338"
+      },
+      {
+        "pmid": "43254607",
+        "doi": "10.3174/ajnr.a9794",
+        "title": "Intra-arterial peptide receptor radionuclide therapy for meningioma: rationale, evidence, and open questions.",
+        "journal": "AJNR Am J Neuroradiol",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43254607/"
+      },
+      {
+        "pmid": "43254547",
+        "doi": "10.2967/jnumed.126.273451",
+        "title": "Global Cost-Effectiveness Study of [&lt;sup&gt;177&lt;/sup&gt;Lu]Lu-PSMA Versus Cabazitaxel for Metastatic Androgen Pathway Modulator-Resistant Prostate Cancer.",
+        "journal": "J Nucl Med",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43254547/"
+      },
+      {
+        "pmid": "43254060",
+        "doi": "10.1111/bju.70608",
+        "title": "Biopsy-free radical prostatectomy directed by MRI and PSMA PET imaging: case series outcomes.",
+        "journal": "BJU Int",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43254060/"
+      },
+      {
+        "pmid": "43253657",
+        "doi": "10.1016/j.biopha.2026.120145",
+        "title": "From monolayers to organoids: Translational cellular models in genitourinary oncology.",
+        "journal": "Biomed Pharmacother",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43253657/"
+      },
+      {
+        "pmid": "43252997",
+        "doi": "10.1002/2211-5463.70324",
+        "title": "The molecular story of the Thanatos family in the human genome.",
+        "journal": "FEBS Open Bio",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43252997/"
+      },
+      {
+        "pmid": "43252731",
+        "doi": "10.1111/bju.70623",
+        "title": "Early prostate imaging after focal ablation (ePI-FAB) following ProFocal\u00ae cooled laser ablation.",
+        "journal": "BJU Int",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43252731/"
+      },
+      {
+        "pmid": "43252721",
+        "doi": "10.1002/adhm.72172",
+        "title": "PSMA-Targeted Biomimetic DMB Delivery Promotes GSDMD-Associated Tumor Injury and Antitumor Immunity in Prostate Cancer.",
+        "journal": "Adv Healthc Mater",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43252721/"
+      },
+      {
+        "pmid": "43252677",
+        "doi": "10.4103/aja202687",
+        "title": "Oncological and functional outcomes of extraperitoneal single-site robot-assisted radical prostatectomy in men older than 70 years: a single-center, single-arm, retrospective cohort study.",
+        "journal": "Asian J Androl",
+        "year": "2026",
+        "first_pub_date": "2026-12-29",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43252677/"
+      }
+    ],
+    "network_pulse": {
+      "stats": {
+        "total_contributors": 1,
+        "verified_wetlabs": 0,
+        "total_hypotheses": 123,
+        "open_hypotheses": 72,
+        "audit_needed": 51,
+        "wetlab_ready": 0,
+        "wetlab_confirmed": 0,
+        "falsified_negative_results": 0,
+        "total_submissions": 51
+      },
+      "top_contributors": [
+        {
+          "handle": "dpickering006",
+          "display_name": "dpickering006",
+          "institution": null,
+          "orcid": null,
+          "is_verified_wetlab": 0,
+          "total_points": 9250,
+          "investigator_points": 9250,
+          "falsifier_points": 0,
+          "drylab_points": 0,
+          "wetlab_points": 0,
+          "verified_submissions": 51
+        }
+      ],
+      "model_benchmark": [
+        {
+          "model_family": "google",
+          "total_submissions": 51,
+          "verified_gateway_runs": 0,
+          "investigations": 51,
+          "surviving_investigations": 51,
+          "adversarial_catches": 0,
+          "wetlab_confirmations": 0
+        }
+      ],
+      "recent_investigations": [
+        {
+          "id": "HYP-2026-0087",
+          "title": "Drug Repurposing: CYTARABINE (Phase 4) in PTEN-Deficient mCRPC (score 50.43/100)",
+          "subtype": "pten-deficient",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2027-01-01T00:17:12.385Z"
+        },
+        {
+          "id": "HYP-2026-0090",
+          "title": "Drug Repurposing: BICALUTAMIDE (Phase 4) in PTEN-Deficient mCRPC (score 49.52/100)",
+          "subtype": "pten-deficient",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T23:19:07.097Z"
+        },
+        {
+          "id": "HYP-2026-0049",
+          "title": "Novel Target Replication: KLK3 in PTEN-Deficient mCRPC (v1 score 50.02/100)",
+          "subtype": "pten-deficient",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T22:17:22.820Z"
+        },
+        {
+          "id": "HYP-2026-0047",
+          "title": "Novel Target Replication: CDH1 in PTEN-Deficient mCRPC (v1 score 51.26/100)",
+          "subtype": "pten-deficient",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T21:17:49.804Z"
+        },
+        {
+          "id": "HYP-2026-0048",
+          "title": "Novel Target Replication: ATP1B1 in PTEN-Deficient mCRPC (v1 score 51.1/100)",
+          "subtype": "pten-deficient",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T20:18:06.676Z"
+        },
+        {
+          "id": "HYP-2026-0050",
+          "title": "Novel Target Replication: CA9 in PTEN-Deficient mCRPC (v1 score 49.99/100)",
+          "subtype": "pten-deficient",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T19:19:05.582Z"
+        },
+        {
+          "id": "HYP-2026-0080",
+          "title": "Novel Target Replication: NDUFB10 in SPOP-Mutant Prostate Cancer (v1 score 63.87/100)",
+          "subtype": "spop-mutant",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T18:18:15.108Z"
+        },
+        {
+          "id": "HYP-2026-0021",
+          "title": "Structural Variant Vulnerability: ETV4-TMPRSS2 rearrangement (8 SV events in MSK-2024/mCSPC)",
+          "subtype": "pan-prostate-dna",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T17:21:01.223Z"
+        },
+        {
+          "id": "HYP-2026-0066",
+          "title": "Novel Target Replication: TUBB8 in HRD / DNA-Repair Deficient (BRCA2, ATM, CDK12) (v1 score 48.04/100)",
+          "subtype": "hrd-dna-repair",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T16:18:13.586Z"
+        },
+        {
+          "id": "HYP-2026-0032",
+          "title": "Clonal DNA Hotspot Neoantigen / Base-Editing Target: TP53 p.R273C (67 patients across 7 cohorts)",
+          "subtype": "pan-prostate-dna",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2026-12-31T15:18:12.622Z"
+        }
+      ]
+    },
+    "robustness_spotlight": {
+      "status": "completed",
+      "gene": "HOXB13",
+      "subtype": "pten-deficient",
+      "cohort": "prad_su2c_2019",
+      "n_alt": 95,
+      "n_wt": 171,
+      "n_boot": 500,
+      "direction_concordance": 1.0,
+      "ci_low": 0.1534,
+      "ci_high": 0.6237,
+      "note": "500x patient-cohort bootstrap on HOXB13 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.1534, 0.6237])."
+    },
+    "activity_24h": [
+      "QC Gate status verified: PASS.",
+      "Live 50k network pulse: 51 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
+      "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
+      "500x patient-cohort bootstrap on HOXB13 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.1534, 0.6237]).",
+      "Frontier-LLM investigation HYP-2026-0087 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: CYTARABINE (Phase 4) in PTEN-Deficient mCRPC (score 50.43/100)",
+      "Frontier-LLM investigation HYP-2026-0090 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: BICALUTAMIDE (Phase 4) in PTEN-Deficient mCRPC (score 49.52/100)",
+      "Frontier-LLM investigation HYP-2026-0049 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: KLK3 in PTEN-Deficient mCRPC (v1 score 50.02/100)",
+      "Frontier-LLM investigation HYP-2026-0047 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: CDH1 in PTEN-Deficient mCRPC (v1 score 51.26/100)",
+      "Frontier-LLM investigation HYP-2026-0048 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: ATP1B1 in PTEN-Deficient mCRPC (v1 score 51.1/100)",
+      "Git commit (last 24h): 5b8e97b Investigate HYP-2026-0090 (BICALUTAMIDE in PTEN-deficient): falsify AR-null PC-3 GDSC artifact, >12x unbound Cmax wall, AR-amp/W742 agonist switch & TERRAIN/STRIVE inferiority",
+      "Git commit (last 24h): e4aeb31 Investigate HYP-2026-0049 (KLK3 in PTEN-deficient): falsify inert secreted protease & PI3K-AR suppression; cross-audit KLK3/KLK2 ar-lineage modality pivot",
+      "Git commit (last 24h): 1c325be Investigate HYP-2026-0047 (CDH1 in PTEN-deficient): falsify inverted tumor-suppressor polarity, RPPA/OS/CRISPR null despite real PTEN mRNA shift",
+      "Git commit (last 24h): 97c6935 Investigate HYP-2026-0048 (ATP1B1 in PTEN-deficient): falsify cardiac vital-organ toxicity, ATP1A1 glycoside PK wall & TCGA/OS null despite real SU2C upregulation",
+      "Git commit (last 24h): 66faf76 chore(daily): publish 24h prostate lab log 2026-12-31",
+      "Git commit (last 24h): acbe8c5 Investigate HYP-2026-0050 (CA9 in PTEN-deficient): falsify benign-only ProCan artifact & liver/hypoxia/NEPC confounding in SU2C",
+      "Git commit (last 24h): 4a3bb0f Investigate HYP-2026-0080 (NDUFB10 in SPOP-mutant): falsify held-out mCRPC sign flip, OXPHOS vital-organ toxicity, metformin artifact & 5 sibling Complex I tickets",
+      "Git commit (last 24h): 2dbb412 Investigate HYP-2026-0021 (ETV4-TMPRSS2 SV): forensic enhancer-hijacking audit, PTEN-intact contrast, diploid PRMT5/EPHB4/ENPP3 axis & sibling ETS cross-audit",
+      "Git commit (last 24h): fa81dc3 Investigate HYP-2026-0066 (TUBB8 in HRD): falsify unexpressed oocyte beta-tubulin & pan-tubulin ChEMBL safety-masking artifact",
+      "Git commit (last 24h): 83f4edd investigation(HYP-2026-0032): TP53 p.R273C/R248Q NEPC-RB1-PTEN axis, Cys273 covalent & PE vs ABE audit",
+      "Git commit (last 24h): 8922c6e investigation(HYP-2026-0064): falsify IMPA1 in HRD via chr8q MYC-amplicon passenger & lithium toxicity trap",
+      "Git commit (last 24h): 81bab13 investigation(HYP-2026-0019): TMPRSS2-ERG druggable targets, VCaP BET/EP300 & falsification of 4 corrupted ERG SV tickets"
+    ]
+  },
+  {
     "date": "2026-12-31",
     "published_at_utc": "2026-12-31T23:19:10+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
