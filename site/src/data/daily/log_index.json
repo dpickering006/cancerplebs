@@ -1,10 +1,10 @@
 [
   {
     "date": "2027-01-01",
-    "published_at_utc": "2027-01-01T07:22:14+00:00",
+    "published_at_utc": "2027-01-01T08:19:37+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Daily 24h update: 58 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
-    "summary": "Automated 24-hour refresh for cancerplebs.com (2027-01-01). Live network: 58 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "headline": "Daily 24h update: 59 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2027-01-01). Live network: 59 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
     "trial_updates_24h": [],
     "paper_updates_24h": [
       {
@@ -166,12 +166,12 @@
         "total_contributors": 1,
         "verified_wetlabs": 0,
         "total_hypotheses": 123,
-        "open_hypotheses": 65,
-        "audit_needed": 58,
+        "open_hypotheses": 64,
+        "audit_needed": 59,
         "wetlab_ready": 0,
         "wetlab_confirmed": 0,
         "falsified_negative_results": 0,
-        "total_submissions": 58
+        "total_submissions": 59
       },
       "top_contributors": [
         {
@@ -180,26 +180,37 @@
           "institution": null,
           "orcid": null,
           "is_verified_wetlab": 0,
-          "total_points": 10075,
-          "investigator_points": 10075,
+          "total_points": 10225,
+          "investigator_points": 10225,
           "falsifier_points": 0,
           "drylab_points": 0,
           "wetlab_points": 0,
-          "verified_submissions": 58
+          "verified_submissions": 59
         }
       ],
       "model_benchmark": [
         {
           "model_family": "google",
-          "total_submissions": 58,
+          "total_submissions": 59,
           "verified_gateway_runs": 0,
-          "investigations": 58,
-          "surviving_investigations": 58,
+          "investigations": 59,
+          "surviving_investigations": 59,
           "adversarial_catches": 0,
           "wetlab_confirmations": 0
         }
       ],
       "recent_investigations": [
+        {
+          "id": "HYP-2026-0035",
+          "title": "Clonal DNA Hotspot Neoantigen / Base-Editing Target: TP53 p.R248Q (56 patients across 7 cohorts)",
+          "subtype": "pan-prostate-dna",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2027-01-01T08:19:25.247Z"
+        },
         {
           "id": "HYP-2026-0039",
           "title": "Clonal DNA Hotspot Neoantigen / Base-Editing Target: SPOP p.F102V (42 patients across 5 cohorts)",
@@ -298,17 +309,6 @@
           "replications_count": 1,
           "audits_count": 0,
           "updated_at": "2026-12-31T18:18:15.108Z"
-        },
-        {
-          "id": "HYP-2026-0021",
-          "title": "Structural Variant Vulnerability: ETV4-TMPRSS2 rearrangement (8 SV events in MSK-2024/mCSPC)",
-          "subtype": "pan-prostate-dna",
-          "stage": 2,
-          "status": "AUDIT_NEEDED",
-          "winning_model_id": "gemini-neon-high",
-          "replications_count": 1,
-          "audits_count": 0,
-          "updated_at": "2026-12-31T17:21:01.223Z"
         }
       ]
     },
@@ -327,14 +327,15 @@
     },
     "activity_24h": [
       "QC Gate status verified: PASS.",
-      "Live 50k network pulse: 58 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
+      "Live 50k network pulse: 59 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
       "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
       "500x patient-cohort bootstrap on HOXB13 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.1534, 0.6237]).",
+      "Frontier-LLM investigation HYP-2026-0035 (pan-prostate-dna, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: TP53 p.R248Q (56 patients across 7 cohorts)",
       "Frontier-LLM investigation HYP-2026-0039 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): Clonal DNA Hotspot Neoantigen / Base-Editing Target: SPOP p.F102V (42 patients across 5 cohorts)",
       "Frontier-LLM investigation HYP-2026-0089 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: METOCLOPRAMIDE HYDROCHLORIDE (Phase 4) in PTEN-Deficient mCRPC (score 49.53/100)",
       "Frontier-LLM investigation HYP-2026-0087 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: CYTARABINE (Phase 4) in PTEN-Deficient mCRPC (score 50.43/100)",
       "Frontier-LLM investigation HYP-2026-0090 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Drug Repurposing: BICALUTAMIDE (Phase 4) in PTEN-Deficient mCRPC (score 49.52/100)",
-      "Frontier-LLM investigation HYP-2026-0049 (pten-deficient, AUDIT_NEEDED, model=gemini-neon-high): Novel Target Replication: KLK3 in PTEN-Deficient mCRPC (v1 score 50.02/100)",
+      "Git commit (last 24h): e6a2281 Investigate HYP-2026-0039 (SPOP p.F102V): deduplication, GRCh38 editing, CCF & HLA-I neoantigens",
       "Git commit (last 24h): b5aca88 Investigate HYP-2026-0110 (BELINOSTAT in AR-lineage): falsify benign BPH-1 toxicity, pan-essential HDAC3, UGT1A1 PK wall & Phase II HDACi class failures (0113/0115)",
       "Git commit (last 24h): ad5bfa2 Investigate HYP-2026-0074 (TBX3 in AR-lineage): validate top AR/AR-V7 CRISPR dependency & 3-for-3 live cBioPortal diploid replication with cardiac/LOF/PROTAC caveats",
       "Git commit (last 24h): c047162 Investigate HYP-2026-0072 (ADRM1 in AR-lineage): falsify TCGA sign flip, benign PWR-1E dominance, vital-organ toxicity & false bortezomib ChEMBL mapping",
@@ -345,8 +346,7 @@
       "Git commit (last 24h): 5b8e97b Investigate HYP-2026-0090 (BICALUTAMIDE in PTEN-deficient): falsify AR-null PC-3 GDSC artifact, >12x unbound Cmax wall, AR-amp/W742 agonist switch & TERRAIN/STRIVE inferiority",
       "Git commit (last 24h): e4aeb31 Investigate HYP-2026-0049 (KLK3 in PTEN-deficient): falsify inert secreted protease & PI3K-AR suppression; cross-audit KLK3/KLK2 ar-lineage modality pivot",
       "Git commit (last 24h): 1c325be Investigate HYP-2026-0047 (CDH1 in PTEN-deficient): falsify inverted tumor-suppressor polarity, RPPA/OS/CRISPR null despite real PTEN mRNA shift",
-      "Git commit (last 24h): 97c6935 Investigate HYP-2026-0048 (ATP1B1 in PTEN-deficient): falsify cardiac vital-organ toxicity, ATP1A1 glycoside PK wall & TCGA/OS null despite real SU2C upregulation",
-      "Git commit (last 24h): 66faf76 chore(daily): publish 24h prostate lab log 2026-12-31"
+      "Git commit (last 24h): 97c6935 Investigate HYP-2026-0048 (ATP1B1 in PTEN-deficient): falsify cardiac vital-organ toxicity, ATP1A1 glycoside PK wall & TCGA/OS null despite real SU2C upregulation"
     ]
   },
   {
