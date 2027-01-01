@@ -1,23 +1,177 @@
 [
   {
     "date": "2027-01-01",
-    "published_at_utc": "2027-01-01T19:46:13+00:00",
+    "published_at_utc": "2027-01-01T20:19:57+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Daily 24h update: 70 verified bundles, 0 trial diffs, 0 prostate papers, QC PASS",
-    "summary": "Automated 24-hour refresh for cancerplebs.com (2027-01-01). Live network: 70 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 0 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "headline": "Daily 24h update: 71 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2027-01-01). Live network: 71 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
     "trial_updates_24h": [],
-    "paper_updates_24h": [],
+    "paper_updates_24h": [
+      {
+        "pmid": "43251809",
+        "doi": "10.1002/psp4.70394",
+        "title": "Exposure-Efficacy Analyses of Talazoparib in Combination With Enzalutamide in Patients With Metastatic Castration-Resistant Prostate Cancer.",
+        "journal": "CPT Pharmacometrics Syst Pharmacol",
+        "year": "2027",
+        "first_pub_date": "2027-01-01",
+        "matched_terms": [
+          "ENZALUTAMIDE",
+          "TALAZOPARIB"
+        ],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43251809/"
+      },
+      {
+        "pmid": "43260751",
+        "doi": "10.1093/phe/phag030",
+        "title": "Principles for Responsible AI-Enabled Population Screening.",
+        "journal": "Public Health Ethics",
+        "year": "2027",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43260751/"
+      },
+      {
+        "pmid": "43257985",
+        "doi": "10.1073/pnas.2602965124",
+        "title": "Androgen deprivation drives stepwise neuroendocrine lineage reprogramming that requires BCL11A in prostate cancer.",
+        "journal": "Proc Natl Acad Sci U S A",
+        "year": "2027",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43257985/"
+      },
+      {
+        "pmid": "43258969",
+        "doi": "10.1101/gad.354139.126",
+        "title": "Decoding the &lt;i&gt;BRCA2&lt;/i&gt; reversion principles underlying PARP inhibitor resistance.",
+        "journal": "Genes Dev",
+        "year": "2026",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258969/"
+      },
+      {
+        "pmid": "43258962",
+        "doi": "10.1136/bmjopen-2026-121226",
+        "title": "Mapping the characteristics of actual impact studies evaluating risk-stratified cancer screening using risk-prediction models versus conventional population-based screening in asymptomatic adults: a s",
+        "journal": "BMJ Open",
+        "year": "2026",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258962/"
+      },
+      {
+        "pmid": "43258834",
+        "doi": "10.1016/j.humpath.2026.106340",
+        "title": "The Many Faces of Prostate Cancer: Histologic Subtypes and Patterns and Their Clinical Significance.",
+        "journal": "Hum Pathol",
+        "year": "2026",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258834/"
+      },
+      {
+        "pmid": "43258637",
+        "doi": "10.1016/j.fjurol.2026.103324",
+        "title": "THE PARADOX OF THE HIGHLY VISIBLE LOW-RISK TUMOR: OUTCOMES OF PI-RADS 5 / ISUP 1 PROSTATE CANCER.",
+        "journal": "Fr J Urol",
+        "year": "2026",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43258637/"
+      },
+      {
+        "pmid": "43256913",
+        "doi": "10.1002/smll.202512264",
+        "title": "Breast Cancer-Associated Fibroblast Migratory Phenotypes as a Framework for Reconstructing Patient-Informed Tumor Microenvironments on-a-Chip.",
+        "journal": "Small",
+        "year": "2026",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43256913/"
+      },
+      {
+        "pmid": "43256823",
+        "doi": "10.1097/ju.0000000000005448",
+        "title": "Reply: Letter to the Editor: Shared decision making for prostate cancer screening is a system responsibility.",
+        "journal": "J Urol",
+        "year": "2026",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43256823/"
+      },
+      {
+        "pmid": "43255011",
+        "doi": "10.1097/mou.0000000000001468",
+        "title": "Glucagon-like peptide-1 receptor agonists and urological cancers: emerging evidence and unanswered questions.",
+        "journal": "Curr Opin Urol",
+        "year": "2026",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43255011/"
+      },
+      {
+        "pmid": "43226606",
+        "doi": "10.1080/14737159.2026.2784123",
+        "title": "PET radiotracers in cancer imaging: assessing their clinical utility.",
+        "journal": "Expert Rev Mol Diagn",
+        "year": "2026",
+        "first_pub_date": "2026-12-30",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43226606/"
+      },
+      {
+        "pmid": "43262454",
+        "doi": "10.1371/journal.pdig.0001901",
+        "title": "Toward equity as a condition of health AI deployment. ",
+        "journal": "PLOS Digit Health",
+        "year": "2026",
+        "first_pub_date": "2026-12-31",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43262454/"
+      },
+      {
+        "pmid": "43259595",
+        "doi": "10.1111/1754-9485.70245",
+        "title": "Comment on 'Adoption of Hypofractionated Radiation Therapy and Quality of Life Outcomes for Localised Prostate Cancer in an Australian Population-Based Cohort' by Kang et\u00a0al.",
+        "journal": "J Med Imaging Radiat Oncol",
+        "year": "2026",
+        "first_pub_date": "2026-12-31",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43259595/"
+      },
+      {
+        "pmid": "43262557",
+        "doi": "10.1371/journal.pone.0364969",
+        "title": "Evaluating a large language model approach with domain expert input for full-text screening in systematic literature reviews. ",
+        "journal": "PLoS One",
+        "year": "2026",
+        "first_pub_date": "2026-12-31",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43262557/"
+      },
+      {
+        "pmid": "43262317",
+        "doi": "10.1096/fsb2.72621",
+        "title": "From Metabolites to Modifications: Integrating Lipid Metabolism and S-Palmitoylation in Inflammatory Bowel Disease. ",
+        "journal": "FASEB J",
+        "year": "2027",
+        "first_pub_date": "2027-01-01",
+        "matched_terms": [],
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43262317/"
+      }
+    ],
     "network_pulse": {
       "stats": {
         "total_contributors": 1,
         "verified_wetlabs": 0,
-        "total_hypotheses": 129,
-        "open_hypotheses": 59,
-        "audit_needed": 70,
+        "total_hypotheses": 132,
+        "open_hypotheses": 61,
+        "audit_needed": 71,
         "wetlab_ready": 0,
         "wetlab_confirmed": 0,
         "falsified_negative_results": 0,
-        "total_submissions": 70
+        "total_submissions": 71
       },
       "top_contributors": [
         {
@@ -26,26 +180,37 @@
           "institution": null,
           "orcid": null,
           "is_verified_wetlab": 0,
-          "total_points": 11925,
-          "investigator_points": 11925,
+          "total_points": 12175,
+          "investigator_points": 12175,
           "falsifier_points": 0,
           "drylab_points": 0,
           "wetlab_points": 0,
-          "verified_submissions": 70
+          "verified_submissions": 71
         }
       ],
       "model_benchmark": [
         {
           "model_family": "google",
-          "total_submissions": 70,
+          "total_submissions": 71,
           "verified_gateway_runs": 0,
-          "investigations": 70,
-          "surviving_investigations": 70,
+          "investigations": 71,
+          "surviving_investigations": 71,
           "adversarial_catches": 0,
           "wetlab_confirmations": 0
         }
       ],
       "recent_investigations": [
+        {
+          "id": "HYP-2027-0130-D42C",
+          "title": "6-Antigen Surface Immunotherapy Complementarity Atlas (STEAP1/PSMA/KLK2/B7-H3/TROP2/DLL3): Organ-Site Liver Escape, Lineage Plasticity & HPA Therapeutic-Index Optimization in Lethal mCRPC",
+          "subtype": "rb1-tp53-nepc",
+          "stage": 2,
+          "status": "AUDIT_NEEDED",
+          "winning_model_id": "gemini-neon-high",
+          "replications_count": 1,
+          "audits_count": 0,
+          "updated_at": "2027-01-01T20:19:52.997Z"
+        },
         {
           "id": "HYP-2027-0128-923E",
           "title": "CDK12 Focal Tandem Duplicator Vulnerability: CCND1 (11q13) Amplification (OR=13.0, p=2.1e-14) + RB1-Intact / TP53-WT Axis in Lethal CDK12-Mutant Prostate Cancer",
@@ -144,34 +309,33 @@
           "replications_count": 1,
           "audits_count": 0,
           "updated_at": "2027-01-01T07:22:01.388Z"
-        },
-        {
-          "id": "HYP-2026-0089",
-          "title": "Drug Repurposing: METOCLOPRAMIDE HYDROCHLORIDE (Phase 4) in PTEN-Deficient mCRPC (score 49.53/100)",
-          "subtype": "pten-deficient",
-          "stage": 2,
-          "status": "AUDIT_NEEDED",
-          "winning_model_id": "gemini-neon-high",
-          "replications_count": 1,
-          "audits_count": 0,
-          "updated_at": "2027-01-01T01:17:39.619Z"
         }
       ]
     },
     "robustness_spotlight": {
-      "status": "pending_v1_data",
-      "note": "Daily 500x bootstrap stability spotlight requires completed v1 multi-omic ingest."
+      "status": "completed",
+      "gene": "HOXB13",
+      "subtype": "pten-deficient",
+      "cohort": "prad_su2c_2019",
+      "n_alt": 95,
+      "n_wt": 171,
+      "n_boot": 500,
+      "direction_concordance": 1.0,
+      "ci_low": 0.1534,
+      "ci_high": 0.6237,
+      "note": "500x patient-cohort bootstrap on HOXB13 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.1534, 0.6237])."
     },
     "activity_24h": [
       "QC Gate status verified: PASS.",
-      "Live 50k network pulse: 70 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
-      "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (0 recent prostate publications).",
-      "Daily 500x bootstrap stability spotlight requires completed v1 multi-omic ingest.",
+      "Live 50k network pulse: 71 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
+      "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
+      "500x patient-cohort bootstrap on HOXB13 in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 100.0% (95% CI delta Z [0.1534, 0.6237]).",
+      "Frontier-LLM investigation HYP-2027-0130-D42C (rb1-tp53-nepc, AUDIT_NEEDED, model=gemini-neon-high): 6-Antigen Surface Immunotherapy Complementarity Atlas (STEAP1/PSMA/KLK2/B7-H3/TROP2/DLL3): Organ-Site Liver Escape, Lineage Plasticity & HPA Therapeutic-Index Optimization in Lethal mCRPC",
       "Frontier-LLM investigation HYP-2027-0128-923E (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): CDK12 Focal Tandem Duplicator Vulnerability: CCND1 (11q13) Amplification (OR=13.0, p=2.1e-14) + RB1-Intact / TP53-WT Axis in Lethal CDK12-Mutant Prostate Cancer",
       "Frontier-LLM investigation HYP-2027-0129-A1A7 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): Metastatic WNT/Beta-Catenin Axis: APC Truncating & CTNNB1 Exon-3 Degron Hotspots (T41A/S37F/D32Y) Across 3,902 Deduplicated Prostate Tumors",
       "Frontier-LLM investigation HYP-2027-0127-E012 (rb1-tp53-nepc, AUDIT_NEEDED, model=gemini-neon-high): Lethal NEPC Epigenetic Vulnerability: EZH2 (Mevrometostat / Tazemetostat / GSK343) vs Pan-Essential Mitotic Kinases (AURKA/PLK1) in RB1/TP53-Loss & DNPC mCRPC",
       "Frontier-LLM investigation HYP-2027-0125-07EF (hrd-dna-repair, AUDIT_NEEDED, model=gemini-neon-high): Structural Co-Deletion Biomarker: BRCA2-RB1 chr13q13-q14 Co-Deletion Drives Accelerated Mortality & Lineage Plasticity vs Isolated BRCA2 Mutations",
-      "Frontier-LLM investigation HYP-2027-0124-BCEC (rb1-tp53-nepc, AUDIT_NEEDED, model=gemini-neon-high): Lethal NEPC Surface Immunotherapy Target: DLL3 (with SEZ6 & CEACAM5 Benchmark) in RB1/TP53-Loss Neuroendocrine Prostate Cancer",
+      "Git commit (last 24h): 80b7aad chore(daily): publish 24h prostate lab log 2027-01-01",
       "Git commit (last 24h): f118399 Investigate HYP-2027-0128-923E: CDK12+CCND1_amp lethal RB1-intact CDK4-selective mCRPC subtype",
       "Git commit (last 24h): 24e6407 Investigate HYP-2027-0129-A1A7 (WNT/APC/CTNNB1): diploid AXIN2 activation, APC-SPOP axis & XAV939/PORCN falsification",
       "Git commit (last 24h): a48f0c6 Investigate HYP-2027-0127-E012 (EZH2 in NEPC/DNPC): MKI67-deconfounded OLS, survival, DNPC coverage & 72h GSK343 audit",
@@ -181,7 +345,8 @@
       "Git commit (last 24h): 330a81d Investigate HYP-2026-0070 (KLK2): surface-antigen safety benchmark, AR-V7/PSMA-low rescue & liver/NEPC escape",
       "Git commit (last 24h): 4e8c71b Investigate HYP-2026-0041 (AR p.T878A): bystander-free CBE, +13bp NGG PE, AR_amp/polyclonality & HLA-A*02:01",
       "Git commit (last 24h): 0ab851f Investigate HYP-2026-0036 (AR p.H875Y): template-ABE synonymous reversion, 47.4% polyclonal AR escape & HLA-A*24/A*01",
-      "Git commit (last 24h): f0fe72f Investigate HYP-2026-0025 (ETV1-TMPRSS2): 14.5x DNA-panel blind spot, LNCaP/MDA-PCa-2b models & HOXB13/KCNN4/ENPP3 program"
+      "Git commit (last 24h): f0fe72f Investigate HYP-2026-0025 (ETV1-TMPRSS2): 14.5x DNA-panel blind spot, LNCaP/MDA-PCa-2b models & HOXB13/KCNN4/ENPP3 program",
+      "Git commit (last 24h): 9849da1 Investigate HYP-2026-0043 (PIK3CA p.E545K): editing desert, chr22q11.2 pseudogene, 11-mer HLA-A*03 & PTEN stratification"
     ]
   },
   {
