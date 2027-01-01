@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import drugDossiers from "../../../../data/releases/latest/drug_dossiers.json";
+import moleculesAtlas from "../../../../data/releases/latest/molecules_atlas.json";
 
 export function getStaticPaths() {
   return drugDossiers.map((dossier) => ({
@@ -10,6 +11,11 @@ export function getStaticPaths() {
 }
 
 const { dossier } = Astro.props;
+const matchedLead = moleculesAtlas.leads.find(
+  (m) =>
+    m.name.toUpperCase() === dossier.drug.toUpperCase() ||
+    m.alt_name.toUpperCase() === dossier.drug.toUpperCase()
+);
 const componentRows = Object.entries(dossier.components);
 const stats = dossier.stats || {};
 const trials = dossier.trials || [];
@@ -57,6 +63,22 @@ const protocolText = [
 
     {dossier.mechanism_of_action && (
       <p style="margin:0 0 10px;"><strong>Mechanism / Pathway:</strong> {dossier.mechanism_of_action}</p>
+    )}
+
+    {matchedLead && (
+      <div class="cl-pulse-bar" style="margin:10px 0 14px; background:var(--tag-bg); border-color:var(--tag-text); align-items:center;">
+        <span>
+          <span class="tag tag-pass">3D CRYSTAL</span>
+          <strong>{matchedLead.id} · wwPDB {matchedLead.primary_pdb} ({matchedLead.primary_pdb_resolution}Å)</strong> ·
+          {matchedLead.primary_complex.n_hbonds} H-bonds · strain {matchedLead.medchem.strain_kcal} kcal/mol ·
+          hERG {matchedLead.medchem.herg_risk_flag} ({matchedLead.medchem.herg_clearance_score})
+        </span>
+        <span style="display:flex; gap:6px; flex-wrap:wrap;">
+          <a class="btn" href={`/molecules/station/?lead=${matchedLead.id}`}><strong>inspect in 3D station &raquo;</strong></a>
+          <a class="btn" href={matchedLead.pdb_download_url} download>PDB</a>
+          <a class="btn" href={matchedLead.sdf_download_url} download>V3000 SDF</a>
+        </span>
+      </div>
     )}
 
     <h3 style="font-size:14px; margin:10px 0 6px;">1. Composite Repurposing Decomposition</h3>

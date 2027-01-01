@@ -28,6 +28,7 @@ from pipeline.ingest.gdsc import ingest_gdsc
 from pipeline.ingest.hpa_clinvar import ingest_hpa_clinvar
 from pipeline.ingest.opentargets_chembl import ingest_opentargets_chembl
 from pipeline.ingest.sanger import ingest_sanger
+from pipeline.molecules.run import run_molecules_pipeline
 from pipeline.qc.gates import evaluate_qc_gates
 from pipeline.scoring.drugs import score_drugs
 from pipeline.scoring.targets import score_targets
@@ -109,16 +110,34 @@ def cmd_export(
     print_json(json.dumps(export_release(allow_failed_qc=allow_failed_qc)))
 
 
+@app.command("molecules")
+def cmd_molecules() -> None:
+    """Build 36-lead prostate structural atlas, 4 vector figures, offline 3D WebGL2 station & notebook."""
+    configure_local_env()
+    print_json(json.dumps(run_molecules_pipeline()))
+
+
 @app.command("daily-update")
 def cmd_daily_update() -> None:
-    """Run daily 24-hour ClinicalTrials.gov + Europe PMC diff, robustness spotlight, and lab log."""
+    """Run daily 24-hour ClinicalTrials.gov + Europe PMC diff, structural station refresh, and lab log."""
     configure_local_env()
     terms = collect_top_terms_for_enrichment()
     ct = refresh_clinical_trials(terms)
     ep = refresh_europe_pmc(terms)
     exp = export_release(allow_failed_qc=False)
+    mol_summary = run_molecules_pipeline()["summary"]
     log_entry = write_daily_log()
-    print_json(json.dumps({"clinical_trials": ct, "europe_pmc": ep, "export": exp, "daily_log_date": log_entry["date"]}))
+    print_json(
+        json.dumps(
+            {
+                "clinical_trials": ct,
+                "europe_pmc": ep,
+                "export": exp,
+                "molecules": mol_summary,
+                "daily_log_date": log_entry["date"],
+            }
+        )
+    )
 
 
 @app.command("run-all")
@@ -147,6 +166,7 @@ def cmd_run_all(
         "europe_pmc": refresh_europe_pmc(terms),
     }
     exp = export_release(allow_failed_qc=False)
+    mol_res = run_molecules_pipeline()
     daily = write_daily_log()
     print_json(
         json.dumps(
@@ -157,6 +177,7 @@ def cmd_run_all(
                 "qc": {"status": qc["status"], "passed": qc["passed"], "total": qc["total"]},
                 "enrich": enr,
                 "export": exp,
+                "molecules": mol_res["summary"],
                 "daily_log": daily["date"],
                 "peak_rss_mb": _peak_rss_mb(),
             }

@@ -5,6 +5,7 @@ import dailyLogs from "../data/daily/log_index.json";
 import provenance from "../data/releases/latest/provenance.json";
 import dnaAtlas from "../data/releases/latest/dna_atlas.json";
 import hypothesesSeed from "../data/releases/latest/hypotheses_seed.json";
+import moleculesAtlas from "../data/releases/latest/molecules_atlas.json";
 
 const latestDaily = dailyLogs[0];
 const [pten, nepc, hrd, ar, spop] = summary.subtypes;
@@ -30,6 +31,7 @@ const featuredHypotheses = hypothesesSeed.slice(0, 7);
     <span>
       <a href="/connect/"><strong>plug in LLM &raquo;</strong></a> ·
       <a href="/hypotheses/"><strong>claim bounty &raquo;</strong></a> ·
+      <a href="/molecules/station/"><strong>3D station &raquo;</strong></a> ·
       <a href="/leaderboard/"><strong>leaderboard &raquo;</strong></a>
     </span>
   </div>
@@ -175,6 +177,29 @@ const featuredHypotheses = hypothesesSeed.slice(0, 7);
               <span class="mono">{d.score}</span>
             </li>
           ))}
+        </ul>
+      </section>
+
+      <section class="cl-cat">
+        <div class="cl-cat-head">
+          <a href="/molecules/">3D molecular station ({moleculesAtlas.summary.total_leads} leads)</a>
+          <span class="tag tag-pass">WEBGL2</span>
+        </div>
+        <div class="cl-cat-desc">{moleculesAtlas.summary.unique_wwpdb_crystals} CC0 wwPDB crystals · 4 vector figures · hERG/CYP3A4 + GDSC margins.</div>
+        <ul class="cl-cat-list">
+          <li>
+            <a href="/molecules/station/"><strong>launch interactive 3D WebGL2 viewer &raquo;</strong></a>
+            <span class="tag tag-info">OFFLINE</span>
+          </li>
+          {moleculesAtlas.panels.slice(0, 4).map((p) => (
+            <li>
+              <a href={`/molecules/station/?lead=${p.id}_01`}>[{p.id}] {p.short_name}</a>
+              <span class="mono">{p.n_leads} leads</span>
+            </li>
+          ))}
+          <li>
+            <a href="/molecules/"><strong>view 4 figures &amp; all {moleculesAtlas.summary.total_leads} complexes &raquo;</strong></a>
+          </li>
         </ul>
       </section>
 

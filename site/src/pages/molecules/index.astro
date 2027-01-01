@@ -1,0 +1,222 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import moleculesAtlas from "../../data/releases/latest/molecules_atlas.json";
+
+const { summary, panels, leads, validation } = moleculesAtlas;
+const loo = validation.leave_one_out || {};
+---
+
+<BaseLayout
+  title="3D prostate cancer molecular station & structural atlas (36 leads · 37 wwPDB)"
+  description="Interactive WebGL2 3D receptor-ligand inspection station, 4 publication-grade SVG figures, RDKit ADMET/MMFF94 strain, hERG/CYP3A4 triage & experimental GDSC malignant-vs-benign margins for lethal prostate cancer."
+>
+  <div class="cl-topbar">
+    <h1>3D molecular inspection station &amp; structural atlas ({summary.total_leads} leads · {summary.unique_wwpdb_crystals} wwPDB)</h1>
+    <span class="mono" style="font-size:12px;">
+      MIT code · CC-BY-4.0 data · CC0 wwPDB
+    </span>
+  </div>
+
+  <!-- Action Pulse Strip -->
+  <div class="cl-pulse-bar" style="background: var(--tag-bg); border-color: var(--tag-text);">
+    <span>
+      <strong>STRUCTURAL WORKBENCH:</strong>
+      <strong>{summary.total_panels}</strong> lethal prostate panels ·
+      <strong>{summary.total_leads}</strong> curated leads ·
+      <strong>{summary.total_static_contacts}</strong> recomputed 3D contacts ({summary.total_polar_hbonds} H-bonds) ·
+      <strong>{summary.gdsc_profiled_leads}</strong> experimental GDSC1/2 profiles
+    </span>
+    <span style="display:flex; gap:8px; flex-wrap:wrap;">
+      <a class="btn" style="background:var(--accent); color:#fff; border-color:var(--accent);" href="/molecules/station/"><strong>launch 3D WebGL2 station &raquo;</strong></a>
+      <a class="btn" href="/downloads/cancerplebs_prostate_3d_station.html" download="cancerplebs_prostate_3d_station.html">download offline station.html</a>
+    </span>
+  </div>
+
+  <!-- Honest Scientific Reality Check -->
+  <div class="posting-box" style="margin-bottom:14px;">
+    <p style="margin:0 0 8px;">
+      <strong>Experimental Grounding vs In-Silico Hype:</strong> Unlike unvalidated computational-only lead lists, every complex in this atlas pairs real public-domain <strong>wwPDB (CC0 1.0) experimental crystal coordinates</strong>, RDKit 3D MMFF94s conformational strain, BRICS modular retrosynthesis, and cardiac <code>hERG (7CN1)</code> / hepatic <code>CYP3A4 (5VCC)</code> off-target triage directly against <strong>experimental GDSC1/2 prostate IC50s (malignant vs benign <code>BPH-1</code>/<code>PWR-1E</code>)</strong>, <strong>Sanger CRISPR pan-essentiality</strong>, and <strong>HPA vital-organ safety</strong>.
+    </p>
+    <p style="margin:0; font-size:12px; color:var(--text-muted);">
+      Honest LOOCV check (n={validation.n} GDSC-profiled leads): generic 3D ligand descriptors alone weakly predict cellular prostate potency (<code>r = {loo.pearson_r ?? "n/a"}</code>, <code>RMSE = {loo.rmse_pic50 ?? "n/a"} pIC50</code>) — proving why wet-lab, cellular benign-control, and human multi-omic grounding remain mandatory.
+    </p>
+    <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:10px;">
+      <a class="btn" href="/molecules/station/">open 3D station (interactive)</a>
+      <a class="btn" href="/molecules/leads.csv" download>leads.csv</a>
+      <a class="btn" href="/molecules/static_contacts.csv" download>static_contacts.csv ({summary.total_static_contacts} rows)</a>
+      <a class="btn" href="/molecules/provenance_ledger.json" download>SHA-256 provenance ledger</a>
+      <a class="btn" href="/downloads/prostate_structural_validation.ipynb" download>verification notebook (.ipynb)</a>
+    </div>
+  </div>
+
+  <!-- 6 Structural Panels Overview -->
+  <h2 style="font-size:15px; margin:14px 0 8px;">1. Six Lethal Prostate Structural Panels (P01–P06)</h2>
+  <div class="cl-dir-grid" style="margin-bottom:16px;">
+    {panels.map((p) => (
+      <section class="cl-cat">
+        <div class="cl-cat-head">
+          <a href={`/molecules/station/?lead=${p.id}_01`}>{p.id}: {p.short_name}</a>
+          <span class="tag tag-info">{p.n_leads} leads</span>
+        </div>
+        <div class="cl-cat-desc">{p.title}</div>
+        <p style="font-size:12px; margin:6px 0; line-height:1.45;">{p.clinical_context}</p>
+        <div class="mono" style="font-size:11px; color:var(--text-muted); margin-bottom:6px;">
+          controls: {p.control_pdbs.join(" · ")}
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:6px; font-size:11.5px;">
+          <a href={`/molecules/station/?lead=${p.id}_01`}><strong>inspect {p.id} in 3D &raquo;</strong></a>
+          {p.linked_hypotheses.slice(0, 2).map((hid) => (
+            <a href={`/hypotheses/${hid}/`}>[{hid}]</a>
+          ))}
+        </div>
+      </section>
+    ))}
+  </div>
+
+  <!-- 4 Publication-Grade Vector Figures -->
+  <h2 style="font-size:15px; margin:18px 0 8px;">2. Publication-Grade Structural &amp; Therapeutic-Window Figures (Vector SVG)</h2>
+  <div style="display:grid; grid-template-columns:1fr; gap:14px; margin-bottom:18px;">
+    <figure class="posting-box" style="margin:0;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+        <strong>Figure 1 — 6-Panel Structural Registry &amp; Multi-Omic Readiness Matrix (36 Leads × 37 wwPDB Crystals)</strong>
+        <span class="mono" style="font-size:11.5px;">
+          <a href="/molecules/figures/fig1_prostate_registry_overview.svg" target="_blank">SVG</a> ·
+          <a href="/molecules/figures/fig1_prostate_registry_overview.png" target="_blank">PNG</a>
+        </span>
+      </div>
+      <img src="/molecules/figures/fig1_prostate_registry_overview.svg" alt="Figure 1: 6-panel prostate structural registry" style="width:100%; height:auto; border:1px solid var(--border); background:#fcfcfa;" loading="lazy" />
+    </figure>
+
+    <figure class="posting-box" style="margin:0;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+        <strong>Figure 2 — Representative Prostate Oncology 2D Chemical Scaffolds (RDKit Vector Depictions, P01–P06)</strong>
+        <span class="mono" style="font-size:11.5px;">
+          <a href="/molecules/figures/fig2_representative_structures.svg" target="_blank">SVG</a>
+        </span>
+      </div>
+      <img src="/molecules/figures/fig2_representative_structures.svg" alt="Figure 2: Representative prostate small-molecule 2D structures" style="width:100%; height:auto; border:1px solid var(--border); background:#fcfcfa;" loading="lazy" />
+    </figure>
+
+    <figure class="posting-box" style="margin:0;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+        <strong>Figure 3 — Experimental GDSC1/2 Malignant vs Benign (BPH-1/PWR-1E) Margin &amp; HPA vs CRISPR Safety Ceiling</strong>
+        <span class="mono" style="font-size:11.5px;">
+          <a href="/molecules/figures/fig3_selectivity_and_gdsc_margins.svg" target="_blank">SVG</a> ·
+          <a href="/molecules/figures/fig3_selectivity_and_gdsc_margins.png" target="_blank">PNG</a>
+        </span>
+      </div>
+      <img src="/molecules/figures/fig3_selectivity_and_gdsc_margins.svg" alt="Figure 3: GDSC selectivity margins and HPA target safety ceiling" style="width:100%; height:auto; border:1px solid var(--border); background:#fcfcfa;" loading="lazy" />
+    </figure>
+
+    <figure class="posting-box" style="margin:0;">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:6px;">
+        <strong>Figure 4 — MMFF94s Conformational Strain vs wwPDB Contacts &amp; Cardiac hERG (7CN1) / Hepatic CYP3A4 (5VCC) Clearance</strong>
+        <span class="mono" style="font-size:11.5px;">
+          <a href="/molecules/figures/fig4_strain_contacts_and_offtarget_clearance.svg" target="_blank">SVG</a> ·
+          <a href="/molecules/figures/fig4_strain_contacts_and_offtarget_clearance.png" target="_blank">PNG</a>
+        </span>
+      </div>
+      <img src="/molecules/figures/fig4_strain_contacts_and_offtarget_clearance.svg" alt="Figure 4: Conformational strain, pocket contacts, and hERG/CYP3A4 clearance" style="width:100%; height:auto; border:1px solid var(--border); background:#fcfcfa;" loading="lazy" />
+    </figure>
+  </div>
+
+  <!-- Complete 36-Lead Interactive Registry Table -->
+  <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin:16px 0 8px;">
+    <h2 style="font-size:15px; margin:0;">3. Complete 36-Lead Prostate Structural Registry</h2>
+    <div style="display:flex; gap:6px; flex-wrap:wrap;">
+      <select id="mol-panel-filter" class="btn" aria-label="Filter table by panel">
+        <option value="ALL">All 6 Panels (36)</option>
+        {panels.map((p) => (
+          <option value={p.id}>{p.id}: {p.short_name}</option>
+        ))}
+      </select>
+      <input id="mol-text-filter" class="cl-search-input" style="width:210px;" type="search" placeholder="filter drug, gene, PDB..." />
+    </div>
+  </div>
+
+  <div style="overflow-x:auto;">
+    <table class="cl-table" id="mol-registry-table">
+      <thead>
+        <tr>
+          <th>ID / Lead</th>
+          <th>Target · PDB</th>
+          <th>MW / cLogP / QED</th>
+          <th>Strain / HB</th>
+          <th>hERG / CYP3A4</th>
+          <th>GDSC Mal Min (Margin)</th>
+          <th>Readiness</th>
+          <th>3D &amp; Files</th>
+        </tr>
+      </thead>
+      <tbody>
+        {leads.map((l) => {
+          const m = l.gdsc.selectivity_margin_fold;
+          const mClass = m === null ? "" : (m >= 2.0 ? "tag-pass" : (m >= 1.0 ? "tag-warn" : "tag-fail"));
+          return (
+            <tr data-panel={l.panel_id} data-search={`${l.id} ${l.name} ${l.alt_name} ${l.target_gene} ${l.primary_pdb} ${l.subtype}`.toLowerCase()}>
+              <td>
+                <a href={`/molecules/station/?lead=${l.id}`}><strong>{l.id} · {l.name}</strong></a>
+                <div class="mono" style="font-size:10.5px; color:var(--text-muted);">{l.alt_name} · P{l.clinical_phase}</div>
+              </td>
+              <td class="mono">
+                {l.target_gene} · <strong>{l.primary_pdb}</strong>
+                <div style="font-size:10.5px; color:var(--text-muted);">{l.primary_pdb_resolution}Å (ctrl {l.control_pdb})</div>
+              </td>
+              <td class="mono">
+                {l.medchem.mw} Da · {l.medchem.clogp} · QED {l.medchem.qed}
+              </td>
+              <td class="mono">
+                {l.medchem.strain_kcal} kcal · {l.primary_complex.n_hbonds} HB
+              </td>
+              <td class="mono">
+                <span class={`tag ${l.medchem.herg_risk_flag === "LOW" ? "tag-pass" : (l.medchem.herg_risk_flag === "MODERATE" ? "tag-warn" : "tag-fail")}`}>hERG {l.medchem.herg_clearance_score}</span>
+                <span class={`tag ${l.medchem.cyp3a4_risk_flag === "LOW" ? "tag-pass" : (l.medchem.cyp3a4_risk_flag === "MODERATE" ? "tag-warn" : "tag-fail")}`} style="margin-left:3px;">CYP {l.medchem.cyp3a4_clearance_score}</span>
+              </td>
+              <td class="mono">
+                {l.gdsc.available ? (
+                  <span>
+                    {l.gdsc.malignant_min_ic50_uM} µM
+                    {m !== null && <span class={`tag ${mClass}`} style="margin-left:4px;">{m}×</span>}
+                  </span>
+                ) : (
+                  <span style="color:var(--text-muted);">clinical only</span>
+                )}
+              </td>
+              <td class="mono"><strong>{l.readiness_score}</strong>/100</td>
+              <td class="mono" style="white-space:nowrap;">
+                <a href={`/molecules/station/?lead=${l.id}`}><strong>3D</strong></a> ·
+                <a href={l.pdb_download_url} download>PDB</a> ·
+                <a href={l.sdf_download_url} download>SDF</a>
+                {l.dossier_url && (
+                  <>
+                    {" · "}
+                    <a href={l.dossier_url}>dossier</a>
+                  </>
+                )}
+              </td>
+            </tr>
+          );
+        })}
+      </tbody>
+    </table>
+  </div>
+
+  <script is:inline>
+    (function () {
+      const pSel = document.getElementById("mol-panel-filter");
+      const qInp = document.getElementById("mol-text-filter");
+      const rows = Array.from(document.querySelectorAll("#mol-registry-table tbody tr"));
+      function apply() {
+        const pv = pSel ? pSel.value : "ALL";
+        const q = qInp ? qInp.value.trim().toLowerCase() : "";
+        for (const r of rows) {
+          const okP = pv === "ALL" || r.getAttribute("data-panel") === pv;
+          const okQ = !q || (r.getAttribute("data-search") || "").includes(q);
+          r.style.display = okP && okQ ? "" : "none";
+        }
+      }
+      if (pSel) pSel.addEventListener("change", apply);
+      if (qInp) qInp.addEventListener("input", apply);
+    })();
+  </script>
+</BaseLayout>

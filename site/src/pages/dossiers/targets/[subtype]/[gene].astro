@@ -1,6 +1,7 @@
 ---
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import targetDossiers from "../../../../data/releases/latest/target_dossiers.json";
+import moleculesAtlas from "../../../../data/releases/latest/molecules_atlas.json";
 
 export function getStaticPaths() {
   return targetDossiers.map((dossier) => ({
@@ -10,6 +11,9 @@ export function getStaticPaths() {
 }
 
 const { dossier } = Astro.props;
+const matchedLeads = moleculesAtlas.leads.filter(
+  (m) => m.target_gene.toUpperCase() === dossier.gene.toUpperCase()
+);
 const componentRows = Object.entries(dossier.components);
 const stats = dossier.stats || {};
 const trials = dossier.trials || [];
@@ -55,6 +59,17 @@ const protocolText = [
       <span>prostate trials: {dossier.trials_total ?? 0} ({dossier.trials_active ?? 0} active)</span>
       <span>Europe PMC papers: {dossier.papers_total ?? 0}</span>
     </div>
+
+    {matchedLeads.length > 0 && (
+      <div class="cl-pulse-bar" style="margin:10px 0 14px; background:var(--tag-bg); border-color:var(--tag-text); align-items:center;">
+        <span>
+          <span class="tag tag-pass">3D COMPLEXES</span>
+          <strong>{matchedLeads.length}</strong> experimental wwPDB complexes for <strong>{dossier.gene}</strong>:
+          {matchedLeads.slice(0, 3).map((m) => ` ${m.name} (${m.primary_pdb})`).join(" ·")}
+        </span>
+        <a class="btn" href={`/molecules/station/?lead=${matchedLeads[0].id}`}><strong>inspect {dossier.gene} in 3D station &raquo;</strong></a>
+      </div>
+    )}
 
     <h3 style="font-size:14px; margin:10px 0 6px;">1. Composite Evidence Decomposition</h3>
     {componentRows.map(([key, val]) => (

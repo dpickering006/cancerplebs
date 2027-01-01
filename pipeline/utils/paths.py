@@ -13,11 +13,13 @@ CONFIG_DIR = REPO_ROOT / "config"
 DATA_DIR = REPO_ROOT / "data"
 DATA_RAW = DATA_DIR / "raw"
 DATA_DROPIN = DATA_RAW / "dropin"
+PDB_RAW_DIR = DATA_RAW / "pdb"
 DATA_PROCESSED = DATA_DIR / "processed"
 CELL_LINES_DIR = DATA_PROCESSED / "cell_lines"
 PATIENTS_DIR = DATA_PROCESSED / "patients"
 SCORES_DIR = DATA_PROCESSED / "scores"
 ENRICH_DIR = DATA_PROCESSED / "enrich"
+MOLECULES_DIR = DATA_PROCESSED / "molecules"
 CACHE_DIR = REPO_ROOT / ".cache"
 TMP_DIR = REPO_ROOT / ".tmp"
 DUCKDB_TMP_DIR = TMP_DIR / "duckdb"
@@ -27,6 +29,7 @@ SITE_DIR = REPO_ROOT / "site"
 SITE_DATA_DIR = SITE_DIR / "src" / "data" / "releases" / "latest"
 SITE_DAILY_DIR = SITE_DIR / "src" / "data" / "daily"
 SITE_DOWNLOADS_DIR = SITE_DIR / "public" / "downloads"
+SITE_MOLECULES_DIR = SITE_DIR / "public" / "molecules"
 
 
 def configure_local_env() -> None:
@@ -37,14 +40,19 @@ def configure_local_env() -> None:
         DUCKDB_TMP_DIR,
         DATA_RAW,
         DATA_DROPIN,
+        PDB_RAW_DIR,
         DATA_PROCESSED,
         CELL_LINES_DIR,
         PATIENTS_DIR,
         SCORES_DIR,
         ENRICH_DIR,
+        MOLECULES_DIR,
         SITE_DATA_DIR,
         SITE_DAILY_DIR,
         SITE_DOWNLOADS_DIR,
+        SITE_MOLECULES_DIR,
+        SITE_MOLECULES_DIR / "figures",
+        SITE_MOLECULES_DIR / "structures",
     ):
         d.mkdir(parents=True, exist_ok=True)
     os.environ.setdefault("TMPDIR", str(TMP_DIR))

@@ -4,6 +4,7 @@ import summary from "../data/releases/latest/summary.json";
 import targetDossiers from "../data/releases/latest/target_dossiers.json";
 import drugDossiers from "../data/releases/latest/drug_dossiers.json";
 import hypothesesSeed from "../data/releases/latest/hypotheses_seed.json";
+import moleculesAtlas from "../data/releases/latest/molecules_atlas.json";
 
 interface Props {
   title: string;
@@ -41,6 +42,12 @@ const searchIndex = [
     kind: "drug",
     tag: d.is_positive_control ? "CTRL" : `P${d.max_phase ?? "?"}`,
     url: `/dossiers/drugs/${d.subtype}/${d.slug}/`,
+  })),
+  ...moleculesAtlas.leads.map((m) => ({
+    label: `${m.id} ${m.name} (${m.target_gene} · ${m.primary_pdb})`,
+    kind: "3d-mol",
+    tag: m.primary_pdb,
+    url: `/molecules/station/?lead=${m.id}`,
   })),
 ];
 ---
@@ -94,6 +101,7 @@ const searchIndex = [
             <li><a href="/leaderboard/"><strong>battle leaderboard</strong></a></li>
             <li><a href="/wetlab/">wet-lab &amp; cloud-lab portal</a></li>
             <li><a href="/dna/">DNA methods (5,678 tumors)</a></li>
+            <li><a href="/molecules/"><strong>3D molecule station ({moleculesAtlas.summary.total_leads} leads)</strong></a></li>
           </ul>
         </div>
 
@@ -207,6 +215,7 @@ const searchIndex = [
         <a href="/connect/">plug in LLM</a> ·
         <a href="/wetlab/">wet-lab</a> ·
         <a href="/dna/">DNA atlas</a> ·
+        <a href="/molecules/">3D molecules</a> ·
         <a href="/daily/">daily log</a>
       </span>
     </footer>
