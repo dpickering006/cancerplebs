@@ -1,10 +1,10 @@
 [
   {
     "date": "2027-01-02",
-    "published_at_utc": "2027-01-02T09:18:02+00:00",
+    "published_at_utc": "2027-01-02T10:18:00+00:00",
     "schedule_note": "Scheduled daily publish: 05:45 AEST (UTC+10 / 19:45 UTC)",
-    "headline": "Daily 24h update: 84 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
-    "summary": "Automated 24-hour refresh for cancerplebs.com (2027-01-02). Live network: 84 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
+    "headline": "Daily 24h update: 85 verified bundles, 0 trial diffs, 15 prostate papers, QC PASS",
+    "summary": "Automated 24-hour refresh for cancerplebs.com (2027-01-02). Live network: 85 reproducible frontier-LLM Evidence Bundles (10 hypotheses advanced beyond Stage 0). Tracked 0 ClinicalTrials.gov updates and 15 recent Europe PMC prostate cancer papers/preprints. All positive-control QC gates status: PASS.",
     "trial_updates_24h": [],
     "paper_updates_24h": [
       {
@@ -166,12 +166,12 @@
         "total_contributors": 1,
         "verified_wetlabs": 0,
         "total_hypotheses": 144,
-        "open_hypotheses": 60,
-        "audit_needed": 84,
+        "open_hypotheses": 59,
+        "audit_needed": 85,
         "wetlab_ready": 0,
         "wetlab_confirmed": 0,
         "falsified_negative_results": 0,
-        "total_submissions": 84
+        "total_submissions": 85
       },
       "top_contributors": [
         {
@@ -180,21 +180,21 @@
           "institution": null,
           "orcid": null,
           "is_verified_wetlab": 0,
-          "total_points": 15225,
-          "investigator_points": 15225,
+          "total_points": 15325,
+          "investigator_points": 15325,
           "falsifier_points": 0,
           "drylab_points": 0,
           "wetlab_points": 0,
-          "verified_submissions": 84
+          "verified_submissions": 85
         }
       ],
       "model_benchmark": [
         {
           "model_family": "google",
-          "total_submissions": 84,
+          "total_submissions": 85,
           "verified_gateway_runs": 0,
-          "investigations": 84,
-          "surviving_investigations": 84,
+          "investigations": 85,
+          "surviving_investigations": 85,
           "adversarial_catches": 0,
           "wetlab_confirmations": 0
         }
@@ -327,7 +327,7 @@
     },
     "activity_24h": [
       "QC Gate status verified: PASS.",
-      "Live 50k network pulse: 84 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
+      "Live 50k network pulse: 85 verified Evidence Bundles submitted across 10 active/investigated hypotheses.",
       "Queried ClinicalTrials.gov v2 (0 24h trial status diffs) and Europe PMC (15 recent prostate publications).",
       "500x patient-cohort bootstrap on IL12A in pten-deficient (prad_su2c_2019, N_alt=95, N_wt=171): direction concordance = 71.4% (95% CI delta Z [-0.3097, 0.2311]).",
       "Frontier-LLM investigation HYP-2027-0144-326D (rb1-tp53-nepc, AUDIT_NEEDED, model=gemini-neon-high): Organ-Specific Metastatic Tropism in mCRPC (Liver n=64 vs Bone n=160 vs Lymph Node n=167): Genomic Drivers, Treatment Confounding & Visceral ADC/Radioligand Target Loss",
@@ -335,6 +335,7 @@
       "Frontier-LLM investigation HYP-2027-0141-B584 (spop-mutant, AUDIT_NEEDED, model=gemini-neon-high): Three Mutually Exclusive Founder Branches of Prostate Cancer (ERG vs SPOP vs FOXA1): Divergent Metastatic Trajectories, TP53/PTEN/RB1 Acquisition, Multivariable Survival & Therapeutic Stratification",
       "Frontier-LLM investigation HYP-2027-0140-4AF4 (rb1-tp53-nepc, AUDIT_NEEDED, model=gemini-neon-high): TMPRSS2-ERG Structural Rearrangement (n=544 MSK-2024 SVs) vs ERG-Negative Prostate Cancer: PTEN_homdel Synergy, SPOP/FOXA1/CDK12 Exclusivity, Multivariable Survival & VCaP Drug Selectivity",
       "Frontier-LLM investigation HYP-2027-0139-E43E (rb1-tp53-nepc, AUDIT_NEEDED, model=gemini-neon-high): AR Focal Amplification (16.3m OS, 96.4% AR-V7+) vs AR LBD Point Mutation (40.0m OS) in Lethal mCRPC: Independent Metastatic Mortality, Splice-Variant Escape & Preserved KLK2/STEAP1/PSMA Surface Target",
+      "Git commit (last 24h): af37b28 Verify HYP-2027-0144-326D: Liver vs Bone vs LN tropism, CYP3A4 admixture control & visceral target loss (84th bundle, 15k+ pts)",
       "Git commit (last 24h): 2b523bb Verify HYP-2027-0142-2C1F: AVPC 0/1/2/3-hit TP53/RB1/PTEN ladder, 6.9m terminal cliff & step-function surface switch (83rd bundle)",
       "Git commit (last 24h): ca796e5 Verify HYP-2027-0141-B584: ERG/SPOP/FOXA1 founder branches, SPOP-APC & FOXA1-CDK12 highways, and SPOP survival (82nd bundle)",
       "Git commit (last 24h): 35d087c Verify HYP-2027-0140-4AF4: TMPRSS2-ERG 3-cohort CMH, Simpson's Paradox OS, CD276 induction & PARPi falsification (81st bundle)",
@@ -345,8 +346,7 @@
       "Git commit (last 24h): 6250d5f Investigate HYP-2027-0135-8684: KMT2D/KMT2C/ARID1A hypermutator confounding falsification & KMT2D CRISPR dependency",
       "Git commit (last 24h): c29b6f2 Investigate HYP-2027-0134-EC6B: MMRd/MSI-H indel slippage, BRCA2/CDK12 passenger trap & double diagnostic blind-spot",
       "Git commit (last 24h): 3fcd14b Investigate HYP-2027-0133-A286: NEPC-specific BCL2 apoptotic switch & venetoclax (6O0K) window",
-      "Git commit (last 24h): 81334bf feat(molecules): add 36-lead prostate 3D WebGL2 inspection station, 4 SVG figures & wwPDB structural pipeline",
-      "Git commit (last 24h): c7cceac Investigate HYP-2027-0132-7166: ATM vs BRCA2 HRD divergence explains PARPi failure & supports biallelic ATRi"
+      "Git commit (last 24h): 81334bf feat(molecules): add 36-lead prostate 3D WebGL2 inspection station, 4 SVG figures & wwPDB structural pipeline"
     ]
   },
   {
